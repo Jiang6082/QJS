@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-11-27T14:18:52.886Z",
-  "scanStartedAt": "2026-11-27T14:15:36.594Z",
+  "generatedAt": "2026-11-30T10:47:32.612Z",
+  "scanStartedAt": "2026-11-30T10:44:24.235Z",
   "sourceRosterEntries": 306,
   "canonicalCompanies": 305,
   "counts": {
-    "matching-role-found": 44,
+    "matching-role-found": 45,
     "confirmed-no-open-postings": 4,
     "confirmed-openings-no-matching-role": 36,
-    "could-not-fully-verify": 221
+    "could-not-fully-verify": 220
   },
   "companies": [
     {
@@ -90,7 +90,7 @@
       ],
       "livePages": 2,
       "attemptedPages": 2,
-      "jobsSeen": 12,
+      "jobsSeen": 13,
       "relevantInternships": 0
     },
     {
@@ -976,9 +976,9 @@
         "https://jobs.ashbyhq.com/refoldai/58a3e8e8-4c7a-4b16-b577-59de6bb61e05/application",
         "https://jobs.ashbyhq.com/airwallex/4b470f84-dab8-494d-8565-2de6a0ab8355?departmentid=dba03226-55c8-4471-b315-cf9d992e3725"
       ],
-      "livePages": 3,
+      "livePages": 2,
       "attemptedPages": 3,
-      "jobsSeen": 504,
+      "jobsSeen": 507,
       "relevantInternships": 0
     },
     {
@@ -992,7 +992,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 32,
+      "jobsSeen": 28,
       "relevantInternships": 0
     },
     {
@@ -1304,7 +1304,7 @@
       ],
       "livePages": 4,
       "attemptedPages": 5,
-      "jobsSeen": 219,
+      "jobsSeen": 220,
       "relevantInternships": 0
     },
     {
@@ -1454,7 +1454,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 46,
+      "jobsSeen": 45,
       "relevantInternships": 3
     },
     {
@@ -1534,7 +1534,7 @@
       "careerPages": [
         "https://www.hbk.com/careers"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantInternships": 0
@@ -1686,7 +1686,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 51,
+      "jobsSeen": 33,
       "relevantInternships": 0
     },
     {
@@ -2034,7 +2034,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 2,
+      "jobsSeen": 1,
       "relevantInternships": 0
     },
     {
@@ -2108,7 +2108,7 @@
       ],
       "livePages": 2,
       "attemptedPages": 3,
-      "jobsSeen": 0,
+      "jobsSeen": 33,
       "relevantInternships": 0
     },
     {
@@ -2501,7 +2501,7 @@
       ],
       "livePages": 2,
       "attemptedPages": 2,
-      "jobsSeen": 67,
+      "jobsSeen": 66,
       "relevantInternships": 9
     },
     {
@@ -2684,7 +2684,7 @@
       "sourceRosterNames": [
         "PEAK6"
       ],
-      "status": "could-not-fully-verify",
+      "status": "matching-role-found",
       "careerPages": [
         "https://peak6group.wd1.myworkdayjobs.com/PEAK6"
       ],
@@ -3172,7 +3172,7 @@
       "careerPages": [
         "https://matrixexecutions.com/careers/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantInternships": 0
@@ -3254,7 +3254,7 @@
       "careerPages": [
         "https://numer.ai/jobs"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantInternships": 0
@@ -3806,7 +3806,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 31,
+      "jobsSeen": 29,
       "relevantInternships": 0
     },
     {
@@ -3973,7 +3973,7 @@
       ],
       "livePages": 2,
       "attemptedPages": 2,
-      "jobsSeen": 40,
+      "jobsSeen": 41,
       "relevantInternships": 10
     },
     {
@@ -4264,7 +4264,7 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 78,
+      "jobsSeen": 77,
       "relevantInternships": 2
     },
     {

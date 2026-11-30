@@ -1,10 +1,10 @@
 # Quant Roster Scan Audit
 
-Scan started: 2026-11-27T14:15:36.594Z
+Scan started: 2026-11-30T10:44:24.235Z
 Source roster entries: 306
 Canonical companies after aliases: 305
 
-## Matching Roles Found (44)
+## Matching Roles Found (45)
 
 | Company | Source health | Saved pages |
 | --- | --- | --- |
@@ -35,6 +35,7 @@ Canonical companies after aliases: 305
 | PDT Partners | 4/5 pages live | [link](https://job-boards.greenhouse.io/pdtpartners?error=true) [link](https://job-boards.greenhouse.io/pdtpartners/jobs/3914106) [link](https://www.pdtpartners.com/careers/) [link](https://pdtpartners.com/careers) [link](https://job-boards.greenhouse.io/pdtpartners) |
 | Radix Trading | 3/4 pages live | [link](https://www.radix-trading.com/careers/) [link](https://www.radixeng.com/careers) [link](https://job-boards.greenhouse.io/radixuniversity) [link](https://job-boards.greenhouse.io/radixexperienced) |
 | Schonfeld | 2/2 pages live | [link](https://job-boards.greenhouse.io/schonfeld?error=true) [link](https://www.schonfeld.com/careers/) |
+| Peak6 | 0/1 pages live | [link](https://peak6group.wd1.myworkdayjobs.com/PEAK6) |
 | Qube Research & Technologies | 0/1 pages live | [link](https://www.qube-rt.com/careers/) |
 | Susquehanna International Group | 4/4 pages live | [link](https://careers.sig.com/) [link](https://careers-sig.icims.com/jobs/intro) [link](https://sig.com/careers/) [link](https://careers-sig.icims.com/jobs/intro?mobile=true&needsRedirect=false) |
 | Scientech Research Capital | 1/1 pages live | [link](https://www.scientechresearch.io/jobopenings) |
@@ -74,7 +75,7 @@ Canonical companies after aliases: 305
 | Capital Fund Management | 1/1 pages live | [link](https://www.cfm.com/join-us/) |
 | Akuna Capital | 2/2 pages live | [link](https://akunacapital.com/careers/) [link](https://job-boards.greenhouse.io/optionstrading201course/jobs/7394582) |
 | Ansatz Capital | 1/1 pages live | [link](https://jobs.lever.co/ansatzcapital?by=location) |
-| Chengdu ZhaoYu Investment | 3/3 pages live | [link](https://jobs.ashbyhq.com/overview) [link](https://jobs.ashbyhq.com/refoldai/58a3e8e8-4c7a-4b16-b577-59de6bb61e05/application) [link](https://jobs.ashbyhq.com/airwallex/4b470f84-dab8-494d-8565-2de6a0ab8355?departmentid=dba03226-55c8-4471-b315-cf9d992e3725) |
+| Chengdu ZhaoYu Investment | 2/3 pages live | [link](https://jobs.ashbyhq.com/overview) [link](https://jobs.ashbyhq.com/refoldai/58a3e8e8-4c7a-4b16-b577-59de6bb61e05/application) [link](https://jobs.ashbyhq.com/airwallex/4b470f84-dab8-494d-8565-2de6a0ab8355?departmentid=dba03226-55c8-4471-b315-cf9d992e3725) |
 | Clear Street | 1/1 pages live | [link](https://job-boards.greenhouse.io/clearstreet?gh_src=bdd2c3261) |
 | Domeyard LP | 1/1 pages live | [link](https://careers.smartrecruiters.com/DomeyardLP?location=Boston&page=0&search=) |
 | Eclipse Trading | 1/1 pages live | [link](https://job-boards.greenhouse.io/eclipsetrading/jobs/8147003002) |
@@ -103,7 +104,7 @@ Canonical companies after aliases: 305
 | Teza Technologies | 2/2 pages live | [link](https://www.teza.com/careers/) [link](https://jobs.ashbyhq.com/teza-technologies) |
 | Verition Fund Management | 2/3 pages live | [link](https://www.verition.com/careers/) [link](https://www.verition.com/careers) [link](https://www.verition.com/open-positions) |
 
-## Could Not Fully Verify (221)
+## Could Not Fully Verify (220)
 
 | Company | Source health | Saved pages |
 | --- | --- | --- |
@@ -184,7 +185,7 @@ Canonical companies after aliases: 305
 | Giant Steps Capital | 0/1 pages live | [link](https://www.gscap.com.br/carreiras) |
 | Grace Hall Trading | no saved page attempted | none |
 | Great Point Capital | 1/1 pages live | [link](https://www.greatpointcapital.com/contact-apply) |
-| HBK Capital Management | 1/1 pages live | [link](https://www.hbk.com/careers) |
+| HBK Capital Management | 0/1 pages live | [link](https://www.hbk.com/careers) |
 | Humbility | 1/1 pages live | [link](https://apply.workable.com/humbility/) |
 | InCommodities | 1/1 pages live | [link](https://incommodities.com/join-us) |
 | Invemo Capital AG | 1/1 pages live | [link](https://invemo.ch/) |
@@ -247,7 +248,6 @@ Canonical companies after aliases: 305
 | ORA Traders | 1/1 pages live | [link](https://www.oratraders.com/vacancies/) |
 | OTS Capital | no saved page attempted | none |
 | Open Futures Group | 1/1 pages live | [link](https://openfutures.in/index.php/career/) |
-| Peak6 | 0/1 pages live | [link](https://peak6group.wd1.myworkdayjobs.com/PEAK6) |
 | Prime Trading | 2/3 pages live | [link](https://jenniejohnson.com/company/prime-trading) [link](https://www.primetrading.co.om/career/) [link](https://primecompanies.com/careers/) |
 | Quantique (QuantM3) | no saved page attempted | none |
 | Rayleigh Research Oy | 0/1 pages live | [link](https://rayleigh.re/) |
@@ -273,13 +273,13 @@ Canonical companies after aliases: 305
 | Sovereign Blue Capital | 2/2 pages live | [link](https://sovereignscapital.com/careers) [link](https://careers.sovereigncs.com/) |
 | Los Angeles Capital Management | 1/1 pages live | [link](https://lacapm.com/careers) |
 | Market Wizards | 1/1 pages live | [link](https://marketwizards.com/careers/) |
-| Matrix Executions | 0/1 pages live | [link](https://matrixexecutions.com/careers/) |
+| Matrix Executions | 1/1 pages live | [link](https://matrixexecutions.com/careers/) |
 | Mercuria Energy America | 0/1 pages live | [link](https://mercuria.com/careers/) |
 | Millennium | 1/2 pages live | [link](https://mlp.wd5.myworkdayjobs.com/mlpcareers) [link](https://www.mlp.com/careers/) |
 | Mingshi / Minghong | 2/2 pages live | [link](https://join.mhfunds.com/index) [link](https://www.mhfunds.com/) |
 | Murano Group | no saved page attempted | none |
 | Nino Options | no saved page attempted | none |
-| Numerai | 1/1 pages live | [link](https://numer.ai/jobs) |
+| Numerai | 0/1 pages live | [link](https://numer.ai/jobs) |
 | OSTC Ltd. | 0/1 pages live | [link](https://ostc.com/careers/) |
 | Plutus Research | 1/1 pages live | [link](https://plutusresearch.com/careers/) |
 | QCP Capital | 0/1 pages live | [link](https://www.qcpgroup.com/career/) |

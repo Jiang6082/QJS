@@ -1,29 +1,29 @@
 # QJS Latest Quant Scan
 
-Last updated: 2026-11-27T14:15:36.594Z
+Last updated: 2026-11-30T10:44:24.235Z
 
 ## Summary
 
 - Companies searched: 370
 - Career pages checked: 533
-- Current retained roles: 394
-- New stable job URLs since previous scan: 0
-- No longer present since previous scan: 2
-- Missing without enough closure evidence: 205
-- Matching-role firms: 44
+- Current retained roles: 397
+- New stable job URLs since previous scan: 2
+- No longer present since previous scan: 1
+- Missing without enough closure evidence: 202
+- Matching-role firms: 45
 - Confirmed no open postings: 4
 - Openings but no matching role: 36
-- Could not fully verify: 221
+- Could not fully verify: 220
 
 ## New Roles Since Previous Scan
 
-### North America (0)
+### North America (1)
 
-_None._
+- **Peak6** - [Trading Bootcamp Micro-Internship - Summer 2027](https://peak6group.wd1.myworkdayjobs.com/PEAK6/job/Chicago-IL/Trading-Bootcamp-Micro-Internship---Summer-2027_JR105057-1) - Chicago, IL
 
-### Europe (0)
+### Europe (1)
 
-_None._
+- **Qube Research & Technologies** - [2027 – Placement Year Internship, Networks Site Reliability Engineer](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8964939002) - London
 
 ### Asia (0)
 
@@ -55,8 +55,7 @@ _None._
 
 ## No Longer Present
 
-- **Susquehanna International Group** - [Equity Research Analyst Internship: Summer 2027](https://careers.sig.com/jobs/10876?lang=en-us) - Dublin, Ireland
-- **Susquehanna International Group** - [Equity Research Internship: Summer 2027](https://careers.sig.com/jobs/11085?lang=en-us) - London, United Kingdom
+- **Balyasny Asset Management** - [Software Engineer – Physical Commodities Teams (Summer Internship)](https://bambusdev.my.site.com/s/details?jobReq=Software-Engineer---Physical-Commodities-Teams--Summer-Internship-_REQ8596) - Aalborg
 
 ## Full Reports
 

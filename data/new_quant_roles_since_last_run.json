@@ -1,39 +1,49 @@
 {
-  "generatedAt": "2026-11-27T14:18:53.519Z",
-  "baselineCommit": "70a7baef10015ba8cca19c85485a1b707f67674d",
-  "previousScanAt": "2026-11-26T01:37:08.355Z",
-  "currentScanAt": "2026-11-27T14:15:36.594Z",
-  "previousRows": 406,
-  "currentRows": 394,
-  "added": [],
-  "removed": [
+  "generatedAt": "2026-11-30T10:47:33.087Z",
+  "baselineCommit": "6d2ef698d42c9a1b731146fa54275d737b2d80e2",
+  "previousScanAt": "2026-11-27T14:15:36.594Z",
+  "currentScanAt": "2026-11-30T10:44:24.235Z",
+  "previousRows": 394,
+  "currentRows": 397,
+  "added": [
     {
-      "Company": "Susquehanna International Group",
-      "Title": "Equity Research Analyst Internship: Summer 2027",
-      "Location": "Dublin, Ireland",
-      "Region": "Europe",
-      "URL": "https://careers.sig.com/jobs/10876?lang=en-us",
-      "Source": "Official SIG jobs API",
+      "Company": "Peak6",
+      "Title": "Trading Bootcamp Micro-Internship - Summer 2027",
+      "Location": "Chicago, IL",
+      "Region": "North America",
+      "URL": "https://peak6group.wd1.myworkdayjobs.com/PEAK6/job/Chicago-IL/Trading-Bootcamp-Micro-Internship---Summer-2027_JR105057-1",
+      "Source": "Career page Workday:peak6group/PEAK6",
       "Status": "Confirmed official posting",
-      "Department": "Equity Research, Interns + Co-ops",
-      "Notes": "posted=2026-07-17T13:18:00+0000 | June 2027 Start | internship timing: Summer 2027; graduation eligibility mentions: 2027, 2028 | Overview When breaking news changes the game, what trade do you recommend in the next 10 seconds? We rely on our Equity Research analysts to be on the front lines of market information to translate it into trading ideas. As an Equity Research intern, you will be responsible for finding opportunities that other market participants may not be capitalizing on, either by discovering new information or considering existing knowledge from a different perspective. You will be embedded in our buy-side strategy-focused trading desk monitoring your own basket of stocks ranging across various sectors such as Macro, Index, ETF, Equity and more. Whether it’s interpreting an intraday headline, conveying opinions around the dynamics of a sector, or prepping in advance for a ...",
-      "lastSeenOpenAt": "2026-11-26T01:37:08.355Z",
-      "lastSeenEvidence": "recorded_scan",
-      "detectedClosedAt": "2026-11-27T14:15:36.594Z"
+      "Department": "",
+      "Notes": "career_page=https://peak6group.wd1.myworkdayjobs.com/PEAK6 | Posted 30+ Days Ago | JR105057 | revalidated_from_previous_scan=true",
+      "lastSeenOpenAt": "2026-11-26T01:37:08.355Z"
     },
     {
-      "Company": "Susquehanna International Group",
-      "Title": "Equity Research Internship: Summer 2027",
-      "Location": "London, United Kingdom",
-      "Region": "Europe",
-      "URL": "https://careers.sig.com/jobs/11085?lang=en-us",
-      "Source": "Official SIG jobs API",
+      "Company": "Qube Research & Technologies",
+      "Title": "2027 – Placement Year Internship, Networks Site Reliability Engineer",
+      "Department": "Internship - Technology",
+      "Location": "London",
+      "URL": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8964939002",
+      "Source": "Greenhouse:quberesearchandtechnologies",
       "Status": "Confirmed official posting",
-      "Department": "Equity Research, Interns + Co-ops",
-      "Notes": "posted=2026-07-17T14:10:00+0000 | June 2027 Start | internship timing: Summer 2027; graduation eligibility mentions: 2027, 2028 | Overview When breaking news changes the game, what trade do you recommend in the next 10 seconds? We rely on our Equity Research analysts to be on the front lines of market information to translate it into trading ideas. As an Equity Research intern, you will be responsible for finding opportunities that other market participants may not be capitalizing on, either by discovering new information or considering existing knowledge from a different perspective. You will be embedded in our buy-side strategy-focused trading desk monitoring your own basket of stocks ranging across various sectors such as Macro, Index, ETF, Equity and more. Whether it’s interpreting an intraday headline, conveying opinions around the dynamics of a sector, or prepping in advance for a ...",
-      "lastSeenOpenAt": "2026-11-26T01:37:08.355Z",
+      "Notes": "posted=2026-11-30T04:50:59-05:00; internship timing not stated in title; undergrad/BS/MS language found",
+      "Region": "Europe"
+    }
+  ],
+  "removed": [
+    {
+      "Company": "Balyasny Asset Management",
+      "Title": "Software Engineer – Physical Commodities Teams (Summer Internship)",
+      "Department": "Investment Professionals",
+      "Location": "Aalborg",
+      "URL": "https://bambusdev.my.site.com/s/details?jobReq=Software-Engineer---Physical-Commodities-Teams--Summer-Internship-_REQ8596",
+      "Source": "Official Balyasny Salesforce Experience Cloud feed",
+      "Status": "Confirmed official posting",
+      "Notes": "career_page=https://bambusdev.my.site.com/s/ | Posted 74 Days Ago | requisition=REQ8596 | department=Investment Professionals | experience=Internships",
+      "Region": "Remote / Unspecified",
+      "lastSeenOpenAt": "2026-11-27T14:15:36.594Z",
       "lastSeenEvidence": "recorded_scan",
-      "detectedClosedAt": "2026-11-27T14:15:36.594Z"
+      "detectedClosedAt": "2026-11-30T10:44:24.235Z"
     }
   ],
   "pending": [
@@ -444,18 +454,6 @@
       "URL": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/xf-5ae2f1abc6f7/candidate/so/pm/1/pl/1/opp/21270-2027-Institutional-Equity-Division-Quantitative-Finance-Summer-Analyst-Associate-Program-Hong-Kong/en-GB",
       "Source": "Official Morgan Stanley campus posting",
       "Status": "Confirmed official posting"
-    },
-    {
-      "Company": "Peak6",
-      "Title": "Trading Bootcamp Micro-Internship - Summer 2027",
-      "Location": "Chicago, IL",
-      "Region": "North America",
-      "URL": "https://peak6group.wd1.myworkdayjobs.com/PEAK6/job/Chicago-IL/Trading-Bootcamp-Micro-Internship---Summer-2027_JR105057-1",
-      "Source": "Career page Workday:peak6group/PEAK6",
-      "Status": "Confirmed official posting",
-      "Department": "",
-      "Notes": "career_page=https://peak6group.wd1.myworkdayjobs.com/PEAK6 | Posted 30+ Days Ago | JR105057",
-      "lastSeenOpenAt": "2026-11-26T01:37:08.355Z"
     },
     {
       "Company": "Peak6",
@@ -918,18 +916,6 @@
       "Department": "",
       "Notes": "career_page=https://bpinternational.wd3.myworkdayjobs.com/bpCareers | Posted 29 Days Ago | RQ115469",
       "lastSeenOpenAt": "2026-10-06T10:47:49.053Z"
-    },
-    {
-      "Company": "BP",
-      "Title": "Summer Internship-Technology-Enterprise Technology- Malaysia",
-      "Location": "Malaysia - Kuala Lumpur",
-      "Region": "Asia",
-      "URL": "https://bpinternational.wd3.myworkdayjobs.com/bpCareers/job/Malaysia---Kuala-Lumpur/Summer-Internship-Technology-Enterprise-Technology--Malaysia_RQ115470-1",
-      "Source": "Career page Workday:bpinternational/bpCareers",
-      "Status": "Confirmed official posting",
-      "Department": "",
-      "Notes": "career_page=https://bpinternational.wd3.myworkdayjobs.com/bpCareers | Posted 30+ Days Ago | RQ115470",
-      "lastSeenOpenAt": "2026-11-15T11:44:48.769Z"
     },
     {
       "Company": "Gunvor",
@@ -1566,6 +1552,18 @@
       "Notes": "career_page=https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/ | Posted 30+ Days Ago | R266475",
       "Region": "North America",
       "lastSeenOpenAt": "2026-11-12T11:18:10.244Z"
+    },
+    {
+      "Company": "BlackRock",
+      "Title": "2027 Quantitative Masters Internship Program - Technology - Analytics & Modeling - New York",
+      "Department": "",
+      "Location": "New York, NY",
+      "URL": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/XMLNAME-2027-Quantitative-Masters-Internship-Program---Technology---Analytics---Modeling---New-York_R266477",
+      "Source": "Career page Workday:blackrock/BlackRock_Professional",
+      "Status": "Confirmed official posting",
+      "Notes": "career_page=https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/ | Posted 6 Days Ago | R266477 | revalidated_from_previous_scan=true",
+      "Region": "North America",
+      "lastSeenOpenAt": "2026-11-27T14:15:36.594Z"
     },
     {
       "Company": "BlackRock",
@@ -2252,18 +2250,6 @@
       "lastSeenOpenAt": "2026-11-26T01:37:08.355Z"
     },
     {
-      "Company": "BP",
-      "Title": "Polytechnic Internship - Supply, Trading & Shipping - Singapore (2027)",
-      "Department": "",
-      "Location": "Singapore - Singapore",
-      "URL": "https://bpinternational.wd3.myworkdayjobs.com/bpCareers/job/Singapore---Singapore/Polytechnic-Internship---Supply--Trading---Shipping---Singapore--2027-_RQ117480-1",
-      "Source": "Career page Workday:bpinternational/bpCareers",
-      "Status": "Confirmed official posting",
-      "Notes": "career_page=https://bpinternational.wd3.myworkdayjobs.com/bpCareers | Posted 13 Days Ago | RQ117480",
-      "Region": "Asia",
-      "lastSeenOpenAt": "2026-11-18T11:31:53.769Z"
-    },
-    {
       "Company": "Deutsche Bank",
       "Title": "Internship Regional Management, Corporate Strategy e Sustainability (f/m/x)",
       "Department": "",
@@ -2321,18 +2307,6 @@
       "Status": "Confirmed official posting",
       "Notes": "career_page=https://invesco.wd1.myworkdayjobs.com/IVZ | Posted 6 Days Ago | R-15889",
       "Region": "Europe",
-      "lastSeenOpenAt": "2026-11-15T11:44:48.769Z"
-    },
-    {
-      "Company": "Barclays",
-      "Title": "Sales, Trading and Structuring Off Cycle Internship Programme 2027 Dubai",
-      "Department": "",
-      "Location": "Dubai International Financial Centre, Dubai",
-      "URL": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Dubai-International-Financial-Centre-Dubai/Sales--Trading-and-Structuring-Off-Cycle-Internship-Programme-2027-Dubai_JR-0000125149",
-      "Source": "Career page Workday:barclays/External_Career_Site_Barclays",
-      "Status": "Confirmed official posting",
-      "Notes": "career_page=https://search.jobs.barclays/search-jobs/early/22545/1/1 | Posted 5 Days Ago | JR-0000125149",
-      "Region": "Middle East",
       "lastSeenOpenAt": "2026-11-15T11:44:48.769Z"
     },
     {

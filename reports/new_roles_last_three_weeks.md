@@ -1,12 +1,12 @@
-# Roles posted 2026-11-07 → 2026-11-27 (13 with source posting dates)
+# Roles posted 2026-11-10 → 2026-11-30 (15 with source posting dates)
 
 _Dates come from employer publication fields or dated relative labels. Relative labels have day-level precision; source publication dates can reflect a repost. Internship start dates and edit timestamps are not release dates._
 
 ## Schonfeld (4)
 
 - **2026-11-19** — [2027 PhD Quantitative Research Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8400915) — London, England, United Kingdom
-- **2026-11-11** — [2027 Software Engineering Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8356747) — Singapore, Central, Singapore
 - **2026-11-11** — [2027 Software Engineering Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8346891) — Hong Kong, Hong Kong
+- **2026-11-11** — [2027 Software Engineering Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8356747) — Singapore, Central, Singapore
 - **2026-11-11** — [2027 Systematic COO Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8244307) — Hong Kong, Hong Kong
 
 ## Susquehanna International Group (3)
@@ -25,6 +25,10 @@ _Dates come from employer publication fields or dated relative labels. Relative 
 - **2026-11-16** — [DeFi Quant Trader Intern (Credit) - London](https://jobs.ashbyhq.com/Keyrock/959a9226-816b-4894-80e6-feaa79018d03) — London
 - **2026-11-16** — [Innovation Quant Developer Intern (DeFi/Corporate Development) - London](https://jobs.ashbyhq.com/Keyrock/99a38fdd-4250-42b9-a92b-5c0f48d563fd) — London
 
+## Qube Research & Technologies (1)
+
+- **2026-11-30** — [2027 – Placement Year Internship, Networks Site Reliability Engineer](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8964939002) — London
+
 ## Balyasny Asset Management (1)
 
 - **2026-11-20** — [Quantitative Researcher (Off Cycle Internship)](https://bambusdev.my.site.com/s/details?jobReq=Quantitative-Researcher--Off-Cycle-Internship-_REQ8058) — Hong Kong _(relative source date)_
@@ -32,6 +36,10 @@ _Dates come from employer publication fields or dated relative labels. Relative 
 ## ExodusPoint (1)
 
 - **2026-11-13** — [Quantitative Internship – Hong Kong](https://job-boards.greenhouse.io/exoduspoint/jobs/8943351002) — Hong Kong
+
+## Barclays (1)
+
+- **2026-11-10** — [Sales, Trading and Structuring Off Cycle Internship Programme 2027 Dubai](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Dubai-International-Financial-Centre-Dubai/Sales--Trading-and-Structuring-Off-Cycle-Internship-Programme-2027-Dubai_JR-0000125149) — Dubai International Financial Centre, Dubai _(relative source date)_
 
 ## First seen in this window, source posting date unavailable (4)
 

@@ -1,9 +1,13 @@
 # Closed / Removed Roles History
 
-Total closure events recorded: 327
-Last updated: 2026-11-27T14:15:36.594Z
+Total closure events recorded: 328
+Last updated: 2026-11-30T10:44:24.235Z
 
 Closures require two independent successful observations of absence from the role's own official source. Detected closed is the confirmation time, not the employer's exact closing time. Legacy entries may have an unknown last-seen time. Reopened roles are annotated; a later closure is a separate event.
+
+### 2026-11-30 (1)
+
+- **Balyasny Asset Management** - [Software Engineer – Physical Commodities Teams (Summer Internship)](https://bambusdev.my.site.com/s/details?jobReq=Software-Engineer---Physical-Commodities-Teams--Summer-Internship-_REQ8596) - Aalborg
 
 ### 2026-11-27 (2)
 

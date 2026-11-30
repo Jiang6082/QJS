@@ -1,12 +1,26 @@
 {
-  "generatedAt": "2026-11-27T14:18:53.848Z",
-  "currentScanAt": "2026-11-27T14:15:36.594Z",
-  "total": 601,
-  "active": 264,
-  "notDetected": 337,
-  "newSincePreviousScan": 0,
+  "generatedAt": "2026-11-30T10:47:33.356Z",
+  "currentScanAt": "2026-11-30T10:44:24.235Z",
+  "total": 602,
+  "active": 267,
+  "notDetected": 335,
+  "newSincePreviousScan": 2,
   "manuallyRecovered": 5,
   "roles": [
+    {
+      "Company": "Qube Research & Technologies",
+      "Title": "2027 – Placement Year Internship, Networks Site Reliability Engineer",
+      "Location": "London",
+      "URL": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8964939002",
+      "Source": "Greenhouse:quberesearchandtechnologies",
+      "source_status": "Confirmed official posting",
+      "release_date": "2026-11-30",
+      "first_seen": "2026-11-30",
+      "discovery_note": null,
+      "manually_verified": false,
+      "verifiedAt": null,
+      "status": "active"
+    },
     {
       "Company": "Goldman Sachs",
       "Title": "2027 | EMEA | Dubai | FICC & Equities (Sales & Trading) | Seasonal/Off Cycle Internship",
@@ -260,6 +274,20 @@
       "status": "active"
     },
     {
+      "Company": "Barclays",
+      "Title": "Sales, Trading and Structuring Off Cycle Internship Programme 2027 Dubai",
+      "Location": "Dubai International Financial Centre, Dubai",
+      "URL": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Dubai-International-Financial-Centre-Dubai/Sales--Trading-and-Structuring-Off-Cycle-Internship-Programme-2027-Dubai_JR-0000125149",
+      "Source": "Career page Workday:barclays/External_Career_Site_Barclays",
+      "source_status": "Confirmed official posting",
+      "release_date": "2026-11-10",
+      "first_seen": "2026-11-11",
+      "discovery_note": null,
+      "manually_verified": false,
+      "verifiedAt": null,
+      "status": "active"
+    },
+    {
       "Company": "Jane Street",
       "Title": "Formal Methods Research and Development",
       "Location": "London",
@@ -324,6 +352,20 @@
       "source_status": "Confirmed official posting",
       "release_date": "2026-11-06",
       "first_seen": "2026-11-06",
+      "discovery_note": null,
+      "manually_verified": false,
+      "verifiedAt": null,
+      "status": "active"
+    },
+    {
+      "Company": "BP",
+      "Title": "Polytechnic Internship - Supply, Trading & Shipping - Singapore (2027)",
+      "Location": "Singapore - Singapore",
+      "URL": "https://bpinternational.wd3.myworkdayjobs.com/bpCareers/job/Singapore---Singapore/Polytechnic-Internship---Supply--Trading---Shipping---Singapore--2027-_RQ117480-1",
+      "Source": "Career page Workday:bpinternational/bpCareers",
+      "source_status": "Confirmed official posting",
+      "release_date": "2026-11-05",
+      "first_seen": "2026-11-05",
       "discovery_note": null,
       "manually_verified": false,
       "verifiedAt": null,
@@ -1254,20 +1296,6 @@
       "status": "active"
     },
     {
-      "Company": "BlackRock",
-      "Title": "2027 Quantitative Masters Internship Program - Technology - Analytics & Modeling - New York",
-      "Location": "New York, NY",
-      "URL": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/XMLNAME-2027-Quantitative-Masters-Internship-Program---Technology---Analytics---Modeling---New-York_R266477",
-      "Source": "Career page Workday:blackrock/BlackRock_Professional",
-      "source_status": "Confirmed official posting",
-      "release_date": "2026-09-15",
-      "first_seen": "2026-09-15",
-      "discovery_note": null,
-      "manually_verified": false,
-      "verifiedAt": null,
-      "status": "active"
-    },
-    {
       "Company": "DV Trading",
       "Title": "2027 Quantitative Research Intern (DV QES)",
       "Location": "Hong Kong",
@@ -1304,20 +1332,6 @@
       "source_status": "Confirmed official posting",
       "release_date": "2026-09-15",
       "first_seen": "2026-09-15",
-      "discovery_note": null,
-      "manually_verified": false,
-      "verifiedAt": null,
-      "status": "active"
-    },
-    {
-      "Company": "Balyasny Asset Management",
-      "Title": "Software Engineer – Physical Commodities Teams (Summer Internship)",
-      "Location": "Aalborg",
-      "URL": "https://bambusdev.my.site.com/s/details?jobReq=Software-Engineer---Physical-Commodities-Teams--Summer-Internship-_REQ8596",
-      "Source": "Official Balyasny Salesforce Experience Cloud feed",
-      "source_status": "Confirmed official posting",
-      "release_date": "2026-09-14",
-      "first_seen": "2026-09-14",
       "discovery_note": null,
       "manually_verified": false,
       "verifiedAt": null,
@@ -1710,6 +1724,20 @@
       "source_status": "Confirmed official posting",
       "release_date": "2026-09-08",
       "first_seen": "2026-09-09",
+      "discovery_note": null,
+      "manually_verified": false,
+      "verifiedAt": null,
+      "status": "active"
+    },
+    {
+      "Company": "BP",
+      "Title": "Summer Internship-Technology-Enterprise Technology- Malaysia",
+      "Location": "Malaysia - Kuala Lumpur",
+      "URL": "https://bpinternational.wd3.myworkdayjobs.com/bpCareers/job/Malaysia---Kuala-Lumpur/Summer-Internship-Technology-Enterprise-Technology--Malaysia_RQ115470-1",
+      "Source": "Career page Workday:bpinternational/bpCareers",
+      "source_status": "Confirmed official posting",
+      "release_date": "2026-09-07",
+      "first_seen": "2026-09-07",
       "discovery_note": null,
       "manually_verified": false,
       "verifiedAt": null,
@@ -2342,7 +2370,7 @@
       "first_seen": "2026-08-21",
       "discovery_note": "The official Ashby board is nested inside a Wix HTML iframe and is not discovered from the configured outer careers page.",
       "manually_verified": true,
-      "verifiedAt": "2026-11-27",
+      "verifiedAt": "2026-11-30",
       "status": "active"
     },
     {
@@ -3186,6 +3214,20 @@
       "status": "active"
     },
     {
+      "Company": "Peak6",
+      "Title": "Trading Bootcamp Micro-Internship - Summer 2027",
+      "Location": "Chicago, IL",
+      "URL": "https://peak6group.wd1.myworkdayjobs.com/PEAK6/job/Chicago-IL/Trading-Bootcamp-Micro-Internship---Summer-2027_JR105057-1",
+      "Source": "Career page Workday:peak6group/PEAK6",
+      "source_status": "Confirmed official posting",
+      "release_date": "2026-08-11",
+      "first_seen": "2026-08-21",
+      "discovery_note": null,
+      "manually_verified": false,
+      "verifiedAt": null,
+      "status": "active"
+    },
+    {
       "Company": "Quantbot Technologies",
       "Title": "Data Trading Analyst Summer Internship - 2027 [Hong Kong]",
       "Location": "Hong Kong",
@@ -3658,7 +3700,7 @@
       "first_seen": "2026-08-21",
       "discovery_note": "The official Ashby board is nested inside a Wix HTML iframe and is not discovered from the configured outer careers page.",
       "manually_verified": true,
-      "verifiedAt": "2026-11-27",
+      "verifiedAt": "2026-11-30",
       "status": "active"
     },
     {
@@ -3672,7 +3714,7 @@
       "first_seen": "2026-08-21",
       "discovery_note": "The official Ashby board is nested inside a Wix HTML iframe and is not discovered from the configured outer careers page.",
       "manually_verified": true,
-      "verifiedAt": "2026-11-27",
+      "verifiedAt": "2026-11-30",
       "status": "active"
     },
     {
@@ -3686,7 +3728,7 @@
       "first_seen": "2026-08-21",
       "discovery_note": "The official Ashby board is nested inside a Wix HTML iframe and is not discovered from the configured outer careers page.",
       "manually_verified": true,
-      "verifiedAt": "2026-11-27",
+      "verifiedAt": "2026-11-30",
       "status": "active"
     },
     {
@@ -3700,7 +3742,7 @@
       "first_seen": "2026-08-21",
       "discovery_note": "The official Ashby board is nested inside a Wix HTML iframe and is not discovered from the configured outer careers page.",
       "manually_verified": true,
-      "verifiedAt": "2026-11-27",
+      "verifiedAt": "2026-11-30",
       "status": "active"
     },
     {
@@ -3802,20 +3844,6 @@
       "status": "not_detected"
     },
     {
-      "Company": "Barclays",
-      "Title": "Sales, Trading and Structuring Off Cycle Internship Programme 2027 Dubai",
-      "Location": "Dubai International Financial Centre, Dubai",
-      "URL": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Dubai-International-Financial-Centre-Dubai/Sales--Trading-and-Structuring-Off-Cycle-Internship-Programme-2027-Dubai_JR-0000125149",
-      "Source": "Career page Workday:barclays/External_Career_Site_Barclays",
-      "source_status": "Confirmed official posting",
-      "release_date": "2026-11-10",
-      "first_seen": "2026-11-11",
-      "discovery_note": null,
-      "manually_verified": false,
-      "verifiedAt": null,
-      "status": "not_detected"
-    },
-    {
       "Company": "BMO Capital Markets",
       "Title": "Treasury & Payment Solutions Strategy Intern, Summer 2027 (10 weeks)",
       "Location": "Chicago, IL, USA",
@@ -3880,20 +3908,6 @@
       "source_status": "Confirmed official posting",
       "release_date": "2026-11-06",
       "first_seen": "2026-11-06",
-      "discovery_note": null,
-      "manually_verified": false,
-      "verifiedAt": null,
-      "status": "not_detected"
-    },
-    {
-      "Company": "BP",
-      "Title": "Polytechnic Internship - Supply, Trading & Shipping - Singapore (2027)",
-      "Location": "Singapore - Singapore",
-      "URL": "https://bpinternational.wd3.myworkdayjobs.com/bpCareers/job/Singapore---Singapore/Polytechnic-Internship---Supply--Trading---Shipping---Singapore--2027-_RQ117480-1",
-      "Source": "Career page Workday:bpinternational/bpCareers",
-      "source_status": "Confirmed official posting",
-      "release_date": "2026-11-05",
-      "first_seen": "2026-11-05",
       "discovery_note": null,
       "manually_verified": false,
       "verifiedAt": null,
@@ -5931,6 +5945,20 @@
     },
     {
       "Company": "BlackRock",
+      "Title": "2027 Quantitative Masters Internship Program - Technology - Analytics & Modeling - New York",
+      "Location": "New York, NY",
+      "URL": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/XMLNAME-2027-Quantitative-Masters-Internship-Program---Technology---Analytics---Modeling---New-York_R266477",
+      "Source": "Career page Workday:blackrock/BlackRock_Professional",
+      "source_status": "Confirmed official posting",
+      "release_date": "2026-09-15",
+      "first_seen": "2026-09-15",
+      "discovery_note": null,
+      "manually_verified": false,
+      "verifiedAt": null,
+      "status": "not_detected"
+    },
+    {
+      "Company": "BlackRock",
       "Title": "2027 Quantitative Masters Internship Program - Technology - Analytics & Modeling - San Francisco",
       "Location": "San Francisco, CA",
       "URL": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/San-Francisco-CA/XMLNAME-2027-Quantitative-Masters-Internship-Program---Technology---Analytics---Modeling---San-Francisco_R266476",
@@ -6036,6 +6064,20 @@
       "source_status": "Confirmed official posting",
       "release_date": "2026-09-14",
       "first_seen": "2026-09-15",
+      "discovery_note": null,
+      "manually_verified": false,
+      "verifiedAt": null,
+      "status": "not_detected"
+    },
+    {
+      "Company": "Balyasny Asset Management",
+      "Title": "Software Engineer – Physical Commodities Teams (Summer Internship)",
+      "Location": "Aalborg",
+      "URL": "https://bambusdev.my.site.com/s/details?jobReq=Software-Engineer---Physical-Commodities-Teams--Summer-Internship-_REQ8596",
+      "Source": "Official Balyasny Salesforce Experience Cloud feed",
+      "source_status": "Confirmed official posting",
+      "release_date": "2026-09-14",
+      "first_seen": "2026-09-14",
       "discovery_note": null,
       "manually_verified": false,
       "verifiedAt": null,
@@ -6690,20 +6732,6 @@
       "Title": "Summer Internship-Technology-Data & AI- Malaysia",
       "Location": "Malaysia - Kuala Lumpur",
       "URL": "https://bpinternational.wd3.myworkdayjobs.com/bpCareers/job/Malaysia---Kuala-Lumpur/Summer-Internship-Technology-Data---AI--Malaysia_RQ115469-2",
-      "Source": "Career page Workday:bpinternational/bpCareers",
-      "source_status": "Confirmed official posting",
-      "release_date": "2026-09-07",
-      "first_seen": "2026-09-07",
-      "discovery_note": null,
-      "manually_verified": false,
-      "verifiedAt": null,
-      "status": "not_detected"
-    },
-    {
-      "Company": "BP",
-      "Title": "Summer Internship-Technology-Enterprise Technology- Malaysia",
-      "Location": "Malaysia - Kuala Lumpur",
-      "URL": "https://bpinternational.wd3.myworkdayjobs.com/bpCareers/job/Malaysia---Kuala-Lumpur/Summer-Internship-Technology-Enterprise-Technology--Malaysia_RQ115470-1",
       "Source": "Career page Workday:bpinternational/bpCareers",
       "source_status": "Confirmed official posting",
       "release_date": "2026-09-07",
@@ -8021,20 +8049,6 @@
       "Location": "New York, New York",
       "URL": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/New-York-New-York/Early-Career-Intern---Investments--Risk-_R-15052-1",
       "Source": "Career page Workday:invesco/IVZ",
-      "source_status": "Confirmed official posting",
-      "release_date": "2026-08-11",
-      "first_seen": "2026-08-21",
-      "discovery_note": null,
-      "manually_verified": false,
-      "verifiedAt": null,
-      "status": "not_detected"
-    },
-    {
-      "Company": "Peak6",
-      "Title": "Trading Bootcamp Micro-Internship - Summer 2027",
-      "Location": "Chicago, IL",
-      "URL": "https://peak6group.wd1.myworkdayjobs.com/PEAK6/job/Chicago-IL/Trading-Bootcamp-Micro-Internship---Summer-2027_JR105057-1",
-      "Source": "Career page Workday:peak6group/PEAK6",
       "source_status": "Confirmed official posting",
       "release_date": "2026-08-11",
       "first_seen": "2026-08-21",
