@@ -1,9 +1,26 @@
 # Closed / Removed Roles History
 
-Total closure events recorded: 328
-Last updated: 2026-11-30T10:44:24.235Z
+Total closure events recorded: 342
+Last updated: 2026-12-02T11:40:45.736Z
 
 Closures require two independent successful observations of absence from the role's own official source. Detected closed is the confirmation time, not the employer's exact closing time. Legacy entries may have an unknown last-seen time. Reopened roles are annotated; a later closure is a separate event.
+
+### 2026-12-02 (14)
+
+- **Belvedere Trading** - [Quantitative Trading Intern - Summer 2027](https://jobs.lever.co/belvederetrading/cbde47db-c60b-4339-a8f4-a8e4f30505ab) - Chicago, Illinois
+- **Belvedere Trading** - [Quantitative Trading Intern - Winter Quarter 2027](https://jobs.lever.co/belvederetrading/8f06f221-8777-4a4d-b035-40882db5f4a0) - Chicago, Illinois
+- **IMC Financial Markets** - [Quantitative Trader Intern - Summer 2027](https://job-boards.eu.greenhouse.io/imc/jobs/4823923101) - Chicago, United States
+- **IMC Financial Markets** - [Software Engineer Intern - Summer 2027](https://job-boards.eu.greenhouse.io/imc/jobs/4823924101) - Chicago, United States
+- **IMC Trading** - [Quantitative Research Intern 2027](https://job-boards.eu.greenhouse.io/imc/jobs/4941208101) - Hong Kong, Hong Kong
+- **IMC Trading** - [Software Engineer Intern](https://job-boards.eu.greenhouse.io/imc/jobs/4667854101) - Amsterdam, Netherlands
+- **IMC Trading** - [Quantitative Trader Intern 2027](https://job-boards.eu.greenhouse.io/imc/jobs/4941205101) - Hong Kong, Hong Kong
+- **Jane Street** - [Sales and Trading](https://www.janestreet.com/join-jane-street/position/8347385002/) - New York
+- **Jump Trading** - [Campus C++ Software Engineer (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8027946) - Singapore
+- **Jump Trading** - [Campus Python Software Engineer (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8027955) - Singapore
+- **DV Trading** - [Trading Intern - Summer 2027 (DV Commodities)](https://job-boards.greenhouse.io/dvtrading/jobs/4719134005) - New York
+- **Goldman Sachs** - [2027 | Japan | Tokyo | Global Investment Research | Summer Analyst](https://higher.gs.com/roles/170821) - Tokyo, Japan
+- **Bracebridge Capital** - [Northeastern University Software Engineer - Business Intelligence Co-op](https://job-boards.greenhouse.io/bracebridgecapital/jobs/4744999005) - Boston
+- **Man Group** - [Systematic Fast Trading Intern](https://job-boards.eu.greenhouse.io/mangroup/jobs/5012801101) - New York
 
 ### 2026-11-30 (1)
 
