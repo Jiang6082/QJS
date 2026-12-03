@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-02T11:44:48.965Z",
-  "currentScanAt": "2026-12-02T11:40:45.736Z",
+  "generatedAt": "2026-12-03T21:50:59.749Z",
+  "currentScanAt": "2026-12-03T21:47:57.356Z",
   "scope": "quant",
-  "since": "2026-11-12",
-  "until": "2026-12-02",
-  "count": 14,
+  "since": "2026-11-13",
+  "until": "2026-12-03",
+  "count": 12,
   "roles": [
     {
       "Company": "Goldman Sachs",
@@ -16,7 +16,7 @@
       "Status": "Confirmed official posting",
       "Notes": "posted=2026-12-02 | role_id=190268 | program=Seasonal | division=Global Investment Research Division",
       "Region": "Asia",
-      "scanAt": "2026-12-02T11:40:45.736Z",
+      "scanAt": "2026-12-03T21:47:57.356Z",
       "date": "2026-12-02",
       "dateEvidence": "employer_field"
     },
@@ -28,10 +28,10 @@
       "URL": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8964939002",
       "Source": "Greenhouse:quberesearchandtechnologies",
       "Status": "Confirmed official posting",
-      "Notes": "posted=2026-11-30T04:50:59-05:00; internship timing not stated in title; undergrad/BS/MS language found | posted=2026-11-30T04:50:59-05:00 | revalidated_from_previous_scan=true",
+      "Notes": "posted=2026-11-30T04:50:59-05:00; internship timing not stated in title; undergrad/BS/MS language found | posted=2026-11-30T04:50:59-05:00 | posted=2026-11-30T04:50:59-05:00 | revalidated_from_previous_scan=true",
       "Region": "Europe",
-      "lastSeenOpenAt": "2026-11-30T10:44:24.235Z",
-      "scanAt": "2026-12-02T11:40:45.736Z",
+      "lastSeenOpenAt": "2026-12-02T11:40:45.736Z",
+      "scanAt": "2026-12-03T21:47:57.356Z",
       "date": "2026-11-30",
       "dateEvidence": "employer_field"
     },
@@ -45,7 +45,7 @@
       "Status": "Confirmed official posting",
       "Notes": "posted=2026-11-25 | role_id=189835 | program=Seasonal | division=Global Banking & Markets",
       "Region": "Middle East",
-      "scanAt": "2026-12-02T11:40:45.736Z",
+      "scanAt": "2026-12-03T21:47:57.356Z",
       "date": "2026-11-25",
       "dateEvidence": "employer_field"
     },
@@ -57,9 +57,9 @@
       "URL": "https://bambusdev.my.site.com/s/details?jobReq=Quantitative-Researcher--Off-Cycle-Internship-_REQ8058",
       "Source": "Official Balyasny Salesforce Experience Cloud feed",
       "Status": "Confirmed official posting",
-      "Notes": "career_page=https://bambusdev.my.site.com/s/ | Posted 12 Days Ago | requisition=REQ8058 | department=Investment Professionals | experience=Internships",
+      "Notes": "career_page=https://bambusdev.my.site.com/s/ | Posted 13 Days Ago | requisition=REQ8058 | department=Investment Professionals | experience=Internships",
       "Region": "Asia",
-      "scanAt": "2026-12-02T11:40:45.736Z",
+      "scanAt": "2026-12-03T21:47:57.356Z",
       "date": "2026-11-20",
       "dateEvidence": "employer_relative_label"
     },
@@ -73,7 +73,7 @@
       "Status": "Confirmed official posting",
       "Notes": "posted=2026-11-19 | role_id=189444 | program=Seasonal | division=Global Banking & Markets",
       "Region": "Europe",
-      "scanAt": "2026-12-02T11:40:45.736Z",
+      "scanAt": "2026-12-03T21:47:57.356Z",
       "date": "2026-11-19",
       "dateEvidence": "employer_field"
     },
@@ -87,23 +87,9 @@
       "Status": "Confirmed official posting",
       "Notes": "posted=2026-11-19T10:56:23-05:00 | career_page=https://job-boards.greenhouse.io/schonfeld?error=true | company_wrapper=https://job-boards.greenhouse.io/job?gh_jid=8400915 | internship timing not stated in title | The Role We are seeking exceptional PhD candidates to join our Quantitative Research teams in the London metro area where they will work with other researchers and developers on various research projects, including the design of novel predictive signals and the enhancement of our algorithms for prediction, trade execution, portfolio construction, risk management, among others. Interns will have an opportunity to meaningfully contribute to all facets of running a successful quantitative trading business and help it grow and diversify. What You’ll Do Depending on the portfolio manager team you join, as a Quantitative Researcher Intern you will be directly responsible for furtherin...",
       "Region": "Europe",
-      "scanAt": "2026-12-02T11:40:45.736Z",
+      "scanAt": "2026-12-03T21:47:57.356Z",
       "date": "2026-11-19",
       "dateEvidence": "employer_field"
-    },
-    {
-      "Company": "Deutsche Bank",
-      "Title": "Internship – Fixed Income Sales and Trading (f/m/x)",
-      "Department": "",
-      "Location": "Zürich Uraniastrasse 9",
-      "URL": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Zrich-Uraniastrasse-9/Internship---Fixed-Income-Sales-and-Trading--f-m-x-_R0457690",
-      "Source": "Career page Workday:db/DBWebsite",
-      "Status": "Confirmed official posting",
-      "Notes": "career_page=https://db.wd3.myworkdayjobs.com/DBWebsite/ | Posted 14 Days Ago | R0457690",
-      "Region": "Remote / Unspecified",
-      "scanAt": "2026-12-02T11:40:45.736Z",
-      "date": "2026-11-18",
-      "dateEvidence": "employer_relative_label"
     },
     {
       "Company": "Keyrock",
@@ -115,7 +101,7 @@
       "Status": "Confirmed official posting",
       "Notes": "posted=2026-11-16T13:02:21.716+00:00 | career_page=https://jobs.ashbyhq.com/keyrock | internship timing not stated in title | DeFi Quant Trader Intern (Credit) Since 2017, Keyrock has been a change-maker in digital assets. We're a global, remote-first team of 200+ people across 40+ nationalities, with hubs in Brussels, London, Paris and New York. We provide liquidity across 80+ centralized and decentralized exchanges - a position cemented by our Series C, led by SC Ventures. Today we run a full spectrum of capital markets businesses across centralized and on-chain venues: market making, high-frequency trading, options, OTC, DeFi trading desks, advisory, and asset management. We're building toward the agentic investment banking capabilities for the era of digital finance. A proprietary agentic layer runs the mechanics of the market, so our people can focus on the work code cannot do: the ...",
       "Region": "Europe",
-      "scanAt": "2026-12-02T11:40:45.736Z",
+      "scanAt": "2026-12-03T21:47:57.356Z",
       "date": "2026-11-16",
       "dateEvidence": "employer_field"
     },
@@ -129,7 +115,7 @@
       "Status": "Confirmed official posting",
       "Notes": "posted=2026-11-16T21:34:10.506+00:00 | employmentType=Intern | career_page=https://jobs.ashbyhq.com/keyrock | internship timing not stated in title | Innovation Quant Developer: Intern - DeFi/Corporate Development Since 2017, Keyrock has been a change-maker in digital assets. We're a global, remote-first team of 200+ people across 40+ nationalities, with hubs in Brussels, London, Paris and New York. We provide liquidity across 80+ centralized and decentralized exchanges - a position cemented by our Series C, led by SC Ventures. Today we run a full spectrum of capital markets businesses across centralized and on-chain venues: market making, high-frequency trading, options, OTC, DeFi trading desks, advisory, and asset management. We're building toward the agentic investment banking capabilities for the era of digital finance. A proprietary agentic layer runs the mechanics of the market, so...",
       "Region": "Europe",
-      "scanAt": "2026-12-02T11:40:45.736Z",
+      "scanAt": "2026-12-03T21:47:57.356Z",
       "date": "2026-11-16",
       "dateEvidence": "employer_field"
     },
@@ -143,7 +129,7 @@
       "Status": "Confirmed official posting",
       "Notes": "posted=2026-11-16T04:17:00+0000 | November 2027 Start | internship timing not stated in title; graduation eligibility mentions: 2028 | Overview Susquehanna is looking for penultimate year students who are interested in using decision science to solve problems in the world around them to join our 2027 Quantitative Trader Internship Program. Susquehanna is a global quantitative trading firm powered by scientific rigor, curiosity, and innovation. Our culture is intellectually driven and highly collaborative, bringing together researchers, engineers, and traders to design and deploy impactful strategies in our systematic trading environment. To meet the unique challenges of global markets, Susquehanna applies machine learning and advanced quantitative research to vast datasets in order to uncover actionable insights and build effective strategies. By uniting deep market expertise with cuttin...",
       "Region": "Oceania",
-      "scanAt": "2026-12-02T11:40:45.736Z",
+      "scanAt": "2026-12-03T21:47:57.356Z",
       "date": "2026-11-16",
       "dateEvidence": "employer_field"
     },
@@ -157,7 +143,7 @@
       "Status": "Confirmed official posting",
       "Notes": "posted=2026-11-16T04:18:00+0000 | November 2027 Start | internship timing not stated in title; graduation eligibility mentions: 2028 | Overview As a Trading Operations Analyst Intern, you will gain exposure to the full life cycle of Susquehanna’s trading activity and develop a strong foundational understanding of the industry and the dynamic environment in which we operate. Trading Operations sits at the intersection of trading, technology, and external counterparties - providing you with the opportunity to build meaningful relationships and contribute to impactful projects that drive our success. Throughout your internship, you’ll work closely with our core team and rotate across different trading desks such as Options, ETF, Treasury and Equity Finance, gaining hands-on experience. Each rotation is designed to deepen your knowledge and broaden your perspective on how our trading ecosyst...",
       "Region": "Oceania",
-      "scanAt": "2026-12-02T11:40:45.736Z",
+      "scanAt": "2026-12-03T21:47:57.356Z",
       "date": "2026-11-16",
       "dateEvidence": "employer_field"
     },
@@ -171,7 +157,7 @@
       "Status": "Confirmed official posting",
       "Notes": "posted=2026-11-15T23:50:00+0000 | November 2027 Start | internship timing not stated in title; graduation eligibility mentions: 2029 | Overview Susquehanna is looking for highly motivated full-time students for our 10-week trading system engineering summer internship program based at our Sydney Headquarters. This program is open to students currently enrolled at universities in Australia and New Zealand. This is a computationally intensive role that will allow you to use your strong technical skills to solve problems at the intersection of trading, data, and technology. Throughout the summer, you will receive education about how markets work by going through a deep dive into financial markets and Susquehanna’s approach to trading. You will also work on challenging projects for our trading strategy development teams in low latency C++ trading system development. Additionally, you’ll have ...",
       "Region": "Asia",
-      "scanAt": "2026-12-02T11:40:45.736Z",
+      "scanAt": "2026-12-03T21:47:57.356Z",
       "date": "2026-11-15",
       "dateEvidence": "employer_field"
     },
@@ -185,23 +171,9 @@
       "Status": "Confirmed official posting",
       "Notes": "posted=2026-11-13T16:13:38-05:00 | career_page=https://job-boards.greenhouse.io/exoduspoint | company_wrapper=https://job-boards.greenhouse.io/job?gh_jid=8943351002 | internship timing not stated in title | ABOUT EXODUSPOINT ExodusPoint Capital , founded in 2017 by Michael Gelband, began managing investor capital in 2018. The firm employs a global multi-strategy investment approach, seeking to deliver compelling asymmetric returns by combining complementary liquid strategies managed by experienced investment professionals within a robust risk framework. ExodusPoint brings together an accomplished team with hands-on experience running multi-manager businesses to create an institutional investment management firm. Quantitative Research Intern – Systematic FICC - Hong Kong About the Team The Systematic Rates team researches and runs fully systematic, data-driven strategies in global interes...",
       "Region": "Asia",
-      "scanAt": "2026-12-02T11:40:45.736Z",
+      "scanAt": "2026-12-03T21:47:57.356Z",
       "date": "2026-11-13",
       "dateEvidence": "employer_field"
-    },
-    {
-      "Company": "Morningstar",
-      "Title": "Manager Research Intern",
-      "Department": "",
-      "Location": "Hong Kong",
-      "URL": "https://morningstar.wd5.myworkdayjobs.com/morningstar/job/Hong-Kong/Manager-Research-Intern_REQ-059194",
-      "Source": "Career page Workday:morningstar/morningstar",
-      "Status": "Confirmed official posting",
-      "Notes": "career_page=https://morningstar.wd5.myworkdayjobs.com/morningstar | Posted 19 Days Ago | REQ-059194",
-      "Region": "Asia",
-      "scanAt": "2026-12-02T11:40:45.736Z",
-      "date": "2026-11-12",
-      "dateEvidence": "employer_relative_label"
     }
   ],
   "undatedFirstSeen": [
@@ -215,7 +187,7 @@
       "Status": "Confirmed official posting",
       "Notes": "career_page=https://www.deshaw.com/careers/internships | department=Quantitative Strategies | internship timing: Summer 2027 | official detail page checked | Quantitative Researcher Intern (New York) – Summer 2027 | The D. E. Shaw Group Investor Login Home Who We Are Leadership Founder Core Principles Our People What We Do Investment Management Technology Development Risk Management Entrepreneurship Industry Leadership How To Join Career Development Choose Your Path Interviewing Internships Benefits News Library Contact Investor Login Home Who We Are Leadership Founder Core Principles Our People What We Do Investment Management Technology Development Risk Management Entrepreneurship Industry Leadership How To Join Career Development Choose Your Pat",
       "Region": "North America",
-      "scanAt": "2026-12-02T11:40:45.736Z",
+      "scanAt": "2026-12-03T21:47:57.356Z",
       "first_seen": "2026-11-17"
     },
     {
@@ -228,7 +200,7 @@
       "Status": "Confirmed official posting",
       "Notes": "career_page=https://www.deshaw.com/careers/internships | department=Quantitative Strategies | internship timing: Summer 2027 | official detail page checked | Quantitative Researcher, Ph.D. Intern (New York) – Summer 2027 | The D. E. Shaw Group Investor Login Home Who We Are Leadership Founder Core Principles Our People What We Do Investment Management Technology Development Risk Management Entrepreneurship Industry Leadership How To Join Career Development Choose Your Path Interviewing Internships Benefits News Library Contact Investor Login Home Who We Are Leadership Founder Core Principles Our People What We Do Investment Management Technology Development Risk Management Entrepreneurship Industry Leadership How To Join Career Development Choose Y",
       "Region": "North America",
-      "scanAt": "2026-12-02T11:40:45.736Z",
+      "scanAt": "2026-12-03T21:47:57.356Z",
       "first_seen": "2026-11-17"
     }
   ]

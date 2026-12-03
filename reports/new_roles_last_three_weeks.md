@@ -1,4 +1,4 @@
-# Roles posted 2026-11-12 → 2026-12-02 (14 with source posting dates)
+# Roles posted 2026-11-13 → 2026-12-03 (12 with source posting dates)
 
 _Dates come from employer publication fields or dated relative labels. Relative labels have day-level precision; source publication dates can reflect a repost. Internship start dates and edit timestamps are not release dates._
 
@@ -31,17 +31,9 @@ _Dates come from employer publication fields or dated relative labels. Relative 
 
 - **2026-11-19** — [2027 PhD Quantitative Research Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8400915) — London, England, United Kingdom
 
-## Deutsche Bank (1)
-
-- **2026-11-18** — [Internship – Fixed Income Sales and Trading (f/m/x)](https://db.wd3.myworkdayjobs.com/DBWebsite/job/Zrich-Uraniastrasse-9/Internship---Fixed-Income-Sales-and-Trading--f-m-x-_R0457690) — Zürich Uraniastrasse 9 _(relative source date)_
-
 ## ExodusPoint (1)
 
 - **2026-11-13** — [Quantitative Internship – Hong Kong](https://job-boards.greenhouse.io/exoduspoint/jobs/8943351002) — Hong Kong
-
-## Morningstar (1)
-
-- **2026-11-12** — [Manager Research Intern](https://morningstar.wd5.myworkdayjobs.com/morningstar/job/Hong-Kong/Manager-Research-Intern_REQ-059194) — Hong Kong _(relative source date)_
 
 ## First seen in this window, source posting date unavailable (2)
 

@@ -1,9 +1,21 @@
 # Closed / Removed Roles History
 
-Total closure events recorded: 342
-Last updated: 2026-12-02T11:40:45.736Z
+Total closure events recorded: 351
+Last updated: 2026-12-03T21:47:57.356Z
 
 Closures require two independent successful observations of absence from the role's own official source. Detected closed is the confirmation time, not the employer's exact closing time. Legacy entries may have an unknown last-seen time. Reopened roles are annotated; a later closure is a separate event.
+
+### 2026-12-03 (9)
+
+- **Jump Trading** - [Campus UI Software Engineer (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8003019) - Chicago
+- **Optiver** - [Institutional Trader Intern (2027 Start - Chicago)](https://job-boards.greenhouse.io/optiverprivate/jobs/8402208002) - Chicago, Illinois, United States
+- **Quantbot Technologies** - [Quantitative Researcher Internship - 2027 [Hong Kong]](https://www.quantbot.com/careers/4348629009?gh_jid=4348629009) - Hong Kong
+- **Quantbot Technologies** - [Quantitative Researcher Internship - 2027 [London]](https://www.quantbot.com/careers/4299863009?gh_jid=4299863009) - London
+- **Tower Research Capital** - [Quantitative Trader/Researcher Summer Internship 2027](https://www.tower-research.com/open-positions/?gh_jid=8037860) - London
+- **D. E. Shaw** - [Strategy and Business Development MBA Summer Associate (New York) – Summer 2027](https://www.deshaw.com/careers/strategy-and-business-development-mba-summer-associate-new-york-summer-2027-6088) - New York
+- **Susquehanna International Group** - [Derivatives Sales Trader Co-op with Drexel University](https://careers.sig.com/jobs/11670?lang=en-us) - Bala Cynwyd (Greater Philadelphia), Pennsylvania
+- **Schonfeld** - [2027 Index Rebalancing Quantitative Research Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8311597) - Hong Kong, Hong Kong
+- **Schonfeld** - [2027 AI Forward Deployed Engineer Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8311595) - Hong Kong, Hong Kong
 
 ### 2026-12-02 (14)
 

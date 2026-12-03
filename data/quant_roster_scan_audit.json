@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-02T11:44:48.245Z",
-  "scanStartedAt": "2026-12-02T11:40:45.736Z",
+  "generatedAt": "2026-12-03T21:50:59.179Z",
+  "scanStartedAt": "2026-12-03T21:47:57.356Z",
   "sourceRosterEntries": 306,
   "canonicalCompanies": 305,
   "counts": {
-    "matching-role-found": 44,
+    "matching-role-found": 42,
     "confirmed-no-open-postings": 3,
-    "confirmed-openings-no-matching-role": 38,
-    "could-not-fully-verify": 220
+    "confirmed-openings-no-matching-role": 36,
+    "could-not-fully-verify": 224
   },
   "companies": [
     {
@@ -144,7 +144,7 @@
       ],
       "livePages": 0,
       "attemptedPages": 1,
-      "jobsSeen": 0,
+      "jobsSeen": 40,
       "relevantInternships": 0
     },
     {
@@ -156,7 +156,7 @@
       "careerPages": [
         "https://bastiontrading.com/careers/apply"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantInternships": 0
@@ -194,13 +194,13 @@
       "sourceRosterNames": [
         "Caladan"
       ],
-      "status": "confirmed-openings-no-matching-role",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://caladan.xyz/careers/"
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 6,
+      "jobsSeen": 0,
       "relevantInternships": 0
     },
     {
@@ -301,7 +301,7 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 44,
+      "jobsSeen": 45,
       "relevantInternships": 1
     },
     {
@@ -369,7 +369,7 @@
       "careerPages": [
         "http://www.armadausa.com/careers"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantInternships": 0
@@ -380,9 +380,11 @@
         "Automaton Trading LLC"
       ],
       "status": "could-not-fully-verify",
-      "careerPages": [],
-      "livePages": 0,
-      "attemptedPages": 0,
+      "careerPages": [
+        "https://careers-commonspirit.icims.com/jobs/dashboard"
+      ],
+      "livePages": 1,
+      "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantInternships": 0
     },
@@ -395,7 +397,7 @@
       "careerPages": [
         "https://www.bp.com/en/global/bp-supply-trading-and-shipping/careers.html"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantInternships": 0
@@ -443,8 +445,8 @@
       ],
       "livePages": 3,
       "attemptedPages": 5,
-      "jobsSeen": 29,
-      "relevantInternships": 13
+      "jobsSeen": 28,
+      "relevantInternships": 12
     },
     {
       "company": "Campbell and Company",
@@ -960,9 +962,9 @@
         "https://www.capstone.jobs/",
         "https://capstonedc.wd501.myworkdayjobs.com/Capstone"
       ],
-      "livePages": 3,
+      "livePages": 2,
       "attemptedPages": 3,
-      "jobsSeen": 15,
+      "jobsSeen": 6,
       "relevantInternships": 0
     },
     {
@@ -978,7 +980,7 @@
       ],
       "livePages": 2,
       "attemptedPages": 3,
-      "jobsSeen": 510,
+      "jobsSeen": 517,
       "relevantInternships": 0
     },
     {
@@ -992,7 +994,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 30,
+      "jobsSeen": 29,
       "relevantInternships": 0
     },
     {
@@ -1046,7 +1048,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 69,
+      "jobsSeen": 68,
       "relevantInternships": 15
     },
     {
@@ -1068,14 +1070,14 @@
       "sourceRosterNames": [
         "Deutsche Bank (quant/systematic)"
       ],
-      "status": "matching-role-found",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://db.wd3.myworkdayjobs.com/DBWebsite/"
       ],
       "livePages": 0,
       "attemptedPages": 1,
-      "jobsSeen": 42,
-      "relevantInternships": 4
+      "jobsSeen": 0,
+      "relevantInternships": 0
     },
     {
       "company": "Domeyard LP",
@@ -1304,7 +1306,7 @@
       ],
       "livePages": 4,
       "attemptedPages": 5,
-      "jobsSeen": 219,
+      "jobsSeen": 221,
       "relevantInternships": 0
     },
     {
@@ -1356,7 +1358,7 @@
       "careerPages": [
         "https://deepbluecap.com/vacancies/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantInternships": 0
@@ -1454,7 +1456,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 45,
+      "jobsSeen": 44,
       "relevantInternships": 3
     },
     {
@@ -1630,7 +1632,7 @@
       "careerPages": [
         "https://davincitrading.com/job/graduate-trader/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantInternships": 0
@@ -1770,7 +1772,7 @@
       ],
       "livePages": 2,
       "attemptedPages": 2,
-      "jobsSeen": 13,
+      "jobsSeen": 14,
       "relevantInternships": 1
     },
     {
@@ -1824,7 +1826,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 9,
+      "jobsSeen": 8,
       "relevantInternships": 0
     },
     {
@@ -1895,7 +1897,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 2,
-      "jobsSeen": 22,
+      "jobsSeen": 24,
       "relevantInternships": 12
     },
     {
@@ -2034,7 +2036,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 1,
+      "jobsSeen": 0,
       "relevantInternships": 0
     },
     {
@@ -2315,7 +2317,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 16,
+      "jobsSeen": 17,
       "relevantInternships": 0
     },
     {
@@ -2502,7 +2504,7 @@
       "livePages": 2,
       "attemptedPages": 2,
       "jobsSeen": 64,
-      "relevantInternships": 9
+      "relevantInternships": 7
     },
     {
       "company": "Silver Valley Management",
@@ -2570,7 +2572,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 2,
+      "jobsSeen": 3,
       "relevantInternships": 0
     },
     {
@@ -2744,7 +2746,7 @@
       "careerPages": [
         "https://www.qube-rt.com/careers/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantInternships": 0
@@ -3285,7 +3287,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 2,
-      "jobsSeen": 37,
+      "jobsSeen": 36,
       "relevantInternships": 0
     },
     {
@@ -3308,10 +3310,10 @@
         "https://optiver.com/join-us/jobs/human-resources-and-recruiting/austin/",
         "https://optiver.com/join-us/jobs/human-resources-and-recruiting/"
       ],
-      "livePages": 11,
+      "livePages": 12,
       "attemptedPages": 12,
-      "jobsSeen": 8,
-      "relevantInternships": 1
+      "jobsSeen": 7,
+      "relevantInternships": 0
     },
     {
       "company": "Plutus Research",
@@ -3360,13 +3362,13 @@
       "sourceRosterNames": [
         "Quantlane"
       ],
-      "status": "confirmed-openings-no-matching-role",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://jobs.lever.co/quantlane"
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 2,
+      "jobsSeen": 0,
       "relevantInternships": 0
     },
     {
@@ -3571,7 +3573,7 @@
       "careerPages": [
         "https://www.valkyrietrading.com/careers/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantInternships": 0
@@ -3930,8 +3932,8 @@
       ],
       "livePages": 2,
       "attemptedPages": 2,
-      "jobsSeen": 93,
-      "relevantInternships": 13
+      "jobsSeen": 92,
+      "relevantInternships": 12
     },
     {
       "company": "Two Sigma",
@@ -3973,7 +3975,7 @@
       ],
       "livePages": 2,
       "attemptedPages": 2,
-      "jobsSeen": 42,
+      "jobsSeen": 45,
       "relevantInternships": 10
     },
     {
@@ -3989,7 +3991,7 @@
       ],
       "livePages": 2,
       "attemptedPages": 3,
-      "jobsSeen": 13,
+      "jobsSeen": 12,
       "relevantInternships": 0
     },
     {
@@ -4119,7 +4121,7 @@
         "https://www.voleon.com/careers/",
         "https://www.voleon.com/jobs/"
       ],
-      "livePages": 2,
+      "livePages": 3,
       "attemptedPages": 4,
       "jobsSeen": 63,
       "relevantInternships": 3
@@ -4264,7 +4266,7 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 79,
+      "jobsSeen": 80,
       "relevantInternships": 2
     },
     {
@@ -4286,17 +4288,17 @@
       "sourceRosterNames": [
         "Morningstar"
       ],
-      "status": "matching-role-found",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://morningstar.wd5.myworkdayjobs.com/morningstar",
         "https://morningstar.wd5.myworkdayjobs.com/Americas/",
         "https://morningstar.wd5.myworkdayjobs.com/MorningstarDBRS",
         "https://www.morningstar.com/company/careers"
       ],
-      "livePages": 2,
+      "livePages": 1,
       "attemptedPages": 4,
-      "jobsSeen": 40,
-      "relevantInternships": 1
+      "jobsSeen": 1,
+      "relevantInternships": 0
     },
     {
       "company": "RRS Group",
