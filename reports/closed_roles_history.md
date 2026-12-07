@@ -1,9 +1,17 @@
 # Closed / Removed Roles History
 
-Total closure events recorded: 351
-Last updated: 2026-12-03T21:47:57.356Z
+Total closure events recorded: 356
+Last updated: 2026-12-07T13:38:12.386Z
 
 Closures require two independent successful observations of absence from the role's own official source. Detected closed is the confirmation time, not the employer's exact closing time. Legacy entries may have an unknown last-seen time. Reopened roles are annotated; a later closure is a separate event.
+
+### 2026-12-07 (5)
+
+- **Aquatic Capital** - [Software Engineer, Intern (Summer 2027)](https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489233002) - Chicago
+- **IMC Trading** - [Quantitative Trader Intern](https://job-boards.eu.greenhouse.io/imc/jobs/4936262101) - Amsterdam, Netherlands
+- **IMC Trading** - [Trader Intern](https://job-boards.eu.greenhouse.io/imc/jobs/4939846101) - Amsterdam, Netherlands
+- **Optiver** - [Quantitative Research Internship (2027 Start)](https://www.optiver.com/join-us/jobs/8488699002/?gh_jid=8488699002) - Amsterdam, North Holland, Netherlands
+- **Walleye Capital** - [Equity Volatility Quant Researcher Intern (Summer 2027)](https://job-boards.greenhouse.io/walleyecapital-external-students/jobs/4676334006) - Miami, FL
 
 ### 2026-12-03 (9)
 

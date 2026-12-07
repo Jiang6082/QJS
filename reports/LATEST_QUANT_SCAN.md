@@ -1,33 +1,36 @@
 # QJS Latest Quant Scan
 
-Last updated: 2026-12-03T21:47:57.356Z
+Last updated: 2026-12-07T13:38:12.386Z
 
 ## Summary
 
 - Companies searched: 370
 - Career pages checked: 534
-- Current retained roles: 360
-- New stable job URLs since previous scan: 0
-- No longer present since previous scan: 9
-- Missing without enough closure evidence: 218
+- Current retained roles: 366
+- New stable job URLs since previous scan: 6
+- No longer present since previous scan: 5
+- Missing without enough closure evidence: 212
 - Matching-role firms: 42
 - Confirmed no open postings: 3
-- Openings but no matching role: 36
-- Could not fully verify: 224
+- Openings but no matching role: 37
+- Could not fully verify: 223
 
 ## New Roles Since Previous Scan
 
-### North America (0)
+### North America (2)
 
-_None._
+- **Gelber Group** - [Infrastructure Internship (Part-Time School Year / 2027 Graduation)](https://job-boards.greenhouse.io/gelbergroup/jobs/4734092006) - Chicago, IL
+- **Virtu Financial** - [Internship - Trading Operations Analyst](https://job-boards.greenhouse.io/virtu/jobs/5827302002) - New York
 
-### Europe (0)
+### Europe (3)
 
-_None._
+- **BlackRock** - [2027 Quantitative Masters Internship Programme - Investments - Quantitative Investing - London](https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/London-Greater-London/XMLNAME-2027-Quantitative-Masters-Internship-Programme---Investments---Quantitative-Investing---London_R266465) - London, Greater London
+- **Keyrock** - [DeFi Quant Research Intern (Digital Assets Market Making) - Brussels](https://jobs.ashbyhq.com/Keyrock/c29f8615-0846-4a81-83eb-56dc46522dd1) - London
+- **Teza Technologies** - [Teza 2027 "Quantitative Research" Internship](https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8) - London
 
-### Asia (0)
+### Asia (1)
 
-_None._
+- **Goldman Sachs** - [2027 | Japan | Tokyo | Global Investment Research, Equity Research | Seasonal/Off Cycle Internship](https://higher.gs.com/roles/190623) - Tokyo, Japan
 
 ### Oceania (0)
 
@@ -55,15 +58,11 @@ _None._
 
 ## No Longer Present
 
-- **Jump Trading** - [Campus UI Software Engineer (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8003019) - Chicago
-- **Optiver** - [Institutional Trader Intern (2027 Start - Chicago)](https://job-boards.greenhouse.io/optiverprivate/jobs/8402208002) - Chicago, Illinois, United States
-- **Quantbot Technologies** - [Quantitative Researcher Internship - 2027 [Hong Kong]](https://www.quantbot.com/careers/4348629009?gh_jid=4348629009) - Hong Kong
-- **Quantbot Technologies** - [Quantitative Researcher Internship - 2027 [London]](https://www.quantbot.com/careers/4299863009?gh_jid=4299863009) - London
-- **Tower Research Capital** - [Quantitative Trader/Researcher Summer Internship 2027](https://www.tower-research.com/open-positions/?gh_jid=8037860) - London
-- **D. E. Shaw** - [Strategy and Business Development MBA Summer Associate (New York) – Summer 2027](https://www.deshaw.com/careers/strategy-and-business-development-mba-summer-associate-new-york-summer-2027-6088) - New York
-- **Susquehanna International Group** - [Derivatives Sales Trader Co-op with Drexel University](https://careers.sig.com/jobs/11670?lang=en-us) - Bala Cynwyd (Greater Philadelphia), Pennsylvania
-- **Schonfeld** - [2027 Index Rebalancing Quantitative Research Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8311597) - Hong Kong, Hong Kong
-- **Schonfeld** - [2027 AI Forward Deployed Engineer Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8311595) - Hong Kong, Hong Kong
+- **Aquatic Capital** - [Software Engineer, Intern (Summer 2027)](https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489233002) - Chicago
+- **IMC Trading** - [Quantitative Trader Intern](https://job-boards.eu.greenhouse.io/imc/jobs/4936262101) - Amsterdam, Netherlands
+- **IMC Trading** - [Trader Intern](https://job-boards.eu.greenhouse.io/imc/jobs/4939846101) - Amsterdam, Netherlands
+- **Optiver** - [Quantitative Research Internship (2027 Start)](https://www.optiver.com/join-us/jobs/8488699002/?gh_jid=8488699002) - Amsterdam, North Holland, Netherlands
+- **Walleye Capital** - [Equity Volatility Quant Researcher Intern (Summer 2027)](https://job-boards.greenhouse.io/walleyecapital-external-students/jobs/4676334006) - Miami, FL
 
 ## Full Reports
 

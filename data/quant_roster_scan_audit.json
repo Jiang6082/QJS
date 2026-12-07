@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-03T21:50:59.179Z",
-  "scanStartedAt": "2026-12-03T21:47:57.356Z",
+  "generatedAt": "2026-12-07T13:40:34.076Z",
+  "scanStartedAt": "2026-12-07T13:38:12.386Z",
   "sourceRosterEntries": 306,
   "canonicalCompanies": 305,
   "counts": {
     "matching-role-found": 42,
     "confirmed-no-open-postings": 3,
-    "confirmed-openings-no-matching-role": 36,
-    "could-not-fully-verify": 224
+    "confirmed-openings-no-matching-role": 37,
+    "could-not-fully-verify": 223
   },
   "companies": [
     {
@@ -90,7 +90,7 @@
       ],
       "livePages": 2,
       "attemptedPages": 2,
-      "jobsSeen": 13,
+      "jobsSeen": 14,
       "relevantInternships": 0
     },
     {
@@ -144,7 +144,7 @@
       ],
       "livePages": 0,
       "attemptedPages": 1,
-      "jobsSeen": 40,
+      "jobsSeen": 0,
       "relevantInternships": 0
     },
     {
@@ -186,7 +186,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 4,
+      "jobsSeen": 2,
       "relevantInternships": 0
     },
     {
@@ -301,7 +301,7 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 45,
+      "jobsSeen": 46,
       "relevantInternships": 1
     },
     {
@@ -357,8 +357,8 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 12,
-      "relevantInternships": 2
+      "jobsSeen": 11,
+      "relevantInternships": 1
     },
     {
       "company": "Armada Technologies",
@@ -413,7 +413,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 7,
+      "jobsSeen": 9,
       "relevantInternships": 0
     },
     {
@@ -445,7 +445,7 @@
       ],
       "livePages": 3,
       "attemptedPages": 5,
-      "jobsSeen": 28,
+      "jobsSeen": 29,
       "relevantInternships": 12
     },
     {
@@ -891,7 +891,7 @@
       ],
       "livePages": 2,
       "attemptedPages": 2,
-      "jobsSeen": 5,
+      "jobsSeen": 3,
       "relevantInternships": 0
     },
     {
@@ -962,9 +962,9 @@
         "https://www.capstone.jobs/",
         "https://capstonedc.wd501.myworkdayjobs.com/Capstone"
       ],
-      "livePages": 2,
+      "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 6,
+      "jobsSeen": 15,
       "relevantInternships": 0
     },
     {
@@ -980,7 +980,7 @@
       ],
       "livePages": 2,
       "attemptedPages": 3,
-      "jobsSeen": 517,
+      "jobsSeen": 522,
       "relevantInternships": 0
     },
     {
@@ -1048,7 +1048,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 68,
+      "jobsSeen": 66,
       "relevantInternships": 15
     },
     {
@@ -1306,7 +1306,7 @@
       ],
       "livePages": 4,
       "attemptedPages": 5,
-      "jobsSeen": 221,
+      "jobsSeen": 223,
       "relevantInternships": 0
     },
     {
@@ -1456,7 +1456,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 44,
+      "jobsSeen": 45,
       "relevantInternships": 3
     },
     {
@@ -1772,8 +1772,8 @@
       ],
       "livePages": 2,
       "attemptedPages": 2,
-      "jobsSeen": 14,
-      "relevantInternships": 1
+      "jobsSeen": 15,
+      "relevantInternships": 2
     },
     {
       "company": "Gift Street Capital",
@@ -1838,7 +1838,7 @@
       "careerPages": [
         "https://hyperithm.career.greetinghr.com/ko/open-positions"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantInternships": 0
@@ -1897,8 +1897,8 @@
       ],
       "livePages": 1,
       "attemptedPages": 2,
-      "jobsSeen": 24,
-      "relevantInternships": 12
+      "jobsSeen": 26,
+      "relevantInternships": 14
     },
     {
       "company": "Lehi Capital Corp",
@@ -2036,7 +2036,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 0,
+      "jobsSeen": 4,
       "relevantInternships": 0
     },
     {
@@ -2140,8 +2140,8 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 146,
-      "relevantInternships": 12
+      "jobsSeen": 141,
+      "relevantInternships": 10
     },
     {
       "company": "Independent Trading Group (ITG)",
@@ -2503,7 +2503,7 @@
       ],
       "livePages": 2,
       "attemptedPages": 2,
-      "jobsSeen": 64,
+      "jobsSeen": 66,
       "relevantInternships": 7
     },
     {
@@ -2822,7 +2822,7 @@
       ],
       "livePages": 2,
       "attemptedPages": 2,
-      "jobsSeen": 6,
+      "jobsSeen": 5,
       "relevantInternships": 0
     },
     {
@@ -3362,13 +3362,13 @@
       "sourceRosterNames": [
         "Quantlane"
       ],
-      "status": "could-not-fully-verify",
+      "status": "confirmed-openings-no-matching-role",
       "careerPages": [
         "https://jobs.lever.co/quantlane"
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 0,
+      "jobsSeen": 2,
       "relevantInternships": 0
     },
     {
@@ -3589,7 +3589,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 3,
+      "jobsSeen": 1,
       "relevantInternships": 0
     },
     {
@@ -3732,7 +3732,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 0,
+      "jobsSeen": 40,
       "relevantInternships": 0
     },
     {
@@ -3820,7 +3820,7 @@
       "careerPages": [
         "https://www.simplyhired.com/browse-jobs/companies/Wh-Trading-LLC"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantInternships": 0
@@ -3910,15 +3910,15 @@
       "sourceRosterNames": [
         "Teza Technologies"
       ],
-      "status": "confirmed-openings-no-matching-role",
+      "status": "matching-role-found",
       "careerPages": [
         "https://www.teza.com/careers/",
         "https://jobs.ashbyhq.com/teza-technologies"
       ],
       "livePages": 2,
       "attemptedPages": 2,
-      "jobsSeen": 8,
-      "relevantInternships": 0
+      "jobsSeen": 9,
+      "relevantInternships": 1
     },
     {
       "company": "Tower Research Capital",
@@ -3932,7 +3932,7 @@
       ],
       "livePages": 2,
       "attemptedPages": 2,
-      "jobsSeen": 92,
+      "jobsSeen": 90,
       "relevantInternships": 12
     },
     {
@@ -3975,8 +3975,8 @@
       ],
       "livePages": 2,
       "attemptedPages": 2,
-      "jobsSeen": 45,
-      "relevantInternships": 10
+      "jobsSeen": 47,
+      "relevantInternships": 11
     },
     {
       "company": "Verition Fund Management",
@@ -4013,7 +4013,7 @@
       "sourceRosterNames": [
         "Walleye Capital"
       ],
-      "status": "matching-role-found",
+      "status": "confirmed-openings-no-matching-role",
       "careerPages": [
         "https://job-boards.greenhouse.io/walleyecapital-external-students",
         "https://walleyecapital.com/careers",
@@ -4021,8 +4021,8 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 14,
-      "relevantInternships": 1
+      "jobsSeen": 13,
+      "relevantInternships": 0
     },
     {
       "company": "Wincent",
@@ -4266,7 +4266,7 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 80,
+      "jobsSeen": 81,
       "relevantInternships": 2
     },
     {
@@ -4297,7 +4297,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 4,
-      "jobsSeen": 1,
+      "jobsSeen": 40,
       "relevantInternships": 0
     },
     {
