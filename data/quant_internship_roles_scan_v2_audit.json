@@ -1,5 +1,5 @@
 {
-  "searchedAt": "2026-12-07T13:38:12.386Z",
+  "searchedAt": "2026-12-10T19:01:46.974Z",
   "companies": [
     "Jane Street",
     "Citadel",
@@ -514,11 +514,11 @@
         {
           "source": "Greenhouse:janestreet",
           "complete": true,
-          "jobsSeen": 223,
+          "jobsSeen": 222,
           "relevantInternships": 0
         }
       ],
-      "jobsSeen": 223,
+      "jobsSeen": 222,
       "relevantInternships": 0
     },
     {
@@ -685,11 +685,11 @@
         {
           "source": "Greenhouse:wehrtyou",
           "complete": true,
-          "jobsSeen": 86,
+          "jobsSeen": 83,
           "relevantInternships": 4
         }
       ],
-      "jobsSeen": 86,
+      "jobsSeen": 83,
       "relevantInternships": 4
     },
     {
@@ -712,11 +712,11 @@
         {
           "source": "Greenhouse:wehrtyou",
           "complete": true,
-          "jobsSeen": 86,
+          "jobsSeen": 83,
           "relevantInternships": 4
         }
       ],
-      "jobsSeen": 86,
+      "jobsSeen": 83,
       "relevantInternships": 4
     },
     {
@@ -739,11 +739,11 @@
         {
           "source": "Greenhouse:fiveringsllc",
           "complete": true,
-          "jobsSeen": 22,
+          "jobsSeen": 21,
           "relevantInternships": 4
         }
       ],
-      "jobsSeen": 22,
+      "jobsSeen": 21,
       "relevantInternships": 4
     },
     {
@@ -766,11 +766,11 @@
         {
           "source": "Greenhouse:fiveringsllc",
           "complete": true,
-          "jobsSeen": 22,
+          "jobsSeen": 21,
           "relevantInternships": 4
         }
       ],
-      "jobsSeen": 22,
+      "jobsSeen": 21,
       "relevantInternships": 4
     },
     {
@@ -813,11 +813,11 @@
         {
           "source": "Greenhouse:fiveringsllc",
           "complete": true,
-          "jobsSeen": 22,
+          "jobsSeen": 21,
           "relevantInternships": 4
         }
       ],
-      "jobsSeen": 22,
+      "jobsSeen": 21,
       "relevantInternships": 4
     },
     {
@@ -1059,33 +1059,8 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Workday:virtus/VirtusCareers",
-          "complete": false,
-          "searchComplete": false,
-          "errors": [
-            {
-              "searchText": "",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "intern",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "internship",
-              "offset": 0,
-              "error": "HTTP 429"
-            }
-          ],
-          "jobsSeen": 12,
-          "relevantInternships": 0
-        }
-      ],
-      "jobsSeen": 12,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantInternships": 0
     },
     {
@@ -1108,33 +1083,8 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Workday:virtus/VirtusCareers",
-          "complete": false,
-          "searchComplete": false,
-          "errors": [
-            {
-              "searchText": "",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "intern",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "internship",
-              "offset": 0,
-              "error": "HTTP 429"
-            }
-          ],
-          "jobsSeen": 12,
-          "relevantInternships": 0
-        }
-      ],
-      "jobsSeen": 12,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantInternships": 0
     },
     {
@@ -1157,12 +1107,12 @@
         {
           "source": "Greenhouse:aquaticcapitalmanagement",
           "complete": true,
-          "jobsSeen": 11,
-          "relevantInternships": 1
+          "jobsSeen": 10,
+          "relevantInternships": 0
         }
       ],
-      "jobsSeen": 11,
-      "relevantInternships": 1
+      "jobsSeen": 10,
+      "relevantInternships": 0
     },
     {
       "company": "AXQ Capital",
@@ -1230,11 +1180,11 @@
         {
           "source": "Lever:belvederetrading",
           "complete": true,
-          "jobsSeen": 9,
+          "jobsSeen": 10,
           "relevantInternships": 0
         }
       ],
-      "jobsSeen": 9,
+      "jobsSeen": 10,
       "relevantInternships": 0
     },
     {
@@ -1348,11 +1298,11 @@
           "complete": false,
           "searchComplete": true,
           "errors": [],
-          "jobsSeen": 29,
+          "jobsSeen": 28,
           "relevantInternships": 12
         }
       ],
-      "jobsSeen": 29,
+      "jobsSeen": 28,
       "relevantInternships": 12
     },
     {
@@ -1380,11 +1330,11 @@
           "complete": false,
           "searchComplete": true,
           "errors": [],
-          "jobsSeen": 29,
+          "jobsSeen": 28,
           "relevantInternships": 12
         }
       ],
-      "jobsSeen": 29,
+      "jobsSeen": 28,
       "relevantInternships": 12
     },
     {
@@ -1450,16 +1400,16 @@
           "searchComplete": false,
           "errors": [
             {
-              "searchText": "",
+              "searchText": "industrial placement",
               "offset": 0,
               "error": "HTTP 429"
             }
           ],
-          "jobsSeen": 15,
+          "jobsSeen": 12,
           "relevantInternships": 0
         }
       ],
-      "jobsSeen": 15,
+      "jobsSeen": 12,
       "relevantInternships": 0
     },
     {
@@ -1509,16 +1459,16 @@
           "searchComplete": false,
           "errors": [
             {
-              "searchText": "",
+              "searchText": "industrial placement",
               "offset": 0,
               "error": "HTTP 429"
             }
           ],
-          "jobsSeen": 15,
+          "jobsSeen": 12,
           "relevantInternships": 0
         }
       ],
-      "jobsSeen": 15,
+      "jobsSeen": 12,
       "relevantInternships": 0
     },
     {
@@ -1581,12 +1531,12 @@
         {
           "source": "Greenhouse:ctccampusboard",
           "complete": true,
-          "jobsSeen": 3,
-          "relevantInternships": 2
+          "jobsSeen": 2,
+          "relevantInternships": 1
         }
       ],
-      "jobsSeen": 3,
-      "relevantInternships": 2
+      "jobsSeen": 2,
+      "relevantInternships": 1
     },
     {
       "company": "Chicago Trading Company",
@@ -1608,12 +1558,12 @@
         {
           "source": "Greenhouse:ctccampusboard",
           "complete": true,
-          "jobsSeen": 3,
-          "relevantInternships": 2
+          "jobsSeen": 2,
+          "relevantInternships": 1
         }
       ],
-      "jobsSeen": 3,
-      "relevantInternships": 2
+      "jobsSeen": 2,
+      "relevantInternships": 1
     },
     {
       "company": "D. E. Shaw",
@@ -1761,12 +1711,12 @@
         {
           "source": "Greenhouse:exoduspoint",
           "complete": true,
-          "jobsSeen": 5,
-          "relevantInternships": 1
+          "jobsSeen": 4,
+          "relevantInternships": 0
         }
       ],
-      "jobsSeen": 5,
-      "relevantInternships": 1
+      "jobsSeen": 4,
+      "relevantInternships": 0
     },
     {
       "company": "Flow Traders",
@@ -1788,12 +1738,12 @@
         {
           "source": "Greenhouse:flowtraders",
           "complete": true,
-          "jobsSeen": 45,
-          "relevantInternships": 3
+          "jobsSeen": 41,
+          "relevantInternships": 2
         }
       ],
-      "jobsSeen": 45,
-      "relevantInternships": 3
+      "jobsSeen": 41,
+      "relevantInternships": 2
     },
     {
       "company": "G-Research",
@@ -1871,12 +1821,12 @@
         {
           "source": "Greenhouse:gelbergroup",
           "complete": true,
-          "jobsSeen": 15,
-          "relevantInternships": 2
+          "jobsSeen": 14,
+          "relevantInternships": 1
         }
       ],
-      "jobsSeen": 15,
-      "relevantInternships": 2
+      "jobsSeen": 14,
+      "relevantInternships": 1
     },
     {
       "company": "Gelber Group",
@@ -1898,30 +1848,42 @@
         {
           "source": "Greenhouse:gelbergroup",
           "complete": true,
-          "jobsSeen": 15,
-          "relevantInternships": 2
+          "jobsSeen": 14,
+          "relevantInternships": 1
         }
       ],
-      "jobsSeen": 15,
-      "relevantInternships": 2
+      "jobsSeen": 14,
+      "relevantInternships": 1
     },
     {
       "company": "Geneva Trading",
       "pageUrl": "https://www.genevatrading.com/careers/",
-      "resolvedUrl": "https://www.genevatrading.com/careers/",
+      "resolvedUrl": "https://www.genevatrading.com/career-in-trading/",
       "pageOk": true,
       "pageStatus": 200,
       "atsTokens": {
-        "greenhouse": [],
+        "greenhouse": [
+          "genevatrading"
+        ],
         "lever": [],
         "ashby": [],
         "smartrecruiters": [],
         "workday": []
       },
-      "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
-      "relevantInternships": 0
+      "unsupportedAts": [
+        "taleo",
+        "jobvite"
+      ],
+      "boards": [
+        {
+          "source": "Greenhouse:genevatrading",
+          "complete": true,
+          "jobsSeen": 10,
+          "relevantInternships": 2
+        }
+      ],
+      "jobsSeen": 10,
+      "relevantInternships": 2
     },
     {
       "company": "Geneva Trading",
@@ -1943,11 +1905,11 @@
         {
           "source": "Greenhouse:genevatrading",
           "complete": true,
-          "jobsSeen": 12,
+          "jobsSeen": 10,
           "relevantInternships": 2
         }
       ],
-      "jobsSeen": 12,
+      "jobsSeen": 10,
       "relevantInternships": 2
     },
     {
@@ -2006,11 +1968,11 @@
         {
           "source": "Greenhouse:grahamcapitalmanagement",
           "complete": true,
-          "jobsSeen": 13,
+          "jobsSeen": 12,
           "relevantInternships": 0
         }
       ],
-      "jobsSeen": 13,
+      "jobsSeen": 12,
       "relevantInternships": 0
     },
     {
@@ -2197,12 +2159,12 @@
         {
           "source": "Greenhouse:imc",
           "complete": true,
-          "jobsSeen": 141,
-          "relevantInternships": 10
+          "jobsSeen": 140,
+          "relevantInternships": 7
         }
       ],
-      "jobsSeen": 141,
-      "relevantInternships": 10
+      "jobsSeen": 140,
+      "relevantInternships": 7
     },
     {
       "company": "IMC Trading",
@@ -2422,7 +2384,7 @@
     {
       "company": "Maven Securities",
       "pageUrl": "https://www.mavensecurities.com/careers/",
-      "resolvedUrl": "https://www.mavensecurities.com/careers/",
+      "resolvedUrl": "https://www.mavensecurities.com/careers-overview/",
       "pageOk": true,
       "pageStatus": 200,
       "atsTokens": {
@@ -2444,16 +2406,25 @@
       "pageOk": true,
       "pageStatus": 200,
       "atsTokens": {
-        "greenhouse": [],
+        "greenhouse": [
+          "mavensecuritiesholdingltd"
+        ],
         "lever": [],
         "ashby": [],
         "smartrecruiters": [],
         "workday": []
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
-      "relevantInternships": 0
+      "boards": [
+        {
+          "source": "Greenhouse:mavensecuritiesholdingltd",
+          "complete": true,
+          "jobsSeen": 33,
+          "relevantInternships": 2
+        }
+      ],
+      "jobsSeen": 33,
+      "relevantInternships": 2
     },
     {
       "company": "Maven Securities",
@@ -2493,11 +2464,11 @@
         {
           "source": "Greenhouse:mavensecuritiesholdingltd",
           "complete": true,
-          "jobsSeen": 32,
+          "jobsSeen": 33,
           "relevantInternships": 2
         }
       ],
-      "jobsSeen": 32,
+      "jobsSeen": 33,
       "relevantInternships": 2
     },
     {
@@ -2520,11 +2491,11 @@
         {
           "source": "Greenhouse:mavensecuritiesholdingltd",
           "complete": true,
-          "jobsSeen": 32,
+          "jobsSeen": 33,
           "relevantInternships": 2
         }
       ],
-      "jobsSeen": 32,
+      "jobsSeen": 33,
       "relevantInternships": 2
     },
     {
@@ -2591,11 +2562,11 @@
         {
           "source": "Ashby:old-mission-capital",
           "complete": true,
-          "jobsSeen": 36,
+          "jobsSeen": 38,
           "relevantInternships": 0
         }
       ],
-      "jobsSeen": 36,
+      "jobsSeen": 38,
       "relevantInternships": 0
     },
     {
@@ -3092,12 +3063,12 @@
         {
           "source": "Greenhouse:radixuniversity",
           "complete": true,
-          "jobsSeen": 6,
-          "relevantInternships": 1
+          "jobsSeen": 3,
+          "relevantInternships": 0
         }
       ],
-      "jobsSeen": 6,
-      "relevantInternships": 1
+      "jobsSeen": 3,
+      "relevantInternships": 0
     },
     {
       "company": "Radix Trading",
@@ -3128,18 +3099,18 @@
         {
           "source": "Greenhouse:radixuniversity",
           "complete": true,
-          "jobsSeen": 6,
-          "relevantInternships": 1
+          "jobsSeen": 3,
+          "relevantInternships": 0
         },
         {
           "source": "Greenhouse:radixuniversity\\",
           "complete": true,
-          "jobsSeen": 6,
-          "relevantInternships": 1
+          "jobsSeen": 3,
+          "relevantInternships": 0
         }
       ],
-      "jobsSeen": 19,
-      "relevantInternships": 2
+      "jobsSeen": 13,
+      "relevantInternships": 0
     },
     {
       "company": "Renaissance Technologies",
@@ -3179,12 +3150,12 @@
         {
           "source": "Greenhouse:schonfeld",
           "complete": true,
-          "jobsSeen": 66,
-          "relevantInternships": 7
+          "jobsSeen": 64,
+          "relevantInternships": 6
         }
       ],
-      "jobsSeen": 66,
-      "relevantInternships": 7
+      "jobsSeen": 64,
+      "relevantInternships": 6
     },
     {
       "company": "Schonfeld",
@@ -3206,12 +3177,12 @@
         {
           "source": "Greenhouse:schonfeld",
           "complete": true,
-          "jobsSeen": 66,
-          "relevantInternships": 7
+          "jobsSeen": 64,
+          "relevantInternships": 6
         }
       ],
-      "jobsSeen": 66,
-      "relevantInternships": 7
+      "jobsSeen": 64,
+      "relevantInternships": 6
     },
     {
       "company": "Squarepoint Capital",
@@ -3455,12 +3426,12 @@
         {
           "source": "Greenhouse:towerresearchcapital",
           "complete": true,
-          "jobsSeen": 90,
-          "relevantInternships": 12
+          "jobsSeen": 89,
+          "relevantInternships": 11
         }
       ],
-      "jobsSeen": 90,
-      "relevantInternships": 12
+      "jobsSeen": 89,
+      "relevantInternships": 11
     },
     {
       "company": "Tower Research Capital",
@@ -3482,12 +3453,12 @@
         {
           "source": "Greenhouse:towerresearchcapital",
           "complete": true,
-          "jobsSeen": 90,
-          "relevantInternships": 12
+          "jobsSeen": 89,
+          "relevantInternships": 11
         }
       ],
-      "jobsSeen": 90,
-      "relevantInternships": 12
+      "jobsSeen": 89,
+      "relevantInternships": 11
     },
     {
       "company": "Trexquant",
@@ -3729,11 +3700,11 @@
         {
           "source": "Greenhouse:veritiongroupllc",
           "complete": true,
-          "jobsSeen": 12,
+          "jobsSeen": 11,
           "relevantInternships": 0
         }
       ],
-      "jobsSeen": 12,
+      "jobsSeen": 11,
       "relevantInternships": 0
     },
     {
@@ -3756,12 +3727,12 @@
         {
           "source": "Greenhouse:virtu",
           "complete": true,
-          "jobsSeen": 47,
-          "relevantInternships": 11
+          "jobsSeen": 40,
+          "relevantInternships": 8
         }
       ],
-      "jobsSeen": 47,
-      "relevantInternships": 11
+      "jobsSeen": 40,
+      "relevantInternships": 8
     },
     {
       "company": "Virtu Financial",
@@ -3783,12 +3754,12 @@
         {
           "source": "Greenhouse:virtu",
           "complete": true,
-          "jobsSeen": 47,
-          "relevantInternships": 11
+          "jobsSeen": 40,
+          "relevantInternships": 8
         }
       ],
-      "jobsSeen": 47,
-      "relevantInternships": 11
+      "jobsSeen": 40,
+      "relevantInternships": 8
     },
     {
       "company": "Voleon Group",
@@ -3810,11 +3781,11 @@
         {
           "source": "Ashby:voleon",
           "complete": true,
-          "jobsSeen": 63,
+          "jobsSeen": 62,
           "relevantInternships": 3
         }
       ],
-      "jobsSeen": 63,
+      "jobsSeen": 62,
       "relevantInternships": 3
     },
     {
@@ -3882,11 +3853,11 @@
         {
           "source": "Ashby:voleon",
           "complete": true,
-          "jobsSeen": 63,
+          "jobsSeen": 62,
           "relevantInternships": 3
         }
       ],
-      "jobsSeen": 63,
+      "jobsSeen": 62,
       "relevantInternships": 3
     },
     {
@@ -4123,11 +4094,11 @@
         {
           "source": "Greenhouse:worldquant",
           "complete": true,
-          "jobsSeen": 81,
+          "jobsSeen": 80,
           "relevantInternships": 2
         }
       ],
-      "jobsSeen": 81,
+      "jobsSeen": 80,
       "relevantInternships": 2
     },
     {
@@ -4150,11 +4121,11 @@
         {
           "source": "Greenhouse:worldquant",
           "complete": true,
-          "jobsSeen": 81,
+          "jobsSeen": 80,
           "relevantInternships": 2
         }
       ],
-      "jobsSeen": 81,
+      "jobsSeen": 80,
       "relevantInternships": 2
     },
     {
@@ -4195,11 +4166,11 @@
         {
           "source": "Greenhouse:xtxmarketstechnologies",
           "complete": true,
-          "jobsSeen": 7,
+          "jobsSeen": 8,
           "relevantInternships": 0
         }
       ],
-      "jobsSeen": 7,
+      "jobsSeen": 8,
       "relevantInternships": 0
     },
     {
@@ -4387,21 +4358,15 @@
     {
       "company": "BP",
       "pageUrl": "https://www.bp.com/en_us/united-states/home/careers.html",
-      "resolvedUrl": "https://careers.bp.com/",
-      "pageOk": true,
-      "pageStatus": 200,
+      "resolvedUrl": "https://www.bp.com/en_us/united-states/home/careers.html",
+      "pageOk": false,
+      "pageStatus": 403,
       "atsTokens": {
         "greenhouse": [],
         "lever": [],
         "ashby": [],
         "smartrecruiters": [],
-        "workday": [
-          {
-            "tenant": "bpinternational",
-            "site": "bpCareers",
-            "origin": "https://bpinternational.wd3.myworkdayjobs.com"
-          }
-        ]
+        "workday": []
       },
       "unsupportedAts": [],
       "boards": [],
@@ -4478,9 +4443,59 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
-      "relevantInternships": 0
+      "boards": [
+        {
+          "source": "Workday:bpinternational/bpCareers",
+          "complete": false,
+          "searchComplete": false,
+          "errors": [
+            {
+              "searchText": "",
+              "offset": 0,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "intern",
+              "offset": 0,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "internship",
+              "offset": 0,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "summer analyst",
+              "offset": 0,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "summer associate",
+              "offset": 0,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "off cycle internship",
+              "offset": 0,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "co-op",
+              "offset": 20,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "industrial placement",
+              "offset": 0,
+              "error": "HTTP 429"
+            }
+          ],
+          "jobsSeen": 20,
+          "relevantInternships": 1
+        }
+      ],
+      "jobsSeen": 20,
+      "relevantInternships": 1
     },
     {
       "company": "Castleton Commodities International",
@@ -4831,11 +4846,11 @@
         {
           "source": "Greenhouse:aqr",
           "complete": true,
-          "jobsSeen": 46,
+          "jobsSeen": 55,
           "relevantInternships": 1
         }
       ],
-      "jobsSeen": 46,
+      "jobsSeen": 55,
       "relevantInternships": 1
     },
     {
@@ -4876,11 +4891,11 @@
         {
           "source": "Greenhouse:aqr",
           "complete": true,
-          "jobsSeen": 46,
+          "jobsSeen": 55,
           "relevantInternships": 1
         }
       ],
-      "jobsSeen": 46,
+      "jobsSeen": 55,
       "relevantInternships": 1
     },
     {
@@ -4921,38 +4936,8 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Workday:abglobal/alliancebernsteincareers",
-          "complete": false,
-          "searchComplete": false,
-          "errors": [
-            {
-              "searchText": "",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "intern",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "co-op",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "industrial placement",
-              "offset": 0,
-              "error": "HTTP 429"
-            }
-          ],
-          "jobsSeen": 2,
-          "relevantInternships": 0
-        }
-      ],
-      "jobsSeen": 2,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantInternships": 0
     },
     {
@@ -5031,8 +5016,58 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:aresmgmt/External",
+          "complete": false,
+          "searchComplete": false,
+          "errors": [
+            {
+              "searchText": "",
+              "offset": 0,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "intern",
+              "offset": 20,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "internship",
+              "offset": 0,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "summer analyst",
+              "offset": 0,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "summer associate",
+              "offset": 0,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "off cycle internship",
+              "offset": 0,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "co-op",
+              "offset": 0,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "industrial placement",
+              "offset": 0,
+              "error": "HTTP 429"
+            }
+          ],
+          "jobsSeen": 20,
+          "relevantInternships": 0
+        }
+      ],
+      "jobsSeen": 20,
       "relevantInternships": 0
     },
     {
@@ -5055,8 +5090,58 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:aresmgmt/External",
+          "complete": false,
+          "searchComplete": false,
+          "errors": [
+            {
+              "searchText": "",
+              "offset": 0,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "intern",
+              "offset": 20,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "internship",
+              "offset": 0,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "summer analyst",
+              "offset": 0,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "summer associate",
+              "offset": 0,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "off cycle internship",
+              "offset": 0,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "co-op",
+              "offset": 0,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "industrial placement",
+              "offset": 0,
+              "error": "HTTP 429"
+            }
+          ],
+          "jobsSeen": 20,
+          "relevantInternships": 0
+        }
+      ],
+      "jobsSeen": 20,
       "relevantInternships": 0
     },
     {
@@ -5079,8 +5164,58 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:aresmgmt/External",
+          "complete": false,
+          "searchComplete": false,
+          "errors": [
+            {
+              "searchText": "",
+              "offset": 0,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "intern",
+              "offset": 20,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "internship",
+              "offset": 0,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "summer analyst",
+              "offset": 0,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "summer associate",
+              "offset": 0,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "off cycle internship",
+              "offset": 0,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "co-op",
+              "offset": 0,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "industrial placement",
+              "offset": 0,
+              "error": "HTTP 429"
+            }
+          ],
+          "jobsSeen": 20,
+          "relevantInternships": 0
+        }
+      ],
+      "jobsSeen": 20,
       "relevantInternships": 0
     },
     {
@@ -5193,8 +5328,48 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:bailliegifford/BaillieGiffordCareers",
+          "complete": false,
+          "searchComplete": false,
+          "errors": [
+            {
+              "searchText": "intern",
+              "offset": 0,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "internship",
+              "offset": 0,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "summer analyst",
+              "offset": 0,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "summer associate",
+              "offset": 0,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "off cycle internship",
+              "offset": 0,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "co-op",
+              "offset": 0,
+              "error": "HTTP 429"
+            }
+          ],
+          "jobsSeen": 9,
+          "relevantInternships": 0
+        }
+      ],
+      "jobsSeen": 9,
       "relevantInternships": 0
     },
     {
@@ -5217,8 +5392,48 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:bailliegifford/BaillieGiffordCareers",
+          "complete": false,
+          "searchComplete": false,
+          "errors": [
+            {
+              "searchText": "intern",
+              "offset": 0,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "internship",
+              "offset": 0,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "summer analyst",
+              "offset": 0,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "summer associate",
+              "offset": 0,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "off cycle internship",
+              "offset": 0,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "co-op",
+              "offset": 0,
+              "error": "HTTP 429"
+            }
+          ],
+          "jobsSeen": 9,
+          "relevantInternships": 0
+        }
+      ],
+      "jobsSeen": 9,
       "relevantInternships": 0
     },
     {
@@ -5313,59 +5528,9 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Workday:blackrock/BlackRock_Professional",
-          "complete": false,
-          "searchComplete": false,
-          "errors": [
-            {
-              "searchText": "",
-              "offset": 80,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "intern",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "internship",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "summer analyst",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "summer associate",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "off cycle internship",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "co-op",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "industrial placement",
-              "offset": 0,
-              "error": "HTTP 429"
-            }
-          ],
-          "jobsSeen": 80,
-          "relevantInternships": 1
-        }
-      ],
-      "jobsSeen": 80,
-      "relevantInternships": 1
+      "boards": [],
+      "jobsSeen": 0,
+      "relevantInternships": 0
     },
     {
       "company": "BlueCove",
@@ -5505,8 +5670,8 @@
       "company": "BMO Capital Markets",
       "pageUrl": "https://bmo.wd3.myworkdayjobs.com/External",
       "resolvedUrl": "https://bmo.wd3.myworkdayjobs.com/External",
-      "pageOk": false,
-      "pageStatus": 429,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {
         "greenhouse": [],
         "lever": [],
@@ -5545,49 +5710,9 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Workday:barclays/External_Career_Site_Barclays",
-          "complete": false,
-          "searchComplete": false,
-          "errors": [
-            {
-              "searchText": "",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "intern",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "internship",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "summer analyst",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "co-op",
-              "offset": 20,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "industrial placement",
-              "offset": 0,
-              "error": "HTTP 429"
-            }
-          ],
-          "jobsSeen": 32,
-          "relevantInternships": 5
-        }
-      ],
-      "jobsSeen": 32,
-      "relevantInternships": 5
+      "boards": [],
+      "jobsSeen": 0,
+      "relevantInternships": 0
     },
     {
       "company": "Barclays",
@@ -5609,49 +5734,9 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Workday:barclays/External_Career_Site_Barclays",
-          "complete": false,
-          "searchComplete": false,
-          "errors": [
-            {
-              "searchText": "",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "intern",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "internship",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "summer analyst",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "co-op",
-              "offset": 20,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "industrial placement",
-              "offset": 0,
-              "error": "HTTP 429"
-            }
-          ],
-          "jobsSeen": 32,
-          "relevantInternships": 5
-        }
-      ],
-      "jobsSeen": 32,
-      "relevantInternships": 5
+      "boards": [],
+      "jobsSeen": 0,
+      "relevantInternships": 0
     },
     {
       "company": "Barclays",
@@ -5673,49 +5758,9 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Workday:barclays/External_Career_Site_Barclays",
-          "complete": false,
-          "searchComplete": false,
-          "errors": [
-            {
-              "searchText": "",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "intern",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "internship",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "summer analyst",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "co-op",
-              "offset": 20,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "industrial placement",
-              "offset": 0,
-              "error": "HTTP 429"
-            }
-          ],
-          "jobsSeen": 32,
-          "relevantInternships": 5
-        }
-      ],
-      "jobsSeen": 32,
-      "relevantInternships": 5
+      "boards": [],
+      "jobsSeen": 0,
+      "relevantInternships": 0
     },
     {
       "company": "Berenberg",
@@ -5730,7 +5775,9 @@
         "smartrecruiters": [],
         "workday": []
       },
-      "unsupportedAts": [],
+      "unsupportedAts": [
+        "avature"
+      ],
       "boards": [],
       "jobsSeen": 0,
       "relevantInternships": 0
@@ -5748,7 +5795,9 @@
         "smartrecruiters": [],
         "workday": []
       },
-      "unsupportedAts": [],
+      "unsupportedAts": [
+        "avature"
+      ],
       "boards": [],
       "jobsSeen": 0,
       "relevantInternships": 0
@@ -5766,7 +5815,9 @@
         "smartrecruiters": [],
         "workday": []
       },
-      "unsupportedAts": [],
+      "unsupportedAts": [
+        "avature"
+      ],
       "boards": [],
       "jobsSeen": 0,
       "relevantInternships": 0
@@ -5791,53 +5842,8 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Workday:capgroup/capitalgroupcareers",
-          "complete": false,
-          "searchComplete": false,
-          "errors": [
-            {
-              "searchText": "",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "intern",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "internship",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "summer analyst",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "summer associate",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "off cycle internship",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "co-op",
-              "offset": 0,
-              "error": "HTTP 429"
-            }
-          ],
-          "jobsSeen": 2,
-          "relevantInternships": 0
-        }
-      ],
-      "jobsSeen": 2,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantInternships": 0
     },
     {
@@ -6034,11 +6040,11 @@
         {
           "source": "Greenhouse:cclfg",
           "complete": true,
-          "jobsSeen": 65,
+          "jobsSeen": 64,
           "relevantInternships": 0
         }
       ],
-      "jobsSeen": 65,
+      "jobsSeen": 64,
       "relevantInternships": 0
     },
     {
@@ -6209,9 +6215,9 @@
     {
       "company": "Fidelity Investments",
       "pageUrl": "https://jobs.fidelity.com/",
-      "resolvedUrl": "https://jobs.fidelity.com/en/",
-      "pageOk": true,
-      "pageStatus": 200,
+      "resolvedUrl": "https://jobs.fidelity.com/",
+      "pageOk": false,
+      "pageStatus": 403,
       "atsTokens": {
         "greenhouse": [],
         "lever": [],
@@ -6304,53 +6310,8 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Workday:fmr/fidelitycareers",
-          "complete": false,
-          "searchComplete": false,
-          "errors": [
-            {
-              "searchText": "",
-              "offset": 20,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "intern",
-              "offset": 20,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "summer analyst",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "summer associate",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "off cycle internship",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "co-op",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "industrial placement",
-              "offset": 0,
-              "error": "HTTP 429"
-            }
-          ],
-          "jobsSeen": 35,
-          "relevantInternships": 0
-        }
-      ],
-      "jobsSeen": 35,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantInternships": 0
     },
     {
@@ -6397,8 +6358,8 @@
       "company": "Goldman Sachs",
       "pageUrl": "https://higher.gs.com/roles/148155",
       "resolvedUrl": "https://higher.gs.com/roles/148155",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 500,
       "atsTokens": {
         "greenhouse": [],
         "lever": [],
@@ -6406,9 +6367,7 @@
         "smartrecruiters": [],
         "workday": []
       },
-      "unsupportedAts": [
-        "oracle"
-      ],
+      "unsupportedAts": [],
       "boards": [],
       "jobsSeen": 0,
       "relevantInternships": 0
@@ -6417,8 +6376,8 @@
       "company": "Goldman Sachs",
       "pageUrl": "https://higher.gs.com/roles/147818",
       "resolvedUrl": "https://higher.gs.com/roles/147818",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 500,
       "atsTokens": {
         "greenhouse": [],
         "lever": [],
@@ -6426,9 +6385,7 @@
         "smartrecruiters": [],
         "workday": []
       },
-      "unsupportedAts": [
-        "oracle"
-      ],
+      "unsupportedAts": [],
       "boards": [],
       "jobsSeen": 0,
       "relevantInternships": 0
@@ -6477,8 +6434,8 @@
       "company": "Goldman Sachs",
       "pageUrl": "https://higher.gs.com/roles/152632",
       "resolvedUrl": "https://higher.gs.com/roles/152632",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 500,
       "atsTokens": {
         "greenhouse": [],
         "lever": [],
@@ -6486,9 +6443,7 @@
         "smartrecruiters": [],
         "workday": []
       },
-      "unsupportedAts": [
-        "oracle"
-      ],
+      "unsupportedAts": [],
       "boards": [],
       "jobsSeen": 0,
       "relevantInternships": 0
@@ -6927,8 +6882,8 @@
       "company": "Northern Trust Asset Management",
       "pageUrl": "https://ntrs.wd1.myworkdayjobs.com/northerntrust",
       "resolvedUrl": "https://ntrs.wd1.myworkdayjobs.com/northerntrust",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 429,
       "atsTokens": {
         "greenhouse": [],
         "lever": [],
@@ -6943,9 +6898,57 @@
         ]
       },
       "unsupportedAts": [],
+      "boards": [],
+      "jobsSeen": 0,
+      "relevantInternships": 0
+    },
+    {
+      "company": "Western Asset Management",
+      "pageUrl": "https://franklintempleton.wd5.myworkdayjobs.com/Jobs-WAM",
+      "resolvedUrl": "https://franklintempleton.wd5.myworkdayjobs.com/Jobs-WAM",
+      "pageOk": true,
+      "pageStatus": 200,
+      "atsTokens": {
+        "greenhouse": [],
+        "lever": [],
+        "ashby": [],
+        "smartrecruiters": [],
+        "workday": [
+          {
+            "tenant": "franklintempleton",
+            "site": "Jobs-WAM",
+            "origin": "https://franklintempleton.wd5.myworkdayjobs.com"
+          }
+        ]
+      },
+      "unsupportedAts": [],
+      "boards": [],
+      "jobsSeen": 0,
+      "relevantInternships": 0
+    },
+    {
+      "company": "PGIM",
+      "pageUrl": "https://pru.wd5.myworkdayjobs.com/PGIM_Careers",
+      "resolvedUrl": "https://pru.wd5.myworkdayjobs.com/PGIM_Careers",
+      "pageOk": true,
+      "pageStatus": 200,
+      "atsTokens": {
+        "greenhouse": [],
+        "lever": [],
+        "ashby": [],
+        "smartrecruiters": [],
+        "workday": [
+          {
+            "tenant": "pru",
+            "site": "PGIM_Careers",
+            "origin": "https://pru.wd5.myworkdayjobs.com"
+          }
+        ]
+      },
+      "unsupportedAts": [],
       "boards": [
         {
-          "source": "Workday:ntrs/northerntrust",
+          "source": "Workday:pru/PGIM_Careers",
           "complete": false,
           "searchComplete": false,
           "errors": [
@@ -6998,59 +7001,11 @@
       "relevantInternships": 0
     },
     {
-      "company": "Western Asset Management",
-      "pageUrl": "https://franklintempleton.wd5.myworkdayjobs.com/Jobs-WAM",
-      "resolvedUrl": "https://franklintempleton.wd5.myworkdayjobs.com/Jobs-WAM",
-      "pageOk": false,
-      "pageStatus": 429,
-      "atsTokens": {
-        "greenhouse": [],
-        "lever": [],
-        "ashby": [],
-        "smartrecruiters": [],
-        "workday": [
-          {
-            "tenant": "franklintempleton",
-            "site": "Jobs-WAM",
-            "origin": "https://franklintempleton.wd5.myworkdayjobs.com"
-          }
-        ]
-      },
-      "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
-      "relevantInternships": 0
-    },
-    {
-      "company": "PGIM",
-      "pageUrl": "https://pru.wd5.myworkdayjobs.com/PGIM_Careers",
-      "resolvedUrl": "https://pru.wd5.myworkdayjobs.com/PGIM_Careers",
-      "pageOk": false,
-      "pageStatus": 429,
-      "atsTokens": {
-        "greenhouse": [],
-        "lever": [],
-        "ashby": [],
-        "smartrecruiters": [],
-        "workday": [
-          {
-            "tenant": "pru",
-            "site": "PGIM_Careers",
-            "origin": "https://pru.wd5.myworkdayjobs.com"
-          }
-        ]
-      },
-      "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
-      "relevantInternships": 0
-    },
-    {
       "company": "PGIM",
       "pageUrl": "https://jobs.pgim.com/",
       "resolvedUrl": "https://pru.wd5.myworkdayjobs.com/PGIM_Careers",
-      "pageOk": false,
-      "pageStatus": 429,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {
         "greenhouse": [],
         "lever": [],
@@ -7065,8 +7020,58 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:pru/PGIM_Careers",
+          "complete": false,
+          "searchComplete": false,
+          "errors": [
+            {
+              "searchText": "",
+              "offset": 20,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "intern",
+              "offset": 0,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "internship",
+              "offset": 0,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "summer analyst",
+              "offset": 0,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "summer associate",
+              "offset": 0,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "off cycle internship",
+              "offset": 0,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "co-op",
+              "offset": 0,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "industrial placement",
+              "offset": 0,
+              "error": "HTTP 429"
+            }
+          ],
+          "jobsSeen": 20,
+          "relevantInternships": 0
+        }
+      ],
+      "jobsSeen": 20,
       "relevantInternships": 0
     },
     {
@@ -7898,8 +7903,8 @@
       "company": "BD Energy",
       "pageUrl": "https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA",
       "resolvedUrl": "https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA",
-      "pageOk": false,
-      "pageStatus": 429,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {
         "greenhouse": [],
         "lever": [],
@@ -7914,16 +7919,46 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:bdx/EXTERNAL_CAREER_SITE_USA",
+          "complete": false,
+          "searchComplete": false,
+          "errors": [
+            {
+              "searchText": "summer associate",
+              "offset": 0,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "off cycle internship",
+              "offset": 0,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "co-op",
+              "offset": 0,
+              "error": "HTTP 429"
+            },
+            {
+              "searchText": "industrial placement",
+              "offset": 0,
+              "error": "HTTP 429"
+            }
+          ],
+          "jobsSeen": 87,
+          "relevantInternships": 0
+        }
+      ],
+      "jobsSeen": 87,
       "relevantInternships": 0
     },
     {
       "company": "Bastion Trading",
       "pageUrl": "https://bastiontrading.com/careers/apply",
       "resolvedUrl": "https://bastiontrading.com/careers/apply",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 403,
       "atsTokens": {
         "greenhouse": [],
         "lever": [],
@@ -7983,11 +8018,11 @@
         {
           "source": "Greenhouse:bracebridgecapital",
           "complete": true,
-          "jobsSeen": 2,
+          "jobsSeen": 1,
           "relevantInternships": 0
         }
       ],
-      "jobsSeen": 2,
+      "jobsSeen": 1,
       "relevantInternships": 0
     },
     {
@@ -8105,14 +8140,12 @@
     {
       "company": "Amber Group",
       "pageUrl": "https://www.ambergroup.io/applyJob",
-      "resolvedUrl": "https://www.ambergroup.io/applyJob",
+      "resolvedUrl": "https://www.ambergroup.io/",
       "pageOk": true,
       "pageStatus": 200,
       "atsTokens": {
         "greenhouse": [],
-        "lever": [
-          "v0"
-        ],
+        "lever": [],
         "ashby": [],
         "smartrecruiters": [],
         "workday": []
@@ -8164,8 +8197,8 @@
       "company": "BP Supply Trading & Shipping",
       "pageUrl": "https://www.bp.com/en/global/bp-supply-trading-and-shipping/careers.html",
       "resolvedUrl": "https://www.bp.com/en/global/bp-supply-trading-and-shipping/careers.html",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 403,
       "atsTokens": {
         "greenhouse": [],
         "lever": [],
@@ -8740,11 +8773,11 @@
         {
           "source": "Ashby:refoldai",
           "complete": true,
-          "jobsSeen": 12,
+          "jobsSeen": 13,
           "relevantInternships": 0
         }
       ],
-      "jobsSeen": 12,
+      "jobsSeen": 13,
       "relevantInternships": 0
     },
     {
@@ -8773,11 +8806,11 @@
         {
           "source": "Ashby:airwallex",
           "complete": true,
-          "jobsSeen": 521,
+          "jobsSeen": 526,
           "relevantInternships": 0
         }
       ],
-      "jobsSeen": 522,
+      "jobsSeen": 527,
       "relevantInternships": 0
     },
     {
@@ -8800,11 +8833,11 @@
         {
           "source": "Greenhouse:clearstreet",
           "complete": true,
-          "jobsSeen": 29,
+          "jobsSeen": 27,
           "relevantInternships": 0
         }
       ],
-      "jobsSeen": 29,
+      "jobsSeen": 27,
       "relevantInternships": 0
     },
     {
@@ -8831,8 +8864,8 @@
       "company": "Danske Commodities",
       "pageUrl": "https://danskecommodities.com/join-us",
       "resolvedUrl": "https://danskecommodities.com/join-us",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 0,
       "atsTokens": {
         "greenhouse": [],
         "lever": [],
@@ -9622,19 +9655,28 @@
       "company": "Keyrock",
       "pageUrl": "https://keyrock.com/careers/",
       "resolvedUrl": "https://keyrock.com/careers/",
-      "pageOk": false,
-      "pageStatus": 403,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {
         "greenhouse": [],
         "lever": [],
-        "ashby": [],
+        "ashby": [
+          "keyrock"
+        ],
         "smartrecruiters": [],
         "workday": []
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
-      "relevantInternships": 0
+      "boards": [
+        {
+          "source": "Ashby:keyrock",
+          "complete": true,
+          "jobsSeen": 14,
+          "relevantInternships": 8
+        }
+      ],
+      "jobsSeen": 14,
+      "relevantInternships": 8
     },
     {
       "company": "Keyrock",
@@ -9657,18 +9699,18 @@
         {
           "source": "Ashby:keyrock",
           "complete": true,
-          "jobsSeen": 13,
-          "relevantInternships": 7
+          "jobsSeen": 14,
+          "relevantInternships": 8
         },
         {
           "source": "Ashby:Keyrock",
           "complete": true,
-          "jobsSeen": 13,
-          "relevantInternships": 7
+          "jobsSeen": 14,
+          "relevantInternships": 8
         }
       ],
-      "jobsSeen": 26,
-      "relevantInternships": 14
+      "jobsSeen": 28,
+      "relevantInternships": 16
     },
     {
       "company": "Lehi Capital Corp",
@@ -9709,7 +9751,7 @@
     {
       "company": "Dolat Capital",
       "pageUrl": "https://dolatcapital.com/careers/",
-      "resolvedUrl": "https://dolatcapital.com/careers/",
+      "resolvedUrl": "https://www.dolatcapital.com/careers/",
       "pageOk": true,
       "pageStatus": 200,
       "atsTokens": {
@@ -9955,7 +9997,7 @@
       "pageUrl": "https://job-boards.greenhouse.io/kronosresearch?gh_src=b00d843a3us",
       "resolvedUrl": "https://job-boards.greenhouse.io/kronosresearch?gh_src=b00d843a3us",
       "pageOk": false,
-      "pageStatus": 500,
+      "pageStatus": 404,
       "atsTokens": {
         "greenhouse": [
           "kronosresearch"
@@ -10098,11 +10140,11 @@
         {
           "source": "Greenhouse:nksecuritiesresearch",
           "complete": true,
-          "jobsSeen": 17,
+          "jobsSeen": 16,
           "relevantInternships": 0
         }
       ],
-      "jobsSeen": 17,
+      "jobsSeen": 16,
       "relevantInternships": 0
     },
     {
@@ -10170,11 +10212,11 @@
         {
           "source": "Greenhouse:raptortechnologies",
           "complete": true,
-          "jobsSeen": 5,
+          "jobsSeen": 8,
           "relevantInternships": 0
         }
       ],
-      "jobsSeen": 5,
+      "jobsSeen": 8,
       "relevantInternships": 0
     },
     {
@@ -10197,11 +10239,11 @@
         {
           "source": "Greenhouse:rxr",
           "complete": true,
-          "jobsSeen": 11,
+          "jobsSeen": 12,
           "relevantInternships": 0
         }
       ],
-      "jobsSeen": 11,
+      "jobsSeen": 12,
       "relevantInternships": 0
     },
     {
@@ -10629,11 +10671,11 @@
         {
           "source": "Greenhouse:simplextrading",
           "complete": true,
-          "jobsSeen": 5,
+          "jobsSeen": 6,
           "relevantInternships": 0
         }
       ],
-      "jobsSeen": 5,
+      "jobsSeen": 6,
       "relevantInternships": 0
     },
     {
@@ -10656,11 +10698,11 @@
         {
           "source": "Greenhouse:simplextrading",
           "complete": true,
-          "jobsSeen": 5,
+          "jobsSeen": 6,
           "relevantInternships": 0
         }
       ],
-      "jobsSeen": 5,
+      "jobsSeen": 6,
       "relevantInternships": 0
     },
     {
@@ -10866,7 +10908,7 @@
     {
       "company": "Optica",
       "pageUrl": "https://opg.optica.org/optica/home.cfm",
-      "resolvedUrl": "https://opg.optica.org/optica/home.cfm",
+      "resolvedUrl": "https://validate.perfdrive.com/?ssa=499603cc-5f41-cd0a-6ad8-96b9d724ae11&ssb=57860269622&ssc=https%3A%2F%2Fopg.optica.org%2Foptica%2Fhome.cfm&ssi=6c155256-d3hy-2c74-1f14-9bb86b84fd4e&ssk=botmanager_support@radware.com&ssm=63064902181738830107210788406579&ssn=1101dc57845284c7aca2cbeaa61df8fab4c2a48bd7cd-e243-31c2-a01b8a&sso=95c5dc2-acbd-8170875511bc72c83e9351b92a3216bd5a7ed2fbf604dfdc&ssp=54376125581796946526179694808169041&ssq=84817662940449602067129404066420240511854&ssr=MTMwLjEzMS4yMDcuMTE=&sst=Mozilla%2F5.0%20internship-research&ssv=&ssw=",
       "pageOk": true,
       "pageStatus": 200,
       "atsTokens": {
@@ -11242,8 +11284,8 @@
       "company": "Quant Matter",
       "pageUrl": "https://quantmatter.com/careers/",
       "resolvedUrl": "https://quantmatter.com/careers/",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 526,
       "atsTokens": {
         "greenhouse": [],
         "lever": [],
@@ -11700,61 +11742,16 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Workday:trafigura/TrafiguraCareerSite",
-          "complete": false,
-          "searchComplete": false,
-          "errors": [
-            {
-              "searchText": "",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "intern",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "internship",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "summer analyst",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "summer associate",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "off cycle internship",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "industrial placement",
-              "offset": 0,
-              "error": "HTTP 429"
-            }
-          ],
-          "jobsSeen": 40,
-          "relevantInternships": 0
-        }
-      ],
-      "jobsSeen": 40,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantInternships": 0
     },
     {
       "company": "UTR8 Group",
       "pageUrl": "https://utr8-group.com/careers/",
-      "resolvedUrl": "https://utr8-group.com/careers/",
-      "pageOk": false,
-      "pageStatus": 404,
+      "resolvedUrl": "https://utr8-group.com/",
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {
         "greenhouse": [],
         "lever": [],
@@ -11763,8 +11760,15 @@
         "workday": []
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Official JSON-LD job posting",
+          "complete": true,
+          "jobsSeen": 1,
+          "relevantInternships": 0
+        }
+      ],
+      "jobsSeen": 1,
       "relevantInternships": 0
     },
     {
@@ -11868,19 +11872,19 @@
         {
           "source": "SmartRecruiters:Vitol",
           "complete": true,
-          "jobsSeen": 31,
+          "jobsSeen": 32,
           "relevantInternships": 0
         }
       ],
-      "jobsSeen": 31,
+      "jobsSeen": 32,
       "relevantInternships": 0
     },
     {
       "company": "WH Trading",
       "pageUrl": "https://www.simplyhired.com/browse-jobs/companies/Wh-Trading-LLC",
       "resolvedUrl": "https://www.simplyhired.com/browse-jobs/companies/Wh-Trading-LLC",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 403,
       "atsTokens": {
         "greenhouse": [],
         "lever": [],
@@ -12187,53 +12191,8 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Workday:morningstar/morningstar",
-          "complete": false,
-          "searchComplete": false,
-          "errors": [
-            {
-              "searchText": "intern",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "internship",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "summer analyst",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "summer associate",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "off cycle internship",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "co-op",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "industrial placement",
-              "offset": 0,
-              "error": "HTTP 429"
-            }
-          ],
-          "jobsSeen": 40,
-          "relevantInternships": 0
-        }
-      ],
-      "jobsSeen": 40,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantInternships": 0
     },
     {
@@ -12280,53 +12239,8 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Workday:morningstar/MorningstarDBRS",
-          "complete": false,
-          "searchComplete": false,
-          "errors": [
-            {
-              "searchText": "",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "intern",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "internship",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "summer analyst",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "summer associate",
-              "offset": 0,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "co-op",
-              "offset": 20,
-              "error": "HTTP 429"
-            },
-            {
-              "searchText": "industrial placement",
-              "offset": 0,
-              "error": "HTTP 429"
-            }
-          ],
-          "jobsSeen": 20,
-          "relevantInternships": 0
-        }
-      ],
-      "jobsSeen": 20,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantInternships": 0
     },
     {
@@ -12384,7 +12298,7 @@
     {
       "company": "D. E. Shaw",
       "source": "Official internships page",
-      "jobsRetained": 6
+      "jobsRetained": 5
     },
     {
       "company": "Two Sigma",
@@ -12394,27 +12308,27 @@
     {
       "company": "Susquehanna International Group",
       "source": "Official paginated jobs API",
-      "jobsRetained": 39
+      "jobsRetained": 38
     },
     {
       "company": "Balyasny Asset Management",
       "source": "Official Salesforce Experience Cloud feed",
-      "jobsRetained": 16
+      "jobsRetained": 15
     },
     {
       "company": "Goldman Sachs",
       "source": "Official Higher campus GraphQL API",
-      "jobsRetained": 42
+      "jobsRetained": 44
     },
     {
       "company": "Previously seen Workday roles",
       "source": "Official Workday job-detail APIs",
-      "jobsRetained": 12
+      "jobsRetained": 17
     },
     {
       "company": "Previously seen Greenhouse roles",
       "source": "Official Greenhouse job-detail APIs",
-      "jobsRetained": 177
+      "jobsRetained": 161
     }
   ]
 }

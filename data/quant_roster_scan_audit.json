@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-07T13:40:34.076Z",
-  "scanStartedAt": "2026-12-07T13:38:12.386Z",
+  "generatedAt": "2026-12-10T19:05:00.456Z",
+  "scanStartedAt": "2026-12-10T19:01:46.974Z",
   "sourceRosterEntries": 306,
   "canonicalCompanies": 305,
   "counts": {
-    "matching-role-found": 42,
+    "matching-role-found": 39,
     "confirmed-no-open-postings": 3,
-    "confirmed-openings-no-matching-role": 37,
-    "could-not-fully-verify": 223
+    "confirmed-openings-no-matching-role": 41,
+    "could-not-fully-verify": 222
   },
   "companies": [
     {
@@ -142,9 +142,9 @@
       "careerPages": [
         "https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 0,
+      "jobsSeen": 87,
       "relevantInternships": 0
     },
     {
@@ -156,7 +156,7 @@
       "careerPages": [
         "https://bastiontrading.com/careers/apply"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantInternships": 0
@@ -186,7 +186,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 2,
+      "jobsSeen": 1,
       "relevantInternships": 0
     },
     {
@@ -229,8 +229,8 @@
       ],
       "livePages": 2,
       "attemptedPages": 2,
-      "jobsSeen": 3,
-      "relevantInternships": 2
+      "jobsSeen": 2,
+      "relevantInternships": 1
     },
     {
       "company": "Coding Test Firm",
@@ -301,7 +301,7 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 46,
+      "jobsSeen": 55,
       "relevantInternships": 1
     },
     {
@@ -351,14 +351,14 @@
       "sourceRosterNames": [
         "Aquatic"
       ],
-      "status": "matching-role-found",
+      "status": "confirmed-openings-no-matching-role",
       "careerPages": [
         "https://job-boards.greenhouse.io/aquaticcapitalmanagement"
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 11,
-      "relevantInternships": 1
+      "jobsSeen": 10,
+      "relevantInternships": 0
     },
     {
       "company": "Armada Technologies",
@@ -397,7 +397,7 @@
       "careerPages": [
         "https://www.bp.com/en/global/bp-supply-trading-and-shipping/careers.html"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantInternships": 0
@@ -413,7 +413,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 9,
+      "jobsSeen": 10,
       "relevantInternships": 0
     },
     {
@@ -445,7 +445,7 @@
       ],
       "livePages": 3,
       "attemptedPages": 5,
-      "jobsSeen": 29,
+      "jobsSeen": 28,
       "relevantInternships": 12
     },
     {
@@ -964,7 +964,7 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 15,
+      "jobsSeen": 12,
       "relevantInternships": 0
     },
     {
@@ -980,7 +980,7 @@
       ],
       "livePages": 2,
       "attemptedPages": 3,
-      "jobsSeen": 522,
+      "jobsSeen": 527,
       "relevantInternships": 0
     },
     {
@@ -994,7 +994,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 29,
+      "jobsSeen": 27,
       "relevantInternships": 0
     },
     {
@@ -1060,7 +1060,7 @@
       "careerPages": [
         "https://danskecommodities.com/join-us"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantInternships": 0
@@ -1140,14 +1140,14 @@
       "sourceRosterNames": [
         "ExodusPoint Capital"
       ],
-      "status": "matching-role-found",
+      "status": "confirmed-openings-no-matching-role",
       "careerPages": [
         "https://job-boards.greenhouse.io/exoduspoint"
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 5,
-      "relevantInternships": 1
+      "jobsSeen": 4,
+      "relevantInternships": 0
     },
     {
       "company": "Five Rings",
@@ -1163,7 +1163,7 @@
       ],
       "livePages": 4,
       "attemptedPages": 4,
-      "jobsSeen": 22,
+      "jobsSeen": 21,
       "relevantInternships": 4
     },
     {
@@ -1262,7 +1262,7 @@
       ],
       "livePages": 0,
       "attemptedPages": 2,
-      "jobsSeen": 86,
+      "jobsSeen": 83,
       "relevantInternships": 4
     },
     {
@@ -1306,7 +1306,7 @@
       ],
       "livePages": 4,
       "attemptedPages": 5,
-      "jobsSeen": 223,
+      "jobsSeen": 222,
       "relevantInternships": 0
     },
     {
@@ -1456,8 +1456,8 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 45,
-      "relevantInternships": 3
+      "jobsSeen": 41,
+      "relevantInternships": 2
     },
     {
       "company": "G-Research",
@@ -1772,8 +1772,8 @@
       ],
       "livePages": 2,
       "attemptedPages": 2,
-      "jobsSeen": 15,
-      "relevantInternships": 2
+      "jobsSeen": 14,
+      "relevantInternships": 1
     },
     {
       "company": "Gift Street Capital",
@@ -1895,10 +1895,10 @@
         "https://keyrock.com/careers/",
         "https://jobs.ashbyhq.com/keyrock"
       ],
-      "livePages": 1,
+      "livePages": 2,
       "attemptedPages": 2,
-      "jobsSeen": 26,
-      "relevantInternships": 14
+      "jobsSeen": 28,
+      "relevantInternships": 16
     },
     {
       "company": "Lehi Capital Corp",
@@ -2065,7 +2065,7 @@
       ],
       "livePages": 2,
       "attemptedPages": 2,
-      "jobsSeen": 12,
+      "jobsSeen": 10,
       "relevantInternships": 2
     },
     {
@@ -2140,8 +2140,8 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 141,
-      "relevantInternships": 10
+      "jobsSeen": 140,
+      "relevantInternships": 7
     },
     {
       "company": "Independent Trading Group (ITG)",
@@ -2260,7 +2260,7 @@
       ],
       "livePages": 5,
       "attemptedPages": 5,
-      "jobsSeen": 32,
+      "jobsSeen": 33,
       "relevantInternships": 2
     },
     {
@@ -2317,7 +2317,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 17,
+      "jobsSeen": 16,
       "relevantInternships": 0
     },
     {
@@ -2347,7 +2347,7 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 11,
+      "jobsSeen": 12,
       "relevantInternships": 0
     },
     {
@@ -2453,7 +2453,7 @@
       "sourceRosterNames": [
         "Radix Trading"
       ],
-      "status": "matching-role-found",
+      "status": "confirmed-openings-no-matching-role",
       "careerPages": [
         "https://www.radix-trading.com/careers/",
         "https://www.radixeng.com/careers",
@@ -2462,8 +2462,8 @@
       ],
       "livePages": 3,
       "attemptedPages": 4,
-      "jobsSeen": 19,
-      "relevantInternships": 2
+      "jobsSeen": 13,
+      "relevantInternships": 0
     },
     {
       "company": "SCALP Trade",
@@ -2503,8 +2503,8 @@
       ],
       "livePages": 2,
       "attemptedPages": 2,
-      "jobsSeen": 66,
-      "relevantInternships": 7
+      "jobsSeen": 64,
+      "relevantInternships": 6
     },
     {
       "company": "Silver Valley Management",
@@ -2822,7 +2822,7 @@
       ],
       "livePages": 2,
       "attemptedPages": 2,
-      "jobsSeen": 5,
+      "jobsSeen": 6,
       "relevantInternships": 0
     },
     {
@@ -3287,7 +3287,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 2,
-      "jobsSeen": 36,
+      "jobsSeen": 38,
       "relevantInternships": 0
     },
     {
@@ -3352,7 +3352,7 @@
       "careerPages": [
         "https://quantmatter.com/careers/"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantInternships": 0
@@ -3732,7 +3732,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 40,
+      "jobsSeen": 0,
       "relevantInternships": 0
     },
     {
@@ -3758,13 +3758,13 @@
       "sourceRosterNames": [
         "UTR8 Group"
       ],
-      "status": "could-not-fully-verify",
+      "status": "confirmed-openings-no-matching-role",
       "careerPages": [
         "https://utr8-group.com/careers/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 0,
+      "jobsSeen": 1,
       "relevantInternships": 0
     },
     {
@@ -3808,7 +3808,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 31,
+      "jobsSeen": 32,
       "relevantInternships": 0
     },
     {
@@ -3820,7 +3820,7 @@
       "careerPages": [
         "https://www.simplyhired.com/browse-jobs/companies/Wh-Trading-LLC"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantInternships": 0
@@ -3864,7 +3864,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 7,
+      "jobsSeen": 8,
       "relevantInternships": 0
     },
     {
@@ -3932,8 +3932,8 @@
       ],
       "livePages": 2,
       "attemptedPages": 2,
-      "jobsSeen": 90,
-      "relevantInternships": 12
+      "jobsSeen": 89,
+      "relevantInternships": 11
     },
     {
       "company": "Two Sigma",
@@ -3975,8 +3975,8 @@
       ],
       "livePages": 2,
       "attemptedPages": 2,
-      "jobsSeen": 47,
-      "relevantInternships": 11
+      "jobsSeen": 40,
+      "relevantInternships": 8
     },
     {
       "company": "Verition Fund Management",
@@ -3991,7 +3991,7 @@
       ],
       "livePages": 2,
       "attemptedPages": 3,
-      "jobsSeen": 12,
+      "jobsSeen": 11,
       "relevantInternships": 0
     },
     {
@@ -4123,7 +4123,7 @@
       ],
       "livePages": 3,
       "attemptedPages": 4,
-      "jobsSeen": 63,
+      "jobsSeen": 62,
       "relevantInternships": 3
     },
     {
@@ -4266,7 +4266,7 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 81,
+      "jobsSeen": 80,
       "relevantInternships": 2
     },
     {
@@ -4297,7 +4297,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 4,
-      "jobsSeen": 40,
+      "jobsSeen": 0,
       "relevantInternships": 0
     },
     {

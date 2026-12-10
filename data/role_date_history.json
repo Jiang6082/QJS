@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T13:38:12.386Z",
+  "updatedAt": "2026-12-10T19:01:46.974Z",
   "roles": {
     "https://www.akunacapital.com/careers/job/8018880?gh_jid=8018880": {
       "URL": "https://www.akunacapital.com/careers/job/8018880/?gh_jid=8018880",
@@ -5375,6 +5375,42 @@
       "URL": "https://job-boards.greenhouse.io/virtu/jobs/5827302002",
       "first_seen": "2026-12-07",
       "date": "2022-01-13",
+      "evidence": "employer_field"
+    },
+    "https://bambusdev.my.site.com/s/details?jobReq=Quantitative-Developer---Alpha-Capture--Summer-Internship-_REQ8860": {
+      "URL": "https://bambusdev.my.site.com/s/details?jobReq=Quantitative-Developer---Alpha-Capture--Summer-Internship-_REQ8860",
+      "first_seen": "2026-12-10",
+      "date": "2026-12-10",
+      "evidence": "employer_relative_label"
+    },
+    "https://higher.gs.com/roles/155539": {
+      "URL": "https://higher.gs.com/roles/155539",
+      "first_seen": "2026-12-10",
+      "date": "2026-12-08",
+      "evidence": "employer_field"
+    },
+    "https://higher.gs.com/roles/190983": {
+      "URL": "https://higher.gs.com/roles/190983",
+      "first_seen": "2026-12-10",
+      "date": "2026-12-10",
+      "evidence": "employer_field"
+    },
+    "https://jobs.ashbyhq.com/Keyrock/5dc81385-337e-471a-9269-baa9fc08005d": {
+      "URL": "https://jobs.ashbyhq.com/Keyrock/5dc81385-337e-471a-9269-baa9fc08005d",
+      "first_seen": "2026-12-10",
+      "date": "2026-12-08",
+      "evidence": "employer_field"
+    },
+    "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8855363002": {
+      "URL": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8855363002",
+      "first_seen": "2026-12-10",
+      "date": "2026-12-07",
+      "evidence": "employer_field"
+    },
+    "https://jobs.ashbyhq.com/wincent/84911913-45bc-4263-aa01-9035ed87a3a6": {
+      "URL": "https://jobs.ashbyhq.com/wincent/84911913-45bc-4263-aa01-9035ed87a3a6",
+      "first_seen": "2026-12-10",
+      "date": "2026-12-08",
       "evidence": "employer_field"
     }
   }

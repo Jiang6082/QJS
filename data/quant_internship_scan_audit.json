@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-07T13:37:28.470Z",
+  "scannedAt": "2026-12-10T19:01:20.756Z",
   "companies": [
     "Jane Street",
     "Citadel",
@@ -182,14 +182,14 @@
       "resolvedBoards": [
         {
           "source": "Greenhouse:janestreet",
-          "count": 223
+          "count": 222
         },
         {
           "source": "Ashby:jane",
-          "count": 15
+          "count": 12
         }
       ],
-      "jobsSeen": 238,
+      "jobsSeen": 234,
       "relevantInternships": 0
     },
     {
@@ -209,14 +209,14 @@
       "resolvedBoards": [
         {
           "source": "Greenhouse:point72",
-          "count": 207
+          "count": 198
         },
         {
           "source": "Ashby:point",
           "count": 0
         }
       ],
-      "jobsSeen": 207,
+      "jobsSeen": 198,
       "relevantInternships": 11
     },
     {
@@ -224,14 +224,14 @@
       "resolvedBoards": [
         {
           "source": "Greenhouse:wehrtyou",
-          "count": 86
+          "count": 83
         },
         {
           "source": "Ashby:hrt",
           "count": 0
         }
       ],
-      "jobsSeen": 86,
+      "jobsSeen": 83,
       "relevantInternships": 3
     },
     {
@@ -239,10 +239,10 @@
       "resolvedBoards": [
         {
           "source": "Greenhouse:fiveringsllc",
-          "count": 22
+          "count": 21
         }
       ],
-      "jobsSeen": 22,
+      "jobsSeen": 21,
       "relevantInternships": 3
     },
     {
@@ -273,11 +273,11 @@
       "resolvedBoards": [
         {
           "source": "Greenhouse:akunacapital",
-          "count": 29
+          "count": 32
         }
       ],
-      "jobsSeen": 29,
-      "relevantInternships": 2
+      "jobsSeen": 32,
+      "relevantInternships": 1
     },
     {
       "company": "Albatross Labs",
@@ -370,10 +370,10 @@
       "resolvedBoards": [
         {
           "source": "Lever:belvederetrading",
-          "count": 9
+          "count": 10
         }
       ],
-      "jobsSeen": 9,
+      "jobsSeen": 10,
       "relevantInternships": 0
     },
     {
@@ -395,13 +395,8 @@
     },
     {
       "company": "Blueshift Asset Management",
-      "resolvedBoards": [
-        {
-          "source": "Greenhouse:blueshift",
-          "count": 1
-        }
-      ],
-      "jobsSeen": 1,
+      "resolvedBoards": [],
+      "jobsSeen": 0,
       "relevantInternships": 0
     },
     {
@@ -449,10 +444,10 @@
       "resolvedBoards": [
         {
           "source": "Lever:capital",
-          "count": 30
+          "count": 31
         }
       ],
-      "jobsSeen": 30,
+      "jobsSeen": 31,
       "relevantInternships": 0
     },
     {
@@ -460,10 +455,10 @@
       "resolvedBoards": [
         {
           "source": "Lever:capital",
-          "count": 30
+          "count": 31
         }
       ],
-      "jobsSeen": 30,
+      "jobsSeen": 31,
       "relevantInternships": 0
     },
     {
@@ -495,14 +490,14 @@
       "resolvedBoards": [
         {
           "source": "Greenhouse:chicagotrading",
-          "count": 19
+          "count": 21
         },
         {
           "source": "Greenhouse:chicago",
           "count": 0
         }
       ],
-      "jobsSeen": 19,
+      "jobsSeen": 21,
       "relevantInternships": 0
     },
     {
@@ -647,11 +642,11 @@
       "resolvedBoards": [
         {
           "source": "Greenhouse:exoduspoint",
-          "count": 5
+          "count": 4
         }
       ],
-      "jobsSeen": 5,
-      "relevantInternships": 2
+      "jobsSeen": 4,
+      "relevantInternships": 1
     },
     {
       "company": "Florin Court Capital",
@@ -664,11 +659,11 @@
       "resolvedBoards": [
         {
           "source": "Greenhouse:flowtraders",
-          "count": 45
+          "count": 41
         }
       ],
-      "jobsSeen": 45,
-      "relevantInternships": 3
+      "jobsSeen": 41,
+      "relevantInternships": 2
     },
     {
       "company": "Freestone Grove Partners",
@@ -699,21 +694,21 @@
       "resolvedBoards": [
         {
           "source": "Greenhouse:gelbergroup",
-          "count": 15
+          "count": 14
         }
       ],
-      "jobsSeen": 15,
-      "relevantInternships": 2
+      "jobsSeen": 14,
+      "relevantInternships": 1
     },
     {
       "company": "Geneva Trading",
       "resolvedBoards": [
         {
           "source": "Greenhouse:genevatrading",
-          "count": 12
+          "count": 10
         }
       ],
-      "jobsSeen": 12,
+      "jobsSeen": 10,
       "relevantInternships": 2
     },
     {
@@ -727,10 +722,10 @@
       "resolvedBoards": [
         {
           "source": "Greenhouse:grahamcapitalmanagement",
-          "count": 13
+          "count": 12
         }
       ],
-      "jobsSeen": 13,
+      "jobsSeen": 12,
       "relevantInternships": 0
     },
     {
@@ -790,14 +785,14 @@
       "resolvedBoards": [
         {
           "source": "Greenhouse:wehrtyou",
-          "count": 86
+          "count": 83
         },
         {
           "source": "Ashby:hrt",
           "count": 0
         }
       ],
-      "jobsSeen": 86,
+      "jobsSeen": 83,
       "relevantInternships": 3
     },
     {
@@ -805,11 +800,11 @@
       "resolvedBoards": [
         {
           "source": "Greenhouse:imc",
-          "count": 141
+          "count": 140
         }
       ],
-      "jobsSeen": 141,
-      "relevantInternships": 8
+      "jobsSeen": 140,
+      "relevantInternships": 6
     },
     {
       "company": "Jacobs Levy Equity Management",
@@ -834,15 +829,15 @@
       "resolvedBoards": [
         {
           "source": "Greenhouse:jumptrading",
-          "count": 79
+          "count": 73
         },
         {
           "source": "Ashby:jump",
           "count": 3
         }
       ],
-      "jobsSeen": 82,
-      "relevantInternships": 19
+      "jobsSeen": 76,
+      "relevantInternships": 16
     },
     {
       "company": "Kepos Capital",
@@ -901,11 +896,11 @@
       "resolvedBoards": [
         {
           "source": "Greenhouse:mangroup",
-          "count": 62
+          "count": 55
         }
       ],
-      "jobsSeen": 62,
-      "relevantInternships": 1
+      "jobsSeen": 55,
+      "relevantInternships": 2
     },
     {
       "company": "Mana Partners",
@@ -935,14 +930,14 @@
       "resolvedBoards": [
         {
           "source": "Greenhouse:mavensecuritiesholdingltd",
-          "count": 32
+          "count": 33
         },
         {
           "source": "Ashby:maven",
           "count": 2
         }
       ],
-      "jobsSeen": 34,
+      "jobsSeen": 35,
       "relevantInternships": 2
     },
     {
@@ -968,10 +963,10 @@
       "resolvedBoards": [
         {
           "source": "Ashby:old-mission-capital",
-          "count": 36
+          "count": 38
         }
       ],
-      "jobsSeen": 36,
+      "jobsSeen": 38,
       "relevantInternships": 0
     },
     {
@@ -979,14 +974,14 @@
       "resolvedBoards": [
         {
           "source": "Greenhouse:optiverus",
-          "count": 142
+          "count": 136
         },
         {
           "source": "Greenhouse:optiver",
           "count": 0
         }
       ],
-      "jobsSeen": 142,
+      "jobsSeen": 136,
       "relevantInternships": 13
     },
     {
@@ -1115,11 +1110,11 @@
       "resolvedBoards": [
         {
           "source": "Greenhouse:quberesearchandtechnologies",
-          "count": 210
+          "count": 214
         }
       ],
-      "jobsSeen": 210,
-      "relevantInternships": 10
+      "jobsSeen": 214,
+      "relevantInternships": 11
     },
     {
       "company": "QVR Advisors",
@@ -1162,11 +1157,11 @@
       "resolvedBoards": [
         {
           "source": "Greenhouse:schonfeld",
-          "count": 66
+          "count": 64
         }
       ],
-      "jobsSeen": 66,
-      "relevantInternships": 4
+      "jobsSeen": 64,
+      "relevantInternships": 3
     },
     {
       "company": "Segantii Capital Management",
@@ -1197,10 +1192,10 @@
       "resolvedBoards": [
         {
           "source": "Greenhouse:squarepointcapital",
-          "count": 87
+          "count": 86
         }
       ],
-      "jobsSeen": 87,
+      "jobsSeen": 86,
       "relevantInternships": 5
     },
     {
@@ -1231,7 +1226,7 @@
       "resolvedBoards": [
         {
           "source": "Greenhouse:sunrise",
-          "count": 18
+          "count": 19
         },
         {
           "source": "Ashby:sunrise",
@@ -1242,7 +1237,7 @@
           "count": 5
         }
       ],
-      "jobsSeen": 34,
+      "jobsSeen": 35,
       "relevantInternships": 0
     },
     {
@@ -1290,11 +1285,11 @@
       "resolvedBoards": [
         {
           "source": "Greenhouse:towerresearchcapital",
-          "count": 90
+          "count": 89
         }
       ],
-      "jobsSeen": 90,
-      "relevantInternships": 10
+      "jobsSeen": 89,
+      "relevantInternships": 9
     },
     {
       "company": "Tradebot",
@@ -1336,10 +1331,10 @@
       "resolvedBoards": [
         {
           "source": "Lever:valkyrietrading",
-          "count": 5
+          "count": 4
         }
       ],
-      "jobsSeen": 5,
+      "jobsSeen": 4,
       "relevantInternships": 0
     },
     {
@@ -1370,11 +1365,11 @@
       "resolvedBoards": [
         {
           "source": "Greenhouse:virtu",
-          "count": 47
+          "count": 40
         }
       ],
-      "jobsSeen": 47,
-      "relevantInternships": 8
+      "jobsSeen": 40,
+      "relevantInternships": 5
     },
     {
       "company": "Volant Trading",
@@ -1391,10 +1386,10 @@
         },
         {
           "source": "Ashby:voleon",
-          "count": 63
+          "count": 62
         }
       ],
-      "jobsSeen": 63,
+      "jobsSeen": 62,
       "relevantInternships": 3
     },
     {
@@ -1493,10 +1488,10 @@
       "resolvedBoards": [
         {
           "source": "Ashby:wincent",
-          "count": 15
+          "count": 14
         }
       ],
-      "jobsSeen": 15,
+      "jobsSeen": 14,
       "relevantInternships": 1
     },
     {
@@ -1527,10 +1522,10 @@
       "resolvedBoards": [
         {
           "source": "Greenhouse:worldquant",
-          "count": 81
+          "count": 80
         }
       ],
-      "jobsSeen": 81,
+      "jobsSeen": 80,
       "relevantInternships": 2
     },
     {
@@ -1600,10 +1595,10 @@
       "resolvedBoards": [
         {
           "source": "Greenhouse:davinciderivatives",
-          "count": 14
+          "count": 16
         }
       ],
-      "jobsSeen": 14,
+      "jobsSeen": 16,
       "relevantInternships": 1
     },
     {
@@ -1622,11 +1617,11 @@
       "resolvedBoards": [
         {
           "source": "Ashby:keyrock",
-          "count": 13
+          "count": 14
         }
       ],
-      "jobsSeen": 13,
-      "relevantInternships": 7
+      "jobsSeen": 14,
+      "relevantInternships": 8
     }
   ]
 }
