@@ -1,28 +1,25 @@
 # New Quant Roles Since Last Run
 
-Previous scan: 2026-12-07T13:38:12.386Z
-Current scan: 2026-12-10T19:01:46.974Z
-Previous rows: 366
-Current rows: 350
-New URLs confirmed in both source passes: 7
-Confirmed no longer present: 22
+Previous scan: 2026-12-10T19:01:46.974Z
+Current scan: 2026-12-13T15:41:39.657Z
+Previous rows: 350
+Current rows: 339
+New URLs confirmed in both source passes: 1
+Confirmed no longer present: 6
 
 ## New Roles By Region
 
-### North America (2)
+### North America (1)
 
-- **Balyasny Asset Management** - [Quantitative Developer - Alpha Capture (Summer Internship)](https://bambusdev.my.site.com/s/details?jobReq=Quantitative-Developer---Alpha-Capture--Summer-Internship-_REQ8860) - New York - Confirmed official posting (Official Balyasny Salesforce Experience Cloud feed): career_page=https://bambusdev.my.site.com/s/ | Posted Today | requisition=REQ8860 | department=Investment Professionals | experience=Internships
-- **Goldman Sachs** - [2027 | Americas | New York City Area | FICC and Equities, Sales and Trading | Summer Analyst](https://higher.gs.com/roles/155539) - New York, NY, United States - Confirmed official posting (Official Goldman Sachs Higher API): posted=2026-12-08 | role_id=155539 | program=Summer Analyst | division=Global Banking & Markets
+- **Akuna** - [Quantitative Development & Strategy Intern, Summer 2027](https://www.akunacapital.com/careers/job/8021481/?gh_jid=8021481) - Chicago, IL - Confirmed official posting (Greenhouse:akunacapital): posted=2026-07-13T14:29:20-04:00; internship timing: Summer 2027; graduation eligibility mentions: 2028; undergrad/BS/MS language found
 
-### Europe (2)
+### Europe (0)
 
-- **Keyrock** - [DeFi Quant Trader Intern (Digital Assets Market Making) - Brussels](https://jobs.ashbyhq.com/Keyrock/5dc81385-337e-471a-9269-baa9fc08005d) - London - Confirmed official posting (Career page Ashby:keyrock): posted=2026-12-08T14:20:53.092+00:00 | employmentType=Intern | career_page=https://keyrock.com/careers/ | internship timing not stated in title | DeFi Quant Research Intern - Digital Assets Market Making Since 2017, Keyrock has been a change-maker in digital assets. We're a global, remote-first team of 200+ people across 40+ nationalities, with hubs in Brussels, London, Paris and New York. We provide liquidity across 80+ centralized and decentralized exchanges - a position cemented by our Series C, led by SC Ventures. Today we run a full spectrum of capital markets businesses across centralized and on-chain venues: market making, high-frequency trading, options, OTC, DeFi trading desks, advisory, and asset management. We're building toward the agentic investment banking capabilities for the era of digital finance. A proprietary agentic layer runs the mechanics of the market, so our peopl...
-- **Wincent** - [Quantitative Research Internship - Quant Research/Trading - Starting Summer 2027](https://jobs.ashbyhq.com/wincent/84911913-45bc-4263-aa01-9035ed87a3a6) - Bratislava - Confirmed official posting (Ashby:wincent): posted=2026-12-08T15:00:09.529+00:00; internship timing: Summer 2027; undergrad/BS/MS language found
+_None._
 
-### Asia (2)
+### Asia (0)
 
-- **Goldman Sachs** - [2027 | Japan | Tokyo | FICC and Equities, Sales and Trading | Summer Analyst](https://higher.gs.com/roles/190983) - Tokyo, Japan - Confirmed official posting (Official Goldman Sachs Higher API): posted=2026-12-10 | role_id=190983 | program=Summer Analyst | division=Global Banking & Markets
-- **Qube Research & Technologies** - [2027 – Internship, Data Scientist](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8855363002) - Hong Kong, Singapore - Confirmed official posting (Greenhouse:quberesearchandtechnologies): posted=2026-12-07T22:26:44-05:00; internship timing not stated in title; undergrad/BS/MS language found
+_None._
 
 ### Oceania (0)
 
@@ -44,40 +41,26 @@ _None._
 
 _None._
 
-### Remote / Unspecified (1)
+### Remote / Unspecified (0)
 
-- **Man Group** - [Technology Summer Internship](https://job-boards.eu.greenhouse.io/mangroup/jobs/4978895101) - Sofia - Confirmed official posting (Greenhouse:mangroup): posted=2026-09-23T09:28:11-04:00; internship timing: Summer; undergrad/BS/MS language found
+_None._
 
 ## No Longer Present
 
-- **Aquatic Capital** - [Quantitative Researcher, Intern (Summer 2027)](https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489186002)
-- **Chicago Trading Company** - [Quant Trading Internship - Summer 2027](https://job-boards.greenhouse.io/ctccampusboard/jobs/4708188005)
-- **DRW** - [Quantitative Research Intern](https://job-boards.greenhouse.io/drweng/jobs/8014915)
-- **IMC Trading** - [Software Engineer Intern 2027](https://job-boards.eu.greenhouse.io/imc/jobs/4941206101)
-- **Jump Trading** - [Campus AI Research Engineer - Deep Learning (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8052338)
-- **Jump Trading** - [Campus Quantitative Researcher, UG/MS (Intern)](https://www.jumptrading.com/hr/job?gh_jid=7982648)
-- **Jump Trading** - [Campus Quantitative Trader (Intern)](https://www.jumptrading.com/hr/job?gh_jid=7848371)
-- **Radix Trading** - [Quantitative Technologist (C++ Intern)](https://job-boards.greenhouse.io/radixuniversity/jobs/8500265002)
-- **Susquehanna International Group** - [Equity Analyst Internship: Summer 2027](https://careers.sig.com/jobs/11216?lang=en-us)
-- **Tower Research Capital** - [Quantitative Research Internship - 6 Months, Central Execution Research](https://www.tower-research.com/open-positions/?gh_jid=8113986)
-- **Virtu Financial** - [2027 Internship - Software Engineer](https://job-boards.greenhouse.io/virtu/jobs/8624410002)
-- **Virtu Financial** - [2027 Internship- Hardware Engineer (FPGA)](https://job-boards.greenhouse.io/virtu/jobs/8657286002)
-- **Wincent** - [Quantitative Research Internship - Quant Research/Trading - starting Summer 2027](https://jobs.ashbyhq.com/wincent/984bf12c-8d80-431f-9789-04a9739cfc99)
-- **Gelber Group** - [Discretionary Trading Internship - Summer 2027](https://job-boards.greenhouse.io/gelbergroup/jobs/4716779006)
-- **Balyasny Asset Management** - [Applied AI Engineer (Summer Internship)](https://bambusdev.my.site.com/s/details?jobReq=Applied-AI-Engineer--Summer-Internship-_REQ8693)
-- **Balyasny Asset Management** - [ML Engineer - Commodities Applied ML (Summer Internship - Master's)](https://bambusdev.my.site.com/s/details?jobReq=ML-Engineer---Commodities-Applied-ML--Summer-Internship---Master-s-_REQ8676)
-- **Flow Traders** - [Quantitative Trading Intern Summer 2027](https://job-boards.greenhouse.io/flowtraders/jobs/8047166)
-- **Schonfeld** - [2027 Data Science Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8171692)
-- **Virtu Financial** - [2027 Internship - Frontend Engineer (UI)](https://job-boards.greenhouse.io/virtu/jobs/8657500002)
-- **IMC Financial Markets** - [Quant Performance Engineer Intern - Summer 2027](https://job-boards.eu.greenhouse.io/imc/jobs/4842595101)
-- **Akuna** - [Software Engineer Intern - Python, Summer 2027](https://www.akunacapital.com/careers/job/8018853/?gh_jid=8018853)
-- **ExodusPoint** - [Quantitative Internship – Hong Kong](https://job-boards.greenhouse.io/exoduspoint/jobs/8943351002)
+- **Jump Trading** - [Campus AI Research Engineer – Research Automation (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8052351)
+- **Jump Trading** - [Campus AI Research Engineer (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8052281)
+- **Virtu Financial** - [2027 Internship - Quantitative Researcher (Master or PhD)](https://job-boards.greenhouse.io/virtu/jobs/8631180002)
+- **Voleon Group** - [Software Engineer Intern - (Summer 2027)](https://jobs.ashbyhq.com/voleon/57f1b666-2f4b-4bad-aac0-fa42a1c8fdf6)
+- **Qube Research & Technologies** - [2027 - Internship, Security Engineer](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8749942002)
+- **Goldman Sachs** - [2027 | Americas | Salt Lake City | Internal Audit, Technology Audit | Summer Analyst](https://higher.gs.com/roles/170698)
 
 ## Missing but not confirmed closed
 
 _Source errors and incomplete coverage do not establish closure. These roles remain in the stability history._
 
 - **AQR Capital Management** - [AQR internship program page](https://www.aqr.com/about-us/our-internship-program)
+- **Arrowstreet** - [Quantitative Developer Intern, Summer 2027](https://arrowstreetcapital.wd5.myworkdayjobs.com/Campus_Careers/job/Boston/Quantitative-Developer-Intern--Summer-2027_R1506)
+- **Arrowstreet** - [Quantitative Researcher Intern, Summer 2027](https://arrowstreetcapital.wd5.myworkdayjobs.com/Campus_Careers/job/Boston/Quantitative-Researcher-Intern--Summer-2027_R1505)
 - **Barclays** - [2027 Technology Developer Summer Internship Programme Singapore](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Singapore-Marina-Bay-Financial-Tower-2/XMLNAME-2027-Technology-Developer-Summer-Internship-Programme-Singapore_JR-0000121763)
 - **Barclays** - [Electronic Trading Associate Summer Internship Programme 2027 Hong Kong](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Hong-Kong-Cheung-Kong-Center/Electronic-Trading-Associate-Summer-Internship-Programme-2027-Hong-Kong_JR-0000117566)
 - **Barclays** - [Quantitative Analytics Associate Off Cycle Internship 2027 Hong Kong](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Hong-Kong-Cheung-Kong-Center/Quantitative-Analytics-Associate-Off-Cycle-Internship-2027-Hong-Kong_JR-0000117565)
@@ -124,6 +107,9 @@ _Source errors and incomplete coverage do not establish closure. These roles rem
 - **Dimensional Fund Advisors** - [Internship in Portfolio Management (Undergraduate & Master's)](https://dimensional.wd5.myworkdayjobs.com/DFA_Careers/job/Austin/Internship-in-Portfolio-Management--Undergraduate---Master-s-_2026-8998)
 - **PIMCO** - [2027 Summer Intern - Technology Analyst, Software Engineering](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Austin-TX-USA/XMLNAME-2027-Summer-Intern---Technology-Analyst--Software-Engineering_R106745)
 - **PIMCO** - [2027 Summer Intern – Trading Analyst, US](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Newport-Beach-CA-USA/XMLNAME-2027-Summer-Intern---Trading-Analyst--US_R106763)
+- **Vanguard** - [College to Corporate IT Internship - Data Science (PA)](https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship---Data-Science--PA-_181766)
+- **Vanguard** - [College to Corporate IT Internship - Risk & Security - Analyst  (NC)](https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Charlotte-NC/College-to-Corporate-IT-Internship---Risk---Security---Analyst---NC-_181764)
+- **Vanguard** - [College to Corporate IT Internship - Risk & Security - Analyst  (PA)](https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship---Risk---Security---Analyst---PA-_181762)
 - **PIMCO** - [2027 Summer Intern - Global Wealth Management, Strategic Accounts Analyst, US](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/New-York-NY-USA/XMLNAME-2027-Summer-Intern---Global-Wealth-Management--Strategic-Accounts-Analyst--US--_R106770)
 - **Vanguard** - [College to Corporate IT Internship - Technology Operations (PA)](https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship---Technology-Operations--PA-_181788)
 - **BP** - [6-Month Internship - Supply, Trading & Shipping - Singapore (Jan - Jun 2027)](https://bpinternational.wd3.myworkdayjobs.com/bpCareers/job/Singapore---Singapore/XMLNAME-6-Month-Internship---Supply--Trading---Shipping---Singapore--Jan---Jun-2027-_RQ114483-2)
@@ -278,6 +264,7 @@ _Source errors and incomplete coverage do not establish closure. These roles rem
 - **PIMCO** - [2027 PhD/MFE Summer Intern – Quantitative Portfolio Manager](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Newport-Beach-CA-USA/XMLNAME-2027-PhD-Summer-Intern---Quantitative-Portfolio-Management_R106830)
 - **BMO Capital Markets** - [BMO Capital Markets Quantitative Trading Analyst – 12–16 Month Co-op](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/BMO-Capital-Markets-Quantitative-Trading-Analyst---12-16-Month-Co-op_R260029657)
 - **Arrowstreet** - [Software Engineer Intern, Summer 2027](https://arrowstreetcapital.wd5.myworkdayjobs.com/Campus_Careers/job/Boston/Software-Engineer-Intern--Summer-2027_R1561)
+- **BP** - [Polytechnic Internship - Supply, Trading & Shipping - Singapore (2027)](https://bpinternational.wd3.myworkdayjobs.com/bpCareers/job/Singapore---Singapore/Polytechnic-Internship---Supply--Trading---Shipping---Singapore--2027-_RQ117480-1)
 - **Deutsche Bank** - [Internship Regional Management, Corporate Strategy e Sustainability (f/m/x)](https://db.wd3.myworkdayjobs.com/DBWebsite/job/Milano-Bicocca-Calendario-1/Internship-Regional-Management--Corporate-Strategy-e-Sustainability--f-m-x-_R0450450)
 - **Invesco** - [Early Career Intern - Legal, Compliance, Audit & Risk (LCAR)](https://invesco.wd1.myworkdayjobs.com/IVZ/job/Atlanta-Georgia/Early-Career-Intern---LCAR_R-15590-1)
 - **BMO Capital Markets** - [Quantitative Analyst, Summer 2027 (Co-op/Internship) - 4 Months](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Quantitative-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031097)

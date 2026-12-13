@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T19:05:00.456Z",
-  "scanStartedAt": "2026-12-10T19:01:46.974Z",
+  "generatedAt": "2026-12-13T15:44:18.137Z",
+  "scanStartedAt": "2026-12-13T15:41:39.657Z",
   "sourceRosterEntries": 306,
   "canonicalCompanies": 305,
   "counts": {
@@ -142,9 +142,9 @@
       "careerPages": [
         "https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
-      "jobsSeen": 87,
+      "jobsSeen": 0,
       "relevantInternships": 0
     },
     {
@@ -301,7 +301,7 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 55,
+      "jobsSeen": 49,
       "relevantInternships": 1
     },
     {
@@ -357,7 +357,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 10,
+      "jobsSeen": 9,
       "relevantInternships": 0
     },
     {
@@ -1060,7 +1060,7 @@
       "careerPages": [
         "https://danskecommodities.com/join-us"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantInternships": 0
@@ -1076,7 +1076,7 @@
       ],
       "livePages": 0,
       "attemptedPages": 1,
-      "jobsSeen": 0,
+      "jobsSeen": 1,
       "relevantInternships": 0
     },
     {
@@ -1262,7 +1262,7 @@
       ],
       "livePages": 0,
       "attemptedPages": 2,
-      "jobsSeen": 83,
+      "jobsSeen": 84,
       "relevantInternships": 4
     },
     {
@@ -1306,7 +1306,7 @@
       ],
       "livePages": 4,
       "attemptedPages": 5,
-      "jobsSeen": 222,
+      "jobsSeen": 220,
       "relevantInternships": 0
     },
     {
@@ -1358,7 +1358,7 @@
       "careerPages": [
         "https://deepbluecap.com/vacancies/"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantInternships": 0
@@ -1456,7 +1456,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 41,
+      "jobsSeen": 42,
       "relevantInternships": 2
     },
     {
@@ -1632,7 +1632,7 @@
       "careerPages": [
         "https://davincitrading.com/job/graduate-trader/"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantInternships": 0
@@ -1757,7 +1757,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 6,
+      "jobsSeen": 5,
       "relevantInternships": 0
     },
     {
@@ -2140,7 +2140,7 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 140,
+      "jobsSeen": 138,
       "relevantInternships": 7
     },
     {
@@ -2558,7 +2558,7 @@
       ],
       "livePages": 2,
       "attemptedPages": 3,
-      "jobsSeen": 5,
+      "jobsSeen": 6,
       "relevantInternships": 0
     },
     {
@@ -2746,7 +2746,7 @@
       "careerPages": [
         "https://www.qube-rt.com/careers/"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantInternships": 0
@@ -2822,7 +2822,7 @@
       ],
       "livePages": 2,
       "attemptedPages": 2,
-      "jobsSeen": 6,
+      "jobsSeen": 5,
       "relevantInternships": 0
     },
     {
@@ -3174,7 +3174,7 @@
       "careerPages": [
         "https://matrixexecutions.com/careers/"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantInternships": 0
@@ -3352,7 +3352,7 @@
       "careerPages": [
         "https://quantmatter.com/careers/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantInternships": 0
@@ -3573,7 +3573,7 @@
       "careerPages": [
         "https://www.valkyrietrading.com/careers/"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantInternships": 0
@@ -3917,7 +3917,7 @@
       ],
       "livePages": 2,
       "attemptedPages": 2,
-      "jobsSeen": 9,
+      "jobsSeen": 10,
       "relevantInternships": 1
     },
     {
@@ -3932,7 +3932,7 @@
       ],
       "livePages": 2,
       "attemptedPages": 2,
-      "jobsSeen": 89,
+      "jobsSeen": 90,
       "relevantInternships": 11
     },
     {
@@ -3975,8 +3975,8 @@
       ],
       "livePages": 2,
       "attemptedPages": 2,
-      "jobsSeen": 40,
-      "relevantInternships": 8
+      "jobsSeen": 39,
+      "relevantInternships": 7
     },
     {
       "company": "Verition Fund Management",
@@ -3991,7 +3991,7 @@
       ],
       "livePages": 2,
       "attemptedPages": 3,
-      "jobsSeen": 11,
+      "jobsSeen": 12,
       "relevantInternships": 0
     },
     {
@@ -4123,8 +4123,8 @@
       ],
       "livePages": 3,
       "attemptedPages": 4,
-      "jobsSeen": 62,
-      "relevantInternships": 3
+      "jobsSeen": 61,
+      "relevantInternships": 2
     },
     {
       "company": "TradeLink",
@@ -4266,7 +4266,7 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 80,
+      "jobsSeen": 81,
       "relevantInternships": 2
     },
     {

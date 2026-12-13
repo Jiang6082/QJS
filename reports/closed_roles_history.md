@@ -1,9 +1,18 @@
 # Closed / Removed Roles History
 
-Total closure events recorded: 378
-Last updated: 2026-12-10T19:01:46.974Z
+Total closure events recorded: 384
+Last updated: 2026-12-13T15:41:39.657Z
 
 Closures require two independent successful observations of absence from the role's own official source. Detected closed is the confirmation time, not the employer's exact closing time. Legacy entries may have an unknown last-seen time. Reopened roles are annotated; a later closure is a separate event.
+
+### 2026-12-13 (6)
+
+- **Jump Trading** - [Campus AI Research Engineer – Research Automation (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8052351) - Chicago; New York
+- **Jump Trading** - [Campus AI Research Engineer (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8052281) - Chicago; New York
+- **Virtu Financial** - [2027 Internship - Quantitative Researcher (Master or PhD)](https://job-boards.greenhouse.io/virtu/jobs/8631180002) - Dublin, Ireland
+- **Voleon Group** - [Software Engineer Intern - (Summer 2027)](https://jobs.ashbyhq.com/voleon/57f1b666-2f4b-4bad-aac0-fa42a1c8fdf6) - Berkeley, CA
+- **Qube Research & Technologies** - [2027 - Internship, Security Engineer](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8749942002) - Hong Kong
+- **Goldman Sachs** - [2027 | Americas | Salt Lake City | Internal Audit, Technology Audit | Summer Analyst](https://higher.gs.com/roles/170698) - Salt Lake City, UT, United States
 
 ### 2026-12-10 (22)
 
@@ -114,7 +123,7 @@ Closures require two independent successful observations of absence from the rol
 ### 2026-11-18 (4)
 
 - **Akuna** - [Platform Engineer Intern, Summer 2027](https://www.akunacapital.com/careers/job/8018856/?gh_jid=8018856) - Chicago, IL
-- **Akuna** - [Quantitative Development & Strategy Intern, Summer 2027](https://www.akunacapital.com/careers/job/8021481/?gh_jid=8021481) - Chicago, IL
+- **Akuna** - [Quantitative Development & Strategy Intern, Summer 2027](https://www.akunacapital.com/careers/job/8021481/?gh_jid=8021481) - Chicago, IL — _reopened 2026-12-13_
 - **Balyasny Asset Management** - [Quantitative Analyst – Commodities Investment Team (Summer Internship)](https://bambusdev.my.site.com/s/details?jobReq=Quantitative-Analyst---Commodities-Investment-Team--Summer-Internship-_REQ8454) - Houston
 - **ExodusPoint** - [Quantitative Internship – Hong Kong](https://job-boards.greenhouse.io/exoduspoint/jobs/8943351002) - Hong Kong — _reopened 2026-11-19_
 
