@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T15:41:39.657Z",
+  "updatedAt": "2026-12-25T03:31:11.398Z",
   "roles": {
     "https://www.akunacapital.com/careers/job/8018880?gh_jid=8018880": {
       "URL": "https://www.akunacapital.com/careers/job/8018880/?gh_jid=8018880",
@@ -5386,7 +5386,7 @@
     "https://higher.gs.com/roles/155539": {
       "URL": "https://higher.gs.com/roles/155539",
       "first_seen": "2026-12-10",
-      "date": "2026-12-08",
+      "date": "2026-12-14",
       "evidence": "employer_field"
     },
     "https://higher.gs.com/roles/190983": {
@@ -5411,6 +5411,72 @@
       "URL": "https://jobs.ashbyhq.com/wincent/84911913-45bc-4263-aa01-9035ed87a3a6",
       "first_seen": "2026-12-10",
       "date": "2026-12-08",
+      "evidence": "employer_field"
+    },
+    "https://bambusdev.my.site.com/s/details?jobReq=Data-Scientist---Systematic--Summer-Internship-_REQ8883": {
+      "URL": "https://bambusdev.my.site.com/s/details?jobReq=Data-Scientist---Systematic--Summer-Internship-_REQ8883",
+      "first_seen": "2026-12-24",
+      "date": "2026-12-15",
+      "evidence": "employer_relative_label"
+    },
+    "https://higher.gs.com/roles/190416": {
+      "URL": "https://higher.gs.com/roles/190416",
+      "first_seen": "2026-12-24",
+      "date": "2026-12-18",
+      "evidence": "employer_field"
+    },
+    "https://job-boards.eu.greenhouse.io/mangroup/jobs/5082551101": {
+      "URL": "https://job-boards.eu.greenhouse.io/mangroup/jobs/5082551101",
+      "first_seen": "2026-12-24",
+      "date": "2026-12-17",
+      "evidence": "employer_field"
+    },
+    "pru|R-125596|technology intern - pgim ireland": {
+      "URL": "https://pru.wd5.myworkdayjobs.com/PGIM_Careers/job/Letterkenny-Ireland/Intern---Technology-1_R-125596",
+      "first_seen": "2026-12-24",
+      "date": "2026-12-16",
+      "evidence": "employer_relative_label"
+    },
+    "https://boards.greenhouse.io/point72/jobs/8999287002?gh_jid=8999287002": {
+      "URL": "https://boards.greenhouse.io/point72/jobs/8999287002?gh_jid=8999287002",
+      "first_seen": "2026-12-24",
+      "date": "2026-12-24",
+      "evidence": "employer_field"
+    },
+    "https://boards.greenhouse.io/point72/jobs/8486835002?gh_jid=8486835002": {
+      "URL": "https://boards.greenhouse.io/point72/jobs/8486835002?gh_jid=8486835002",
+      "first_seen": "2026-12-24",
+      "date": "2026-03-31",
+      "evidence": "employer_field"
+    },
+    "https://boards.greenhouse.io/point72/jobs/8999284002?gh_jid=8999284002": {
+      "URL": "https://boards.greenhouse.io/point72/jobs/8999284002?gh_jid=8999284002",
+      "first_seen": "2026-12-24",
+      "date": "2026-12-24",
+      "evidence": "employer_field"
+    },
+    "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002": {
+      "URL": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002",
+      "first_seen": "2026-12-24",
+      "date": "2026-12-23",
+      "evidence": "employer_field"
+    },
+    "https://job-boards.greenhouse.io/schonfeld/jobs/8498386": {
+      "URL": "https://job-boards.greenhouse.io/schonfeld/jobs/8498386",
+      "first_seen": "2026-12-24",
+      "date": "2026-12-17",
+      "evidence": "employer_field"
+    },
+    "https://job-boards.greenhouse.io/schonfeld/jobs/8498389": {
+      "URL": "https://job-boards.greenhouse.io/schonfeld/jobs/8498389",
+      "first_seen": "2026-12-24",
+      "date": "2026-12-17",
+      "evidence": "employer_field"
+    },
+    "https://job-boards.greenhouse.io/virtu/jobs/6440066002": {
+      "URL": "https://job-boards.greenhouse.io/virtu/jobs/6440066002",
+      "first_seen": "2026-12-24",
+      "date": "2022-10-13",
       "evidence": "employer_field"
     }
   }

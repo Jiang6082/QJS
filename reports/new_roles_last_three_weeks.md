@@ -1,4 +1,4 @@
-# Roles posted 2026-11-23 → 2026-12-13 (21 with source posting dates)
+# Roles posted 2026-12-04 → 2026-12-24 (26 with source posting dates)
 
 _Dates come from employer publication fields or dated relative labels. Relative labels have day-level precision; source publication dates can reflect a repost. Internship start dates and edit timestamps are not release dates._
 
@@ -13,24 +13,41 @@ _Dates come from employer publication fields or dated relative labels. Relative 
 - **2026-12-06** — [Innovation Quant Developer Intern (DeFi/Corporate Development) - London](https://jobs.ashbyhq.com/Keyrock/99a38fdd-4250-42b9-a92b-5c0f48d563fd) — London
 - **2026-12-06** — [Quantitative Analyst Intern (Digital Assets Market Making - HFT) - Brussels](https://jobs.ashbyhq.com/Keyrock/2665c2ed-9131-46d9-9a05-564e7a719d33) — Brussels
 
-## Goldman Sachs (7)
+## Goldman Sachs (5)
 
+- **2026-12-18** — [2027 | EMEA | Stockholm | FICC & Equities (Sales & Trading) | Seasonal/OffCycle Internship (August / September)](https://higher.gs.com/roles/190416) — Stockholm, Sweden
+- **2026-12-14** — [2027 | Americas | New York City Area | FICC and Equities, Sales and Trading | Summer Analyst](https://higher.gs.com/roles/155539) — New York, NY, United States
 - **2026-12-10** — [2027 | Americas | New York City Area | The Core Quantitative Strats | Summer Analyst](https://higher.gs.com/roles/171533) — New York, NY, United States
 - **2026-12-10** — [2027 | Americas | West Palm Beach | FICC and Equities (Sales and Trading) Quantitative Strats | Summer Analyst](https://higher.gs.com/roles/181628) — West Palm Beach, FL, United States
-- **2026-12-10** — [2027 | Japan | Tokyo | FICC and Equities, Sales and Trading | Summer Analyst](https://higher.gs.com/roles/190983) — Tokyo, Japan
-- **2026-12-08** — [2027 | Americas | New York City Area | FICC and Equities, Sales and Trading | Summer Analyst](https://higher.gs.com/roles/155539) — New York, NY, United States
 - **2026-12-05** — [2027 | Japan | Tokyo | Global Investment Research, Equity Research | Seasonal/Off Cycle Internship](https://higher.gs.com/roles/190623) — Tokyo, Japan
-- **2026-12-02** — [2027 | APEJ | Shanghai | Global Investment Research | Seasonal / Off Cycle Internship](https://higher.gs.com/roles/190268) — Shanghai, Shanghai, China
-- **2026-11-25** — [2027 | EMEA | Dubai | FICC & Equities (Sales & Trading) | Seasonal/Off Cycle Internship](https://higher.gs.com/roles/189835) — Dubai, United Arab Emirates
+
+## Point72 (2)
+
+- **2026-12-24** — [Quantitative Researcher Intern](https://boards.greenhouse.io/point72/jobs/8999287002?gh_jid=8999287002) — Singapore
+- **2026-12-24** — [Quantitative Researcher Intern](https://boards.greenhouse.io/point72/jobs/8999284002?gh_jid=8999284002) — London, Paris, Hong Kong
 
 ## Qube Research & Technologies (2)
 
+- **2026-12-23** — [2027 - Internship, Quantitative Research](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002) — Houston
 - **2026-12-07** — [2027 – Internship, Data Scientist](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8855363002) — Hong Kong, Singapore
-- **2026-11-30** — [2027 – Placement Year Internship, Networks Site Reliability Engineer](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8964939002) — London
 
-## Balyasny Asset Management (1)
+## Schonfeld (2)
 
+- **2026-12-17** — [2027 Quantitative Research Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8498386) — Greenwich, Connecticut, United States
+- **2026-12-17** — [2027 Software Engineering Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8498389) — Greenwich, Connecticut, United States
+
+## Balyasny Asset Management (2)
+
+- **2026-12-15** — [Data Scientist - Systematic (Summer Internship)](https://bambusdev.my.site.com/s/details?jobReq=Data-Scientist---Systematic--Summer-Internship-_REQ8883) — New York _(relative source date)_
 - **2026-12-10** — [Quantitative Developer - Alpha Capture (Summer Internship)](https://bambusdev.my.site.com/s/details?jobReq=Quantitative-Developer---Alpha-Capture--Summer-Internship-_REQ8860) — New York _(relative source date)_
+
+## Man Group (1)
+
+- **2026-12-17** — [2027 Systematic Quant Researcher Internship (6-Month Off-Cycle)](https://job-boards.eu.greenhouse.io/mangroup/jobs/5082551101) — London
+
+## PGIM (1)
+
+- **2026-12-16** — [Technology Intern - PGIM Ireland](https://pru.wd5.myworkdayjobs.com/PGIM_Careers/job/Letterkenny-Ireland/Intern---Technology-1_R-125596) — Letterkenny, Ireland _(relative source date)_
 
 ## Wincent (1)
 
