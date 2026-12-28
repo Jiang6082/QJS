@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-25T03:30:27.393Z",
+  "scannedAt": "2026-12-28T16:19:44.748Z",
   "companies": [
     "Jane Street",
     "Citadel",
@@ -224,14 +224,14 @@
       "resolvedBoards": [
         {
           "source": "Greenhouse:wehrtyou",
-          "count": 80
+          "count": 76
         },
         {
           "source": "Ashby:hrt",
           "count": 0
         }
       ],
-      "jobsSeen": 80,
+      "jobsSeen": 76,
       "relevantInternships": 3
     },
     {
@@ -347,10 +347,10 @@
       "resolvedBoards": [
         {
           "source": "Greenhouse:axq",
-          "count": 15
+          "count": 16
         }
       ],
-      "jobsSeen": 15,
+      "jobsSeen": 16,
       "relevantInternships": 0
     },
     {
@@ -444,16 +444,21 @@
       "resolvedBoards": [
         {
           "source": "Lever:capital",
-          "count": 39
+          "count": 37
         }
       ],
-      "jobsSeen": 39,
+      "jobsSeen": 37,
       "relevantInternships": 0
     },
     {
       "company": "Capital Markets Trading",
-      "resolvedBoards": [],
-      "jobsSeen": 0,
+      "resolvedBoards": [
+        {
+          "source": "Lever:capital",
+          "count": 37
+        }
+      ],
+      "jobsSeen": 37,
       "relevantInternships": 0
     },
     {
@@ -728,10 +733,10 @@
       "resolvedBoards": [
         {
           "source": "Greenhouse:gravitonresearchcapital",
-          "count": 18
+          "count": 16
         }
       ],
-      "jobsSeen": 18,
+      "jobsSeen": 16,
       "relevantInternships": 0
     },
     {
@@ -780,14 +785,14 @@
       "resolvedBoards": [
         {
           "source": "Greenhouse:wehrtyou",
-          "count": 80
+          "count": 76
         },
         {
           "source": "Ashby:hrt",
           "count": 0
         }
       ],
-      "jobsSeen": 80,
+      "jobsSeen": 76,
       "relevantInternships": 3
     },
     {
@@ -795,10 +800,10 @@
       "resolvedBoards": [
         {
           "source": "Greenhouse:imc",
-          "count": 141
+          "count": 139
         }
       ],
-      "jobsSeen": 141,
+      "jobsSeen": 139,
       "relevantInternships": 6
     },
     {
@@ -1147,10 +1152,10 @@
       "resolvedBoards": [
         {
           "source": "Greenhouse:schonfeld",
-          "count": 60
+          "count": 64
         }
       ],
-      "jobsSeen": 60,
+      "jobsSeen": 64,
       "relevantInternships": 5
     },
     {
@@ -1355,10 +1360,10 @@
       "resolvedBoards": [
         {
           "source": "Greenhouse:virtu",
-          "count": 41
+          "count": 39
         }
       ],
-      "jobsSeen": 41,
+      "jobsSeen": 39,
       "relevantInternships": 5
     },
     {
@@ -1585,10 +1590,10 @@
       "resolvedBoards": [
         {
           "source": "Greenhouse:davinciderivatives",
-          "count": 22
+          "count": 21
         }
       ],
-      "jobsSeen": 22,
+      "jobsSeen": 21,
       "relevantInternships": 1
     },
     {

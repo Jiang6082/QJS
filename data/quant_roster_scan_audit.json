@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-25T03:34:43.877Z",
-  "scanStartedAt": "2026-12-25T03:31:11.398Z",
+  "generatedAt": "2026-12-28T16:23:10.137Z",
+  "scanStartedAt": "2026-12-28T16:20:05.558Z",
   "sourceRosterEntries": 306,
   "canonicalCompanies": 305,
   "counts": {
-    "matching-role-found": 40,
+    "matching-role-found": 39,
     "confirmed-no-open-postings": 3,
     "confirmed-openings-no-matching-role": 41,
-    "could-not-fully-verify": 221
+    "could-not-fully-verify": 222
   },
   "companies": [
     {
@@ -369,7 +369,7 @@
       "careerPages": [
         "http://www.armadausa.com/careers"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantInternships": 0
@@ -558,7 +558,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 15,
+      "jobsSeen": 16,
       "relevantInternships": 3
     },
     {
@@ -962,9 +962,9 @@
         "https://www.capstone.jobs/",
         "https://capstonedc.wd501.myworkdayjobs.com/Capstone"
       ],
-      "livePages": 3,
+      "livePages": 2,
       "attemptedPages": 3,
-      "jobsSeen": 10,
+      "jobsSeen": 0,
       "relevantInternships": 0
     },
     {
@@ -980,7 +980,7 @@
       ],
       "livePages": 2,
       "attemptedPages": 3,
-      "jobsSeen": 526,
+      "jobsSeen": 519,
       "relevantInternships": 0
     },
     {
@@ -1262,7 +1262,7 @@
       ],
       "livePages": 0,
       "attemptedPages": 2,
-      "jobsSeen": 80,
+      "jobsSeen": 76,
       "relevantInternships": 4
     },
     {
@@ -1318,7 +1318,7 @@
       "careerPages": [
         "https://kershnertrading.applicantstack.com/x/openings"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantInternships": 0
@@ -2140,7 +2140,7 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 141,
+      "jobsSeen": 139,
       "relevantInternships": 7
     },
     {
@@ -2503,7 +2503,7 @@
       ],
       "livePages": 2,
       "attemptedPages": 2,
-      "jobsSeen": 60,
+      "jobsSeen": 64,
       "relevantInternships": 7
     },
     {
@@ -2686,7 +2686,7 @@
       "sourceRosterNames": [
         "PEAK6"
       ],
-      "status": "matching-role-found",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://peak6group.wd1.myworkdayjobs.com/PEAK6"
       ],
@@ -3132,7 +3132,7 @@
         "https://sovereignscapital.com/careers",
         "https://careers.sovereigncs.com/"
       ],
-      "livePages": 2,
+      "livePages": 1,
       "attemptedPages": 2,
       "jobsSeen": 0,
       "relevantInternships": 0
@@ -3174,7 +3174,7 @@
       "careerPages": [
         "https://matrixexecutions.com/careers/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantInternships": 0
@@ -3975,7 +3975,7 @@
       ],
       "livePages": 2,
       "attemptedPages": 2,
-      "jobsSeen": 41,
+      "jobsSeen": 39,
       "relevantInternships": 8
     },
     {

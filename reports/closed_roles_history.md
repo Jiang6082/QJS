@@ -1,7 +1,7 @@
 # Closed / Removed Roles History
 
 Total closure events recorded: 415
-Last updated: 2026-12-25T03:31:11.398Z
+Last updated: 2026-12-28T16:20:05.558Z
 
 Closures require two independent successful observations of absence from the role's own official source. Detected closed is the confirmation time, not the employer's exact closing time. Legacy entries may have an unknown last-seen time. Reopened roles are annotated; a later closure is a separate event.
 
