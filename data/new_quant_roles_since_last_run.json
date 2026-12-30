@@ -1,24 +1,67 @@
 {
-  "generatedAt": "2026-12-28T16:23:10.730Z",
-  "baselineCommit": "988f417d975879b6aae953c3e3261e5f6569b18c",
-  "previousScanAt": "2026-12-25T03:31:11.398Z",
-  "currentScanAt": "2026-12-28T16:20:05.558Z",
-  "previousRows": 294,
-  "currentRows": 304,
+  "generatedAt": "2026-12-30T15:06:55.363Z",
+  "baselineCommit": "26c3861f19a4538d35f054e04bb8ab29c1ad129d",
+  "previousScanAt": "2026-12-28T16:20:05.558Z",
+  "currentScanAt": "2026-12-30T15:04:05.195Z",
+  "previousRows": 304,
+  "currentRows": 292,
   "added": [
     {
-      "Company": "Barclays",
-      "Title": "Sales, Trading and Structuring Off Cycle Internship Programme 2027 Frankfurt",
-      "Department": "",
-      "Location": "Frankfurt, Taunus Turm",
-      "URL": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Frankfurt-Taunus-Turm/Sales--Trading-and-Structuring-Off-Cycle-Internship-Programme-2027-Frankfurt_JR-0000124757-1",
-      "Source": "Career page Workday:barclays/External_Career_Site_Barclays",
+      "Company": "Engineers Gate",
+      "Title": "Quantitative Researcher Intern",
+      "Department": "RAGA",
+      "Location": "New York",
+      "URL": "https://job-boards.greenhouse.io/engineersgate/jobs/8521152",
+      "Source": "Career page Greenhouse:engineersgate",
       "Status": "Confirmed official posting",
-      "Notes": "career_page=https://search.jobs.barclays/search-jobs/early/22545/1/1 | Posted 30+ Days Ago | JR-0000124757",
-      "Region": "Europe"
+      "Notes": "posted=2026-12-29T12:11:25-05:00 | career_page=https://job-boards.greenhouse.io/engineersgate | company_wrapper=https://job-boards.greenhouse.io/job?gh_jid=8521152 | internship timing not stated in title | About EG Engineers Gate (EG) is a leading investment manager founded in 201 3 as a quantitative, computer-driven trading firm. Today, EG operates as a diversified, multi-strategy investment platform that combines systematic research with selective discretionary approaches. EG's multi-manager platform allows independent investment teams to pursue distinct strategies while benefiting from shared infrastructure, risk management, and operational support. The firm’s collaborative groups of researchers, engineers, and investment professionals deploy sophisticated statistical models, proprietary technology, and a centralized data platform to isolate and solve challenging problem sets in the g...",
+      "Region": "North America"
     }
   ],
-  "removed": [],
+  "removed": [
+    {
+      "Company": "Balyasny Asset Management",
+      "Title": "Quantitative Analyst - Macro & Commodities Investment Teams (Summer Internship)",
+      "Location": "Geneva",
+      "Region": "Europe",
+      "URL": "https://bambusdev.my.site.com/s/details?jobReq=Quantitative-Analyst---Macro---Commodities-Investment-Teams--Summer-Internship-_REQ8477",
+      "Source": "Official Balyasny Salesforce Experience Cloud feed",
+      "Status": "Confirmed official posting",
+      "Department": "Investment Professionals",
+      "Notes": "career_page=https://bambusdev.my.site.com/s/ | Posted 136 Days Ago | requisition=REQ8477 | department=Investment Professionals | experience=Internships",
+      "lastSeenOpenAt": "2026-12-28T16:20:05.558Z",
+      "lastSeenEvidence": "recorded_scan",
+      "detectedClosedAt": "2026-12-30T15:04:05.195Z"
+    },
+    {
+      "Company": "Point72",
+      "Title": "Quantitative Research Intern (NLP)",
+      "Location": "New York",
+      "Region": "North America",
+      "URL": "https://boards.greenhouse.io/point72/jobs/8018862002?gh_jid=8018862002",
+      "Source": "Career page Greenhouse:point72",
+      "Status": "Confirmed official posting",
+      "Department": "Quant Management",
+      "Notes": "posted=2025-05-31T11:00:10-04:00 | career_page=https://careers.point72.com/ | company_wrapper=https://careers.point72.com/job?gh_jid=8018862002 | internship timing not stated in title | ROLE/RESPONSIBILTIES: We are seeking a quant research intern to join an NLP quant team within Point72. We believe the significant advances in NLP methods show promise for finance. We develop and launch end-to-end signals, from data processing to performance testing. The ideal candidate will have strong machine learning, data science and software engineering skills, some experience with modern NLP, and a curiosity about finance and trading. Responsibilities may include: Using NLP to construct features from varied datasets Formulating research hypotheses to derive alpha Building and testing the performance of trading signals based on NLP and financial features Launching identified signals into production RE...",
+      "lastSeenOpenAt": "2026-12-28T16:20:05.558Z",
+      "lastSeenEvidence": "recorded_scan",
+      "detectedClosedAt": "2026-12-30T15:04:05.195Z"
+    },
+    {
+      "Company": "Qube Research & Technologies",
+      "Title": "2027 – Internship or Graduate, Quantitative Research and Trading",
+      "Location": "Hong Kong, Singapore, Shanghai, Beijing",
+      "Region": "Asia",
+      "URL": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8581570002",
+      "Source": "Greenhouse:quberesearchandtechnologies",
+      "Status": "Confirmed official posting",
+      "Department": "Internship - Research/Trading",
+      "Notes": "posted=2026-08-24T06:56:45-04:00 | posted=2026-08-24T06:56:45-04:00 | posted=2026-08-24T06:56:45-04:00 | posted=2026-08-24T06:56:45-04:00 | posted=2026-08-24T06:56:45-04:00 | posted=2026-08-24T06:56:45-04:00 | posted=2026-08-24T06:56:45-04:00 | posted=2026-08-24T06:56:45-04:00 | posted=2026-08-24T06:56:45-04:00 | posted=2026-08-24T06:56:45-04:00 | posted=2026-08-24T06:56:45-04:00 | posted=2026-08-24T06:56:45-04:00 | posted=2026-08-24T06:56:45-04:00 | posted=2026-08-24T06:56:45-04:00 | posted=2026-08-24T06:56:45-04:00 | posted=2026-08-24T06:56:45-04:00 | posted=2026-08-24T06:56:45-04:00 | posted=2026-08-24T06:56:45-04:00 | posted=2026-08-24T06:56:45-04:00 | posted=2026-08-24T06:56:45-04:00 | posted=2026-08-24T06:56:45-04:00 | posted=2026-08-24T06:56:45-04:00 | posted=2026-08-24T06:56:45-04:00 | posted=2026-08-24T06:56:45-04:00 | posted=2026-08-24T06:56:45-04:00 | revalidated_from_previous...",
+      "lastSeenOpenAt": "2026-12-28T16:20:05.558Z",
+      "lastSeenEvidence": "recorded_scan",
+      "detectedClosedAt": "2026-12-30T15:04:05.195Z"
+    }
+  ],
   "pending": [
     {
       "Company": "AQR Capital Management",
@@ -40,6 +83,18 @@
       "Department": "",
       "Notes": "career_page=https://arrowstreetcapital.wd5.myworkdayjobs.com/Campus_Careers | Posted 21 Days Ago | R1506 | revalidated_from_previous_scan=true",
       "lastSeenOpenAt": "2026-12-10T19:01:46.974Z"
+    },
+    {
+      "Company": "Arrowstreet",
+      "Title": "Quantitative Researcher Intern, Summer 2027",
+      "Location": "Boston",
+      "Region": "North America",
+      "URL": "https://arrowstreetcapital.wd5.myworkdayjobs.com/Campus_Careers/job/Boston/Quantitative-Researcher-Intern--Summer-2027_R1505",
+      "Source": "Career page Workday:arrowstreetcapital/Campus_Careers",
+      "Status": "Confirmed official posting",
+      "Department": "",
+      "Notes": "career_page=https://arrowstreetcapital.wd5.myworkdayjobs.com/Campus_Careers | Posted 30+ Days Ago | R1505",
+      "lastSeenOpenAt": "2026-12-28T16:20:05.558Z"
     },
     {
       "Company": "Barclays",
@@ -1065,6 +1120,30 @@
     },
     {
       "Company": "Barclays",
+      "Title": "Quantitative Finance Associate Off Cycle Internship Programme 2027 London",
+      "Location": "Canary Wharf, 1 Churchill Place",
+      "Region": "Remote / Unspecified",
+      "URL": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Canary-Wharf-1-Churchill-Place/Quantitative-Finance-Associate-Off-Cycle-Internship-Programme-2027-London_JR-0000124685",
+      "Source": "Career page Workday:barclays/External_Career_Site_Barclays",
+      "Status": "Confirmed official posting",
+      "Department": "",
+      "Notes": "career_page=https://search.jobs.barclays/search-jobs/early/22545/1/1 | Posted 30+ Days Ago | JR-0000124685",
+      "lastSeenOpenAt": "2026-12-28T16:20:05.558Z"
+    },
+    {
+      "Company": "Barclays",
+      "Title": "Sales, Trading and Structuring Off Cycle Internship Programme 2027 Frankfurt",
+      "Location": "Frankfurt, Taunus Turm",
+      "Region": "Europe",
+      "URL": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Frankfurt-Taunus-Turm/Sales--Trading-and-Structuring-Off-Cycle-Internship-Programme-2027-Frankfurt_JR-0000124757-1",
+      "Source": "Career page Workday:barclays/External_Career_Site_Barclays",
+      "Status": "Confirmed official posting",
+      "Department": "",
+      "Notes": "career_page=https://search.jobs.barclays/search-jobs/early/22545/1/1 | Posted 30+ Days Ago | JR-0000124757",
+      "lastSeenOpenAt": "2026-12-28T16:20:05.558Z"
+    },
+    {
+      "Company": "Barclays",
       "Title": "Sales, Trading and Structuring Off Cycle Internship Programme 2027 Milan",
       "Location": "The Medelan Building, Milan",
       "Region": "Europe",
@@ -1309,18 +1388,6 @@
       "Department": "",
       "Notes": "career_page=https://pru.wd5.myworkdayjobs.com/Careers | Posted 11 Days Ago | R-124796 | revalidated_from_previous_scan=true",
       "lastSeenOpenAt": "2026-09-18T12:52:39.011Z"
-    },
-    {
-      "Company": "PIMCO",
-      "Title": "2027 MBA /MFE Summer Intern – Associate, Portfolio Management",
-      "Location": "Newport Beach, CA USA",
-      "Region": "North America",
-      "URL": "https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Newport-Beach-CA-USA/XMLNAME-2027-MBA--MFE-Summer-Intern---Associate--Portfolio-Management_R106832",
-      "Source": "Career page Workday:pimco/pimco-careers",
-      "Status": "Confirmed official posting",
-      "Department": "",
-      "Notes": "career_page=https://pimco.wd1.myworkdayjobs.com/pimco-careers | Posted 30+ Days Ago | R106832 | revalidated_from_previous_scan=true",
-      "lastSeenOpenAt": "2026-12-25T03:31:11.398Z"
     },
     {
       "Company": "PIMCO",
@@ -1684,6 +1751,18 @@
     },
     {
       "Company": "Barclays",
+      "Title": "Sales, Trading and Structuring Off Cycle Internship Programme 2027 London",
+      "Location": "Canary Wharf, 1 Churchill Place",
+      "Region": "Remote / Unspecified",
+      "URL": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Canary-Wharf-1-Churchill-Place/Sales--Trading-and-Structuring-Off-Cycle-Internship-Programme-2027-London_JR-0000124716",
+      "Source": "Career page Workday:barclays/External_Career_Site_Barclays",
+      "Status": "Confirmed official posting",
+      "Department": "",
+      "Notes": "career_page=https://search.jobs.barclays/search-jobs/early/22545/1/1 | Posted 30+ Days Ago | JR-0000124716",
+      "lastSeenOpenAt": "2026-12-28T16:20:05.558Z"
+    },
+    {
+      "Company": "Barclays",
       "Title": "Sales, Trading and Structuring Summer Internship Programme 2027 London",
       "Location": "Canary Wharf, 1 Churchill Place",
       "Region": "Remote / Unspecified",
@@ -1852,6 +1931,30 @@
     },
     {
       "Company": "BlackRock",
+      "Title": "2027 Quantitative Masters Internship Program - Investments - Global Capital Markets - New York",
+      "Department": "",
+      "Location": "New York, NY",
+      "URL": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/XMLNAME-2027-Quantitative-Masters-Internship-Program---Investments---Global-Capital-Markets---New-York_R266468",
+      "Source": "Career page Workday:blackrock/BlackRock_Professional",
+      "Status": "Confirmed official posting",
+      "Notes": "career_page=https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/ | Posted 30+ Days Ago | R266468",
+      "Region": "North America",
+      "lastSeenOpenAt": "2026-12-28T16:20:05.558Z"
+    },
+    {
+      "Company": "BlackRock",
+      "Title": "2027 Quantitative Masters Internship Program - Investments - Global Capital Markets - San Francisco",
+      "Department": "",
+      "Location": "San Francisco, CA",
+      "URL": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/San-Francisco-CA/XMLNAME-2027-Quantitative-Masters-Internship-Program---Investments---Global-Capital-Markets---San-Francisco_R266469",
+      "Source": "Career page Workday:blackrock/BlackRock_Professional",
+      "Status": "Confirmed official posting",
+      "Notes": "career_page=https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/ | Posted 30+ Days Ago | R266469",
+      "Region": "North America",
+      "lastSeenOpenAt": "2026-12-28T16:20:05.558Z"
+    },
+    {
+      "Company": "BlackRock",
       "Title": "2027 Quantitative Masters Internship Program - Investments - Portfolio Management - Atlanta",
       "Department": "",
       "Location": "Atlanta, GA",
@@ -1861,6 +1964,18 @@
       "Notes": "career_page=https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/ | Posted 30+ Days Ago | R266470",
       "Region": "Remote / Unspecified",
       "lastSeenOpenAt": "2026-11-12T11:18:10.244Z"
+    },
+    {
+      "Company": "BlackRock",
+      "Title": "2027 Quantitative Masters Internship Program - Investments - Portfolio Management - New York",
+      "Department": "",
+      "Location": "New York, NY",
+      "URL": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/XMLNAME-2027-Quantitative-Masters-Internship-Program---Investments---Portfolio-Management---New-York_R266471",
+      "Source": "Career page Workday:blackrock/BlackRock_Professional",
+      "Status": "Confirmed official posting",
+      "Notes": "career_page=https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/ | Posted 30+ Days Ago | R266471",
+      "Region": "North America",
+      "lastSeenOpenAt": "2026-12-28T16:20:05.558Z"
     },
     {
       "Company": "BlackRock",
@@ -1897,6 +2012,18 @@
       "Notes": "career_page=https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/ | Posted 30+ Days Ago | R266474",
       "Region": "North America",
       "lastSeenOpenAt": "2026-11-12T11:18:10.244Z"
+    },
+    {
+      "Company": "BlackRock",
+      "Title": "2027 Quantitative Masters Internship Program - Sales & Relationship Management - Institutional Wealth - Chicago",
+      "Department": "",
+      "Location": "Chicago, IL",
+      "URL": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/Chicago-IL/XMLNAME-2027-Quantitative-Masters-Internship-Program---Sales---Relationship-Management---Institutional-Wealth---Chicago_R266475",
+      "Source": "Career page Workday:blackrock/BlackRock_Professional",
+      "Status": "Confirmed official posting",
+      "Notes": "career_page=https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/ | Posted 13 Days Ago | R266475",
+      "Region": "North America",
+      "lastSeenOpenAt": "2026-12-28T16:20:05.558Z"
     },
     {
       "Company": "BlackRock",
@@ -2223,30 +2350,6 @@
       "lastSeenOpenAt": "2026-10-29T15:16:08.376Z"
     },
     {
-      "Company": "Deutsche Bank",
-      "Title": "AI Audit and Analytics Intern - YTP program",
-      "Department": "",
-      "Location": "Singapore, One Raffles Quay",
-      "URL": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Singapore-One-Raffles-Quay/AI-Audit-and-Analytics-Intern---YTP-program_R0453248",
-      "Source": "Career page Workday:db/DBWebsite",
-      "Status": "Confirmed official posting",
-      "Notes": "career_page=https://db.wd3.myworkdayjobs.com/DBWebsite/ | Posted 30+ Days Ago | R0453248",
-      "Region": "Asia",
-      "lastSeenOpenAt": "2026-12-02T11:40:45.736Z"
-    },
-    {
-      "Company": "Deutsche Bank",
-      "Title": "Technology intern - YTP",
-      "Department": "",
-      "Location": "Singapore, One Raffles Quay",
-      "URL": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Singapore-One-Raffles-Quay/Technology-intern---YTP_R0453251",
-      "Source": "Career page Workday:db/DBWebsite",
-      "Status": "Confirmed official posting",
-      "Notes": "career_page=https://db.wd3.myworkdayjobs.com/DBWebsite/ | Posted 30+ Days Ago | R0453251",
-      "Region": "Asia",
-      "lastSeenOpenAt": "2026-12-02T11:40:45.736Z"
-    },
-    {
       "Company": "Invesco",
       "Title": "Early Career Intern - Distribution Technology",
       "Department": "",
@@ -2293,6 +2396,18 @@
       "Notes": "career_page=https://vanguard.wd5.myworkdayjobs.com/vanguard_external | Posted 30+ Days Ago | 182784",
       "Region": "North America",
       "lastSeenOpenAt": "2026-11-15T11:44:48.769Z"
+    },
+    {
+      "Company": "Vanguard",
+      "Title": "College to Corporate IT Internship-Risk & Security-Engineer (NC)",
+      "Department": "",
+      "Location": "Charlotte, NC",
+      "URL": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Charlotte-NC/College-to-Corporate-IT-Internship-Risk---Security-Engineer--NC-_182785",
+      "Source": "Career page Workday:vanguard/vanguard_external",
+      "Status": "Confirmed official posting",
+      "Notes": "career_page=https://vanguard.wd5.myworkdayjobs.com/vanguard_external | Posted 30+ Days Ago | 182785 | revalidated_from_previous_scan=true",
+      "Region": "Remote / Unspecified",
+      "lastSeenOpenAt": "2026-12-28T16:20:05.558Z"
     },
     {
       "Company": "Barclays",
@@ -2404,6 +2519,30 @@
     },
     {
       "Company": "Jain Global",
+      "Title": "AI Research Intern, Singapore",
+      "Department": "",
+      "Location": "Singapore Office",
+      "URL": "https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/Singapore-Office/AI-Research-Intern--Singapore_JR100475-1",
+      "Source": "Career page Workday:jainglobal/ExternalSite",
+      "Status": "Confirmed official posting",
+      "Notes": "career_page=https://jainglobal.wd5.myworkdayjobs.com/ExternalSite | Posted 30+ Days Ago | JR100475 | revalidated_from_previous_scan=true",
+      "Region": "Asia",
+      "lastSeenOpenAt": "2026-12-28T16:20:05.558Z"
+    },
+    {
+      "Company": "Jain Global",
+      "Title": "APAC Research Intern",
+      "Department": "",
+      "Location": "Hong Kong Office",
+      "URL": "https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/Hong-Kong-Office/APAC-Quant-Research-Intern_JR100553",
+      "Source": "Career page Workday:jainglobal/ExternalSite",
+      "Status": "Confirmed official posting",
+      "Notes": "career_page=https://jainglobal.wd5.myworkdayjobs.com/ExternalSite | Posted 25 Days Ago | JR100553 | revalidated_from_previous_scan=true",
+      "Region": "Asia",
+      "lastSeenOpenAt": "2026-12-28T16:20:05.558Z"
+    },
+    {
+      "Company": "Jain Global",
       "Title": "Compliance Technology Intern",
       "Department": "",
       "Location": "New York, New York",
@@ -2413,6 +2552,18 @@
       "Notes": "career_page=https://jainglobal.wd5.myworkdayjobs.com/ExternalSite | Posted 6 Days Ago | JR100607",
       "Region": "North America",
       "lastSeenOpenAt": "2026-11-05T13:22:53.490Z"
+    },
+    {
+      "Company": "Jain Global",
+      "Title": "Data Engineer Intern",
+      "Department": "",
+      "Location": "New York, New York",
+      "URL": "https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/New-York-New-York/Data-Engineer-Intern_JR100605-1",
+      "Source": "Career page Workday:jainglobal/ExternalSite",
+      "Status": "Confirmed official posting",
+      "Notes": "career_page=https://jainglobal.wd5.myworkdayjobs.com/ExternalSite | Posted 26 Days Ago | JR100605 | revalidated_from_previous_scan=true",
+      "Region": "North America",
+      "lastSeenOpenAt": "2026-12-28T16:20:05.558Z"
     },
     {
       "Company": "Jain Global",
@@ -2428,6 +2579,18 @@
     },
     {
       "Company": "Jain Global",
+      "Title": "Quant Research Intern, Systematic Trading",
+      "Department": "",
+      "Location": "New York, New York",
+      "URL": "https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/New-York-New-York/Quant-Research-Intern--Systematic-Trading_JR100603-1",
+      "Source": "Career page Workday:jainglobal/ExternalSite",
+      "Status": "Confirmed official posting",
+      "Notes": "career_page=https://jainglobal.wd5.myworkdayjobs.com/ExternalSite | Posted 26 Days Ago | JR100603 | revalidated_from_previous_scan=true",
+      "Region": "North America",
+      "lastSeenOpenAt": "2026-12-28T16:20:05.558Z"
+    },
+    {
+      "Company": "Jain Global",
       "Title": "Quantitative Developer Intern (Summer 2027 - New York)",
       "Department": "",
       "Location": "New York, New York",
@@ -2437,6 +2600,18 @@
       "Notes": "career_page=https://jainglobal.wd5.myworkdayjobs.com/ExternalSite | Posted 12 Days Ago | JR100608",
       "Region": "North America",
       "lastSeenOpenAt": "2026-10-25T13:59:05.500Z"
+    },
+    {
+      "Company": "Jain Global",
+      "Title": "Risk Quant Modeller - Intern",
+      "Department": "",
+      "Location": "Hong Kong Office",
+      "URL": "https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/Hong-Kong-Office/Risk-Quant-Modeller---Intern_JR100472-1",
+      "Source": "Career page Workday:jainglobal/ExternalSite",
+      "Status": "Confirmed official posting",
+      "Notes": "career_page=https://jainglobal.wd5.myworkdayjobs.com/ExternalSite | Posted 25 Days Ago | JR100472 | revalidated_from_previous_scan=true",
+      "Region": "Asia",
+      "lastSeenOpenAt": "2026-12-28T16:20:05.558Z"
     },
     {
       "Company": "BMO Capital Markets",
@@ -2511,6 +2686,18 @@
       "lastSeenOpenAt": "2026-11-15T11:44:48.769Z"
     },
     {
+      "Company": "Jain Global",
+      "Title": "Quantitative Research Intern – Equity Arbitrage",
+      "Department": "",
+      "Location": "New York, New York",
+      "URL": "https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/New-York-New-York/Quantitative-Research-Intern---Equity-Arbitrage_JR100617-1",
+      "Source": "Career page Workday:jainglobal/ExternalSite",
+      "Status": "Confirmed official posting",
+      "Notes": "career_page=https://jainglobal.wd5.myworkdayjobs.com/ExternalSite | Posted 26 Days Ago | JR100617 | revalidated_from_previous_scan=true",
+      "Region": "North America",
+      "lastSeenOpenAt": "2026-12-28T16:20:05.558Z"
+    },
+    {
       "Company": "Susquehanna International Group",
       "Title": "Business Analytics AI Co-op with Drexel University",
       "Department": "Operations, Accounting, Tax, + Administration, Co-ops",
@@ -2559,18 +2746,6 @@
       "lastSeenOpenAt": "2026-11-07T16:29:43.484Z"
     },
     {
-      "Company": "PIMCO",
-      "Title": "2027 PhD/MFE Summer Intern – Quantitative Portfolio Manager",
-      "Department": "",
-      "Location": "Newport Beach, CA USA",
-      "URL": "https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Newport-Beach-CA-USA/XMLNAME-2027-PhD-Summer-Intern---Quantitative-Portfolio-Management_R106830",
-      "Source": "Career page Workday:pimco/pimco-careers",
-      "Status": "Confirmed official posting",
-      "Notes": "career_page=https://pimco.wd1.myworkdayjobs.com/pimco-careers | Posted 30+ Days Ago | R106830 | revalidated_from_previous_scan=true",
-      "Region": "North America",
-      "lastSeenOpenAt": "2026-12-25T03:31:11.398Z"
-    },
-    {
       "Company": "BMO Capital Markets",
       "Title": "BMO Capital Markets Quantitative Trading Analyst – 12–16 Month Co-op",
       "Department": "",
@@ -2581,6 +2756,18 @@
       "Notes": "career_page=https://bmo.wd3.myworkdayjobs.com/External | Posted 20 Days Ago | R260029657",
       "Region": "North America",
       "lastSeenOpenAt": "2026-11-18T11:31:53.769Z"
+    },
+    {
+      "Company": "Arrowstreet",
+      "Title": "Software Engineer Intern, Summer 2027",
+      "Department": "",
+      "Location": "Boston",
+      "URL": "https://arrowstreetcapital.wd5.myworkdayjobs.com/Campus_Careers/job/Boston/Software-Engineer-Intern--Summer-2027_R1561",
+      "Source": "Career page Workday:arrowstreetcapital/Campus_Careers",
+      "Status": "Confirmed official posting",
+      "Notes": "career_page=https://arrowstreetcapital.wd5.myworkdayjobs.com/Campus_Careers | Posted 30+ Days Ago | R1561",
+      "Region": "North America",
+      "lastSeenOpenAt": "2026-12-28T16:20:05.558Z"
     },
     {
       "Company": "BP",
@@ -2653,6 +2840,18 @@
       "Notes": "career_page=https://invesco.wd1.myworkdayjobs.com/IVZ | Posted 6 Days Ago | R-15889",
       "Region": "Europe",
       "lastSeenOpenAt": "2026-11-15T11:44:48.769Z"
+    },
+    {
+      "Company": "Barclays",
+      "Title": "Sales, Trading and Structuring Off Cycle Internship Programme 2027 Dubai",
+      "Department": "",
+      "Location": "Dubai International Financial Centre, Dubai",
+      "URL": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Dubai-International-Financial-Centre-Dubai/Sales--Trading-and-Structuring-Off-Cycle-Internship-Programme-2027-Dubai_JR-0000125149",
+      "Source": "Career page Workday:barclays/External_Career_Site_Barclays",
+      "Status": "Confirmed official posting",
+      "Notes": "career_page=https://search.jobs.barclays/search-jobs/early/22545/1/1 | Posted 30+ Days Ago | JR-0000125149",
+      "Region": "Middle East",
+      "lastSeenOpenAt": "2026-12-28T16:20:05.558Z"
     },
     {
       "Company": "BMO Capital Markets",
@@ -2797,6 +2996,18 @@
       "Notes": "posted=2026-10-15T18:20:00+0000 | March 2027 Start | internship timing not stated in title | Overview The ETF Sales & Trading Co-op is responsible for supporting the ETF Sales & Trading order handling team with their daily workflows, involving quote entry, post-trade processes, and data analysis. The Susquehanna ETF Sales & Trading Desk brings/directs order flow to our ETF traders / market makers and oversees the customer interaction / order handling / order execution. As an ETF Sales & Trading Co-op, utilizing your technical and analytical skills, you will have daily tasks, projects, and responsibilities that directly impact the trading and operations of the desk, all the while gaining exposure to what the desk does and how it interacts / collaborates with our traders, customers, and operations associates. Job Duties include, but are not limited to: Entering ETF quotes (hits and misses)...",
       "Region": "North America",
       "lastSeenOpenAt": "2026-12-13T15:41:39.657Z"
+    },
+    {
+      "Company": "PGIM",
+      "Title": "Technology Intern - PGIM Ireland",
+      "Department": "",
+      "Location": "Letterkenny, Ireland",
+      "URL": "https://pru.wd5.myworkdayjobs.com/PGIM_Careers/job/Letterkenny-Ireland/Intern---Technology-1_R-125596",
+      "Source": "Career page Workday:pru/PGIM_Careers",
+      "Status": "Confirmed official posting",
+      "Notes": "career_page=https://pru.wd5.myworkdayjobs.com/PGIM_Careers | Posted 12 Days Ago | R-125596",
+      "Region": "Europe",
+      "lastSeenOpenAt": "2026-12-28T16:20:05.558Z"
     }
   ]
 }

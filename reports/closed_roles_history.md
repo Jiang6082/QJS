@@ -1,9 +1,15 @@
 # Closed / Removed Roles History
 
-Total closure events recorded: 415
-Last updated: 2026-12-28T16:20:05.558Z
+Total closure events recorded: 418
+Last updated: 2026-12-30T15:04:05.195Z
 
 Closures require two independent successful observations of absence from the role's own official source. Detected closed is the confirmation time, not the employer's exact closing time. Legacy entries may have an unknown last-seen time. Reopened roles are annotated; a later closure is a separate event.
+
+### 2026-12-30 (3)
+
+- **Balyasny Asset Management** - [Quantitative Analyst - Macro & Commodities Investment Teams (Summer Internship)](https://bambusdev.my.site.com/s/details?jobReq=Quantitative-Analyst---Macro---Commodities-Investment-Teams--Summer-Internship-_REQ8477) - Geneva
+- **Point72** - [Quantitative Research Intern (NLP)](https://boards.greenhouse.io/point72/jobs/8018862002?gh_jid=8018862002) - New York
+- **Qube Research & Technologies** - [2027 – Internship or Graduate, Quantitative Research and Trading](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8581570002) - Hong Kong, Singapore, Shanghai, Beijing
 
 ### 2026-12-24 (31)
 

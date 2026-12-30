@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-28T16:23:10.137Z",
-  "scanStartedAt": "2026-12-28T16:20:05.558Z",
+  "generatedAt": "2026-12-30T15:06:54.753Z",
+  "scanStartedAt": "2026-12-30T15:04:05.195Z",
   "sourceRosterEntries": 306,
   "canonicalCompanies": 305,
   "counts": {
-    "matching-role-found": 39,
+    "matching-role-found": 40,
     "confirmed-no-open-postings": 3,
     "confirmed-openings-no-matching-role": 41,
-    "could-not-fully-verify": 222
+    "could-not-fully-verify": 221
   },
   "companies": [
     {
@@ -283,7 +283,7 @@
       "careerPages": [
         "https://323trading.nl/careers.html"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantInternships": 0
@@ -369,7 +369,7 @@
       "careerPages": [
         "http://www.armadausa.com/careers"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantInternships": 0
@@ -445,7 +445,7 @@
       ],
       "livePages": 3,
       "attemptedPages": 5,
-      "jobsSeen": 24,
+      "jobsSeen": 23,
       "relevantInternships": 12
     },
     {
@@ -584,7 +584,7 @@
       "careerPages": [
         "https://www.alloptions-international.com/careers/"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantInternships": 0
@@ -962,9 +962,9 @@
         "https://www.capstone.jobs/",
         "https://capstonedc.wd501.myworkdayjobs.com/Capstone"
       ],
-      "livePages": 2,
+      "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 0,
+      "jobsSeen": 4,
       "relevantInternships": 0
     },
     {
@@ -980,7 +980,7 @@
       ],
       "livePages": 2,
       "attemptedPages": 3,
-      "jobsSeen": 519,
+      "jobsSeen": 518,
       "relevantInternships": 0
     },
     {
@@ -1020,8 +1020,8 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 202,
-      "relevantInternships": 16
+      "jobsSeen": 200,
+      "relevantInternships": 15
     },
     {
       "company": "DSV Fund",
@@ -1070,14 +1070,14 @@
       "sourceRosterNames": [
         "Deutsche Bank (quant/systematic)"
       ],
-      "status": "could-not-fully-verify",
+      "status": "matching-role-found",
       "careerPages": [
         "https://db.wd3.myworkdayjobs.com/DBWebsite/"
       ],
       "livePages": 0,
       "attemptedPages": 1,
-      "jobsSeen": 0,
-      "relevantInternships": 0
+      "jobsSeen": 87,
+      "relevantInternships": 3
     },
     {
       "company": "Domeyard LP",
@@ -1118,8 +1118,8 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 7,
-      "relevantInternships": 2
+      "jobsSeen": 8,
+      "relevantInternships": 3
     },
     {
       "company": "Estee Advisors",
@@ -2140,7 +2140,7 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 139,
+      "jobsSeen": 142,
       "relevantInternships": 7
     },
     {
@@ -2301,7 +2301,7 @@
         "https://www.mingshiim.com/join",
         "https://en.mingshiim.com/join"
       ],
-      "livePages": 0,
+      "livePages": 2,
       "attemptedPages": 2,
       "jobsSeen": 0,
       "relevantInternships": 0
@@ -2503,7 +2503,7 @@
       ],
       "livePages": 2,
       "attemptedPages": 2,
-      "jobsSeen": 64,
+      "jobsSeen": 61,
       "relevantInternships": 7
     },
     {
@@ -3174,7 +3174,7 @@
       "careerPages": [
         "https://matrixexecutions.com/careers/"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantInternships": 0
@@ -3310,7 +3310,7 @@
         "https://optiver.com/join-us/jobs/human-resources-and-recruiting/austin/",
         "https://optiver.com/join-us/jobs/human-resources-and-recruiting/"
       ],
-      "livePages": 12,
+      "livePages": 11,
       "attemptedPages": 12,
       "jobsSeen": 7,
       "relevantInternships": 0
@@ -3808,7 +3808,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 36,
+      "jobsSeen": 35,
       "relevantInternships": 0
     },
     {
@@ -3932,7 +3932,7 @@
       ],
       "livePages": 2,
       "attemptedPages": 2,
-      "jobsSeen": 89,
+      "jobsSeen": 87,
       "relevantInternships": 11
     },
     {
@@ -3975,7 +3975,7 @@
       ],
       "livePages": 2,
       "attemptedPages": 2,
-      "jobsSeen": 39,
+      "jobsSeen": 40,
       "relevantInternships": 8
     },
     {
@@ -4123,7 +4123,7 @@
       ],
       "livePages": 3,
       "attemptedPages": 4,
-      "jobsSeen": 58,
+      "jobsSeen": 59,
       "relevantInternships": 2
     },
     {
@@ -4266,7 +4266,7 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 80,
+      "jobsSeen": 79,
       "relevantInternships": 2
     },
     {

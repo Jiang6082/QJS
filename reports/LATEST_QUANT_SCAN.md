@@ -1,29 +1,29 @@
 # QJS Latest Quant Scan
 
-Last updated: 2026-12-28T16:20:05.558Z
+Last updated: 2026-12-30T15:04:05.195Z
 
 ## Summary
 
 - Companies searched: 370
 - Career pages checked: 534
-- Current retained roles: 304
+- Current retained roles: 292
 - New stable job URLs since previous scan: 1
-- No longer present since previous scan: 0
-- Missing without enough closure evidence: 239
-- Matching-role firms: 39
+- No longer present since previous scan: 3
+- Missing without enough closure evidence: 253
+- Matching-role firms: 40
 - Confirmed no open postings: 3
 - Openings but no matching role: 41
-- Could not fully verify: 222
+- Could not fully verify: 221
 
 ## New Roles Since Previous Scan
 
-### North America (0)
+### North America (1)
+
+- **Engineers Gate** - [Quantitative Researcher Intern](https://job-boards.greenhouse.io/engineersgate/jobs/8521152) - New York
+
+### Europe (0)
 
 _None._
-
-### Europe (1)
-
-- **Barclays** - [Sales, Trading and Structuring Off Cycle Internship Programme 2027 Frankfurt](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Frankfurt-Taunus-Turm/Sales--Trading-and-Structuring-Off-Cycle-Internship-Programme-2027-Frankfurt_JR-0000124757-1) - Frankfurt, Taunus Turm
 
 ### Asia (0)
 
@@ -55,7 +55,9 @@ _None._
 
 ## No Longer Present
 
-_None._
+- **Balyasny Asset Management** - [Quantitative Analyst - Macro & Commodities Investment Teams (Summer Internship)](https://bambusdev.my.site.com/s/details?jobReq=Quantitative-Analyst---Macro---Commodities-Investment-Teams--Summer-Internship-_REQ8477) - Geneva
+- **Point72** - [Quantitative Research Intern (NLP)](https://boards.greenhouse.io/point72/jobs/8018862002?gh_jid=8018862002) - New York
+- **Qube Research & Technologies** - [2027 – Internship or Graduate, Quantitative Research and Trading](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8581570002) - Hong Kong, Singapore, Shanghai, Beijing
 
 ## Full Reports
 
